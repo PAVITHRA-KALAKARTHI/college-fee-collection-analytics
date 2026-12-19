@@ -1,0 +1,1068 @@
+Fee_ID,Student_ID,Fee_Type,Fee_Category,Academic_Year,Semester,Total_Fee,Due_Date,Fee_Status,Payment_Due_Days,Late_Fee,Remarks
+FEE000001,STU00001,Tuition Fee,Semester Fee,2024-2025,4,31509,2024-12-06,Partially Paid,45,100,Balance amount pending
+FEE000002,STU00002,Transport Fee,Semester Fee,2022-2023,3,7468,2023-11-05,Unpaid,60,100,Awaiting payment
+FEE000003,STU00003,Library Fee,Annual Fee,2023-2024,2,1484,2024-04-29,Partially Paid,15,0,Balance amount pending
+FEE000004,STU00004,Exam Fee,One-time,2024-2025,5,1455,2023-10-24,Overdue,45,250,Payment overdue - reminder sent
+FEE000005,STU00004,Tuition Fee,Semester Fee,2024-2025,5,49609,2023-10-02,Paid,30,0,Payment completed on time
+FEE000006,STU00005,Library Fee,Annual Fee,2024-2025,5,1100,2024-01-29,Overdue,60,0,Payment overdue - reminder sent
+FEE000007,STU00006,Tuition Fee,Semester Fee,2023-2024,4,55462,2024-12-18,Overdue,15,500,Payment overdue - reminder sent
+FEE000008,STU00006,Transport Fee,Semester Fee,2023-2024,4,6473,2024-07-22,Partially Paid,15,250,Balance amount pending
+FEE000009,STU00007,Library Fee,Annual Fee,2022-2023,7,1281,2024-12-20,Partially Paid,45,500,Balance amount pending
+FEE000010,STU00007,Tuition Fee,Semester Fee,2022-2023,7,54227,2023-08-25,Partially Paid,30,250,Balance amount pending
+FEE000011,STU00007,Exam Fee,One-time,2022-2023,7,1906,2023-11-20,Partially Paid,60,500,Balance amount pending
+FEE000012,STU00008,Tuition Fee,Semester Fee,2022-2023,6,55451,2025-02-25,Unpaid,30,0,Awaiting payment
+FEE000013,STU00009,Exam Fee,One-time,2022-2023,2,1359,2025-02-02,Unpaid,60,250,Awaiting payment
+FEE000014,STU00010,Library Fee,Annual Fee,2022-2023,5,1360,2024-11-04,Unpaid,15,100,Awaiting payment
+FEE000015,STU00011,Library Fee,Annual Fee,2023-2024,4,591,2024-07-09,Paid,30,0,Payment completed on time
+FEE000016,STU00011,Tuition Fee,Semester Fee,2023-2024,4,43314,2024-08-16,Partially Paid,45,250,Balance amount pending
+FEE000017,STU00011,Hostel Fee,Semester Fee,2023-2024,4,26564,2024-09-06,Unpaid,30,250,Awaiting payment
+FEE000018,STU00012,Hostel Fee,Semester Fee,2022-2023,4,28762,2023-06-17,Partially Paid,15,500,Balance amount pending
+FEE000019,STU00012,Exam Fee,One-time,2022-2023,4,808,2023-06-10,Partially Paid,60,500,Balance amount pending
+FEE000020,STU00013,Library Fee,Annual Fee,2024-2025,3,1306,2025-03-26,Paid,15,0,Payment completed on time
+FEE000021,STU00013,Tuition Fee,Semester Fee,2024-2025,3,54175,2023-10-05,Unpaid,60,250,Awaiting payment
+FEE000022,STU00014,Hostel Fee,Semester Fee,2022-2023,8,22088,2024-09-16,Unpaid,30,500,Awaiting payment
+FEE000023,STU00014,Tuition Fee,Semester Fee,2022-2023,8,25613,2024-01-13,Paid,45,0,Payment completed on time
+FEE000024,STU00015,Hostel Fee,Semester Fee,2023-2024,2,27934,2024-01-13,Partially Paid,60,250,Balance amount pending
+FEE000025,STU00015,Tuition Fee,Semester Fee,2023-2024,2,27411,2024-03-14,Overdue,30,0,Payment overdue - reminder sent
+FEE000026,STU00016,Exam Fee,One-time,2022-2023,4,1027,2024-03-11,Overdue,30,100,Payment overdue - reminder sent
+FEE000027,STU00017,Library Fee,Annual Fee,2022-2023,4,1102,2023-10-10,Paid,30,0,Payment completed on time
+FEE000028,STU00017,Hostel Fee,Semester Fee,2022-2023,4,26507,2025-01-04,Partially Paid,45,100,Balance amount pending
+FEE000029,STU00017,Tuition Fee,Semester Fee,2022-2023,4,26515,2024-11-27,Unpaid,60,0,Awaiting payment
+FEE000030,STU00018,Tuition Fee,Semester Fee,2024-2025,2,53347,2024-07-21,Unpaid,15,500,Awaiting payment
+FEE000031,STU00018,Transport Fee,Semester Fee,2024-2025,2,14119,2024-06-05,Paid,30,0,Payment completed on time
+FEE000032,STU00019,Transport Fee,Semester Fee,2023-2024,2,12882,2024-11-27,Overdue,45,0,Payment overdue - reminder sent
+FEE000033,STU00020,Hostel Fee,Semester Fee,2024-2025,2,20680,2025-01-06,Paid,30,0,Payment completed on time
+FEE000034,STU00020,Transport Fee,Semester Fee,2024-2025,2,12943,2023-08-16,Partially Paid,30,100,Balance amount pending
+FEE000035,STU00021,Transport Fee,Semester Fee,2022-2023,3,7584,2023-06-29,Overdue,60,0,Payment overdue - reminder sent
+FEE000036,STU00021,Tuition Fee,Semester Fee,2022-2023,3,46908,2024-02-12,Partially Paid,15,500,Balance amount pending
+FEE000037,STU00022,Transport Fee,Semester Fee,2024-2025,6,6891,2024-05-07,Partially Paid,15,500,Balance amount pending
+FEE000038,STU00023,Exam Fee,One-time,2022-2023,8,1985,2023-10-06,Paid,15,0,Payment completed on time
+FEE000039,STU00024,Exam Fee,One-time,2024-2025,3,1441,2023-08-06,Partially Paid,15,500,Balance amount pending
+FEE000040,STU00025,Transport Fee,Semester Fee,2023-2024,3,13075,2023-08-07,Paid,15,0,Payment completed on time
+FEE000041,STU00026,Tuition Fee,Semester Fee,2022-2023,7,51324,2023-09-07,Overdue,30,0,Payment overdue - reminder sent
+FEE000042,STU00026,Transport Fee,Semester Fee,2022-2023,7,13428,2024-06-28,Overdue,60,0,Payment overdue - reminder sent
+FEE000043,STU00026,Hostel Fee,Semester Fee,2022-2023,7,29128,2025-03-28,Paid,60,0,Payment completed on time
+FEE000044,STU00027,Transport Fee,Semester Fee,2023-2024,4,7682,2023-06-13,Paid,30,0,Payment completed on time
+FEE000045,STU00027,Hostel Fee,Semester Fee,2023-2024,4,22128,2025-03-14,Unpaid,45,500,Awaiting payment
+FEE000046,STU00027,Tuition Fee,Semester Fee,2023-2024,4,56548,2025-02-25,Overdue,30,100,Payment overdue - reminder sent
+FEE000047,STU00028,Tuition Fee,Semester Fee,2024-2025,4,28964,2023-10-09,Unpaid,60,250,Awaiting payment
+FEE000048,STU00029,Library Fee,Annual Fee,2024-2025,2,650,2024-09-23,Unpaid,45,250,Awaiting payment
+FEE000049,STU00029,Hostel Fee,Semester Fee,2024-2025,2,30085,2023-06-09,Partially Paid,15,100,Balance amount pending
+FEE000050,STU00030,Library Fee,Annual Fee,2022-2023,1,852,2023-12-18,Partially Paid,30,0,Balance amount pending
+FEE000051,STU00030,Tuition Fee,Semester Fee,2022-2023,1,47383,2023-12-11,Overdue,60,250,Payment overdue - reminder sent
+FEE000052,STU00030,Hostel Fee,Semester Fee,2022-2023,1,28998,2025-02-20,Unpaid,60,250,Awaiting payment
+FEE000053,STU00031,Tuition Fee,Semester Fee,2023-2024,6,54773,2023-07-14,Overdue,30,0,Payment overdue - reminder sent
+FEE000054,STU00032,Hostel Fee,Semester Fee,2023-2024,1,33287,2025-02-28,Partially Paid,30,500,Balance amount pending
+FEE000055,STU00033,Exam Fee,One-time,2023-2024,3,1619,2023-12-06,Paid,45,0,Payment completed on time
+FEE000056,STU00033,Hostel Fee,Semester Fee,2023-2024,3,18324,2023-08-15,Unpaid,15,0,Awaiting payment
+FEE000057,STU00034,Transport Fee,Semester Fee,2022-2023,6,13215,2023-12-17,Unpaid,15,0,Awaiting payment
+FEE000058,STU00035,Hostel Fee,Semester Fee,2023-2024,6,27309,2023-11-26,Partially Paid,45,100,Balance amount pending
+FEE000059,STU00036,Library Fee,Annual Fee,2022-2023,5,682,2023-12-18,Paid,30,0,Payment completed on time
+FEE000060,STU00036,Hostel Fee,Semester Fee,2022-2023,5,26578,2023-09-12,Paid,30,0,Payment completed on time
+FEE000061,STU00037,Tuition Fee,Semester Fee,2024-2025,7,38778,2024-04-08,Overdue,30,250,Payment overdue - reminder sent
+FEE000062,STU00037,Transport Fee,Semester Fee,2024-2025,7,12100,2023-11-23,Overdue,15,0,Payment overdue - reminder sent
+FEE000063,STU00038,Hostel Fee,Semester Fee,2022-2023,8,24214,2023-12-14,Overdue,45,250,Payment overdue - reminder sent
+FEE000064,STU00039,Exam Fee,One-time,2024-2025,5,2362,2025-02-20,Partially Paid,45,100,Balance amount pending
+FEE000065,STU00039,Hostel Fee,Semester Fee,2024-2025,5,28737,2024-02-09,Paid,45,0,Payment completed on time
+FEE000066,STU00039,Tuition Fee,Semester Fee,2024-2025,5,33287,2024-11-02,Overdue,30,0,Payment overdue - reminder sent
+FEE000067,STU00040,Library Fee,Annual Fee,2023-2024,8,671,2024-11-02,Overdue,45,500,Payment overdue - reminder sent
+FEE000068,STU00040,Tuition Fee,Semester Fee,2023-2024,8,59006,2024-09-18,Partially Paid,45,250,Balance amount pending
+FEE000069,STU00041,Exam Fee,One-time,2023-2024,4,1349,2025-01-16,Overdue,15,100,Payment overdue - reminder sent
+FEE000070,STU00041,Library Fee,Annual Fee,2023-2024,4,724,2023-12-25,Overdue,30,500,Payment overdue - reminder sent
+FEE000071,STU00041,Hostel Fee,Semester Fee,2023-2024,4,25162,2024-04-09,Overdue,60,100,Payment overdue - reminder sent
+FEE000072,STU00042,Transport Fee,Semester Fee,2023-2024,1,8200,2023-08-26,Unpaid,60,250,Awaiting payment
+FEE000073,STU00042,Tuition Fee,Semester Fee,2023-2024,1,40084,2025-01-18,Paid,60,0,Payment completed on time
+FEE000074,STU00043,Library Fee,Annual Fee,2023-2024,1,961,2024-09-21,Overdue,60,250,Payment overdue - reminder sent
+FEE000075,STU00043,Transport Fee,Semester Fee,2023-2024,1,14151,2024-04-20,Unpaid,60,0,Awaiting payment
+FEE000076,STU00043,Hostel Fee,Semester Fee,2023-2024,1,23884,2024-08-26,Partially Paid,45,0,Balance amount pending
+FEE000077,STU00044,Tuition Fee,Semester Fee,2023-2024,8,57883,2024-11-07,Paid,45,0,Payment completed on time
+FEE000078,STU00044,Transport Fee,Semester Fee,2023-2024,8,9731,2023-09-09,Paid,15,0,Payment completed on time
+FEE000079,STU00045,Tuition Fee,Semester Fee,2022-2023,7,46873,2023-12-19,Unpaid,45,250,Awaiting payment
+FEE000080,STU00045,Hostel Fee,Semester Fee,2022-2023,7,26993,2023-12-13,Partially Paid,45,0,Balance amount pending
+FEE000081,STU00046,Transport Fee,Semester Fee,2022-2023,4,12616,2024-07-20,Paid,60,0,Payment completed on time
+FEE000082,STU00046,Library Fee,Annual Fee,2022-2023,4,1169,2024-11-06,Partially Paid,60,100,Balance amount pending
+FEE000083,STU00047,Hostel Fee,Semester Fee,2023-2024,2,33546,2024-01-26,Overdue,60,250,Payment overdue - reminder sent
+FEE000084,STU00048,Transport Fee,Semester Fee,2024-2025,6,9077,2024-08-13,Overdue,30,500,Payment overdue - reminder sent
+FEE000085,STU00049,Library Fee,Annual Fee,2023-2024,1,883,2023-10-21,Partially Paid,45,0,Balance amount pending
+FEE000086,STU00049,Tuition Fee,Semester Fee,2023-2024,1,57754,2024-05-29,Unpaid,30,500,Awaiting payment
+FEE000087,STU00050,Exam Fee,One-time,2023-2024,4,1467,2025-01-22,Paid,15,0,Payment completed on time
+FEE000088,STU00050,Transport Fee,Semester Fee,2023-2024,4,8279,2023-11-05,Unpaid,60,500,Awaiting payment
+FEE000089,STU00051,Exam Fee,One-time,2023-2024,3,930,2024-11-29,Overdue,30,500,Payment overdue - reminder sent
+FEE000090,STU00052,Transport Fee,Semester Fee,2024-2025,3,13397,2025-03-16,Unpaid,15,100,Awaiting payment
+FEE000091,STU00053,Library Fee,Annual Fee,2024-2025,5,681,2023-07-03,Overdue,15,100,Payment overdue - reminder sent
+FEE000092,STU00054,Tuition Fee,Semester Fee,2022-2023,3,50289,2024-03-17,Partially Paid,30,250,Balance amount pending
+FEE000093,STU00055,Tuition Fee,Semester Fee,2022-2023,3,49159,2024-11-12,Paid,30,0,Payment completed on time
+FEE000094,STU00055,Exam Fee,One-time,2022-2023,3,1469,2024-07-25,Overdue,30,0,Payment overdue - reminder sent
+FEE000095,STU00055,Library Fee,Annual Fee,2022-2023,3,632,2024-12-01,Overdue,60,0,Payment overdue - reminder sent
+FEE000096,STU00056,Hostel Fee,Semester Fee,2022-2023,8,24739,2024-04-13,Overdue,60,100,Payment overdue - reminder sent
+FEE000097,STU00056,Library Fee,Annual Fee,2022-2023,8,1118,2025-01-09,Unpaid,30,500,Awaiting payment
+FEE000098,STU00057,Hostel Fee,Semester Fee,2023-2024,1,22675,2024-08-30,Paid,60,0,Payment completed on time
+FEE000099,STU00057,Tuition Fee,Semester Fee,2023-2024,1,41176,2024-11-20,Unpaid,60,500,Awaiting payment
+FEE000100,STU00058,Library Fee,Annual Fee,2024-2025,4,1254,2023-09-02,Unpaid,60,250,Awaiting payment
+FEE000101,STU00058,Tuition Fee,Semester Fee,2024-2025,4,44493,2024-07-05,Partially Paid,60,100,Balance amount pending
+FEE000102,STU00059,Library Fee,Annual Fee,2022-2023,2,1250,2024-08-16,Overdue,60,100,Payment overdue - reminder sent
+FEE000103,STU00060,Tuition Fee,Semester Fee,2024-2025,7,27861,2024-02-01,Partially Paid,45,250,Balance amount pending
+FEE000104,STU00060,Exam Fee,One-time,2024-2025,7,2165,2023-08-08,Partially Paid,60,500,Balance amount pending
+FEE000105,STU00060,Transport Fee,Semester Fee,2024-2025,7,7986,2024-06-12,Paid,15,0,Payment completed on time
+FEE000106,STU00061,Transport Fee,Semester Fee,2024-2025,3,8700,2024-02-14,Partially Paid,15,500,Balance amount pending
+FEE000107,STU00061,Exam Fee,One-time,2024-2025,3,854,2023-08-14,Overdue,60,250,Payment overdue - reminder sent
+FEE000108,STU00061,Hostel Fee,Semester Fee,2024-2025,3,31085,2023-12-17,Overdue,15,0,Payment overdue - reminder sent
+FEE000109,STU00062,Tuition Fee,Semester Fee,2024-2025,3,46437,2024-09-18,Overdue,60,0,Payment overdue - reminder sent
+FEE000110,STU00062,Hostel Fee,Semester Fee,2024-2025,3,20704,2024-12-13,Partially Paid,60,100,Balance amount pending
+FEE000111,STU00063,Transport Fee,Semester Fee,2023-2024,2,8794,2023-06-19,Paid,30,0,Payment completed on time
+FEE000112,STU00063,Hostel Fee,Semester Fee,2023-2024,2,27638,2023-10-06,Overdue,30,0,Payment overdue - reminder sent
+FEE000113,STU00064,Transport Fee,Semester Fee,2022-2023,7,8514,2024-08-25,Unpaid,30,100,Awaiting payment
+FEE000114,STU00065,Library Fee,Annual Fee,2023-2024,3,721,2024-08-26,Paid,15,0,Payment completed on time
+FEE000115,STU00066,Transport Fee,Semester Fee,2024-2025,8,6858,2025-02-02,Paid,15,0,Payment completed on time
+FEE000116,STU00066,Exam Fee,One-time,2024-2025,8,2381,2024-06-21,Partially Paid,30,250,Balance amount pending
+FEE000117,STU00067,Hostel Fee,Semester Fee,2023-2024,2,20994,2023-06-17,Overdue,15,0,Payment overdue - reminder sent
+FEE000118,STU00068,Hostel Fee,Semester Fee,2022-2023,1,25227,2023-09-07,Partially Paid,30,0,Balance amount pending
+FEE000119,STU00068,Tuition Fee,Semester Fee,2022-2023,1,52242,2024-11-06,Paid,45,0,Payment completed on time
+FEE000120,STU00069,Library Fee,Annual Fee,2022-2023,7,1139,2023-12-30,Overdue,60,0,Payment overdue - reminder sent
+FEE000121,STU00069,Hostel Fee,Semester Fee,2022-2023,7,25615,2024-01-05,Paid,45,0,Payment completed on time
+FEE000122,STU00070,Hostel Fee,Semester Fee,2022-2023,5,31177,2025-03-31,Unpaid,15,500,Awaiting payment
+FEE000123,STU00070,Tuition Fee,Semester Fee,2022-2023,5,38943,2024-09-12,Partially Paid,15,250,Balance amount pending
+FEE000124,STU00071,Transport Fee,Semester Fee,2024-2025,6,9580,2024-07-25,Unpaid,60,0,Awaiting payment
+FEE000125,STU00071,Tuition Fee,Semester Fee,2024-2025,6,36236,2024-02-13,Paid,45,0,Payment completed on time
+FEE000126,STU00071,Exam Fee,One-time,2024-2025,6,2092,2024-07-02,Partially Paid,45,100,Balance amount pending
+FEE000127,STU00072,Exam Fee,One-time,2022-2023,3,1486,2023-06-19,Overdue,60,100,Payment overdue - reminder sent
+FEE000128,STU00072,Tuition Fee,Semester Fee,2022-2023,3,57992,2025-01-22,Paid,30,0,Payment completed on time
+FEE000129,STU00073,Library Fee,Annual Fee,2024-2025,3,1277,2023-10-06,Unpaid,30,500,Awaiting payment
+FEE000130,STU00074,Library Fee,Annual Fee,2024-2025,5,581,2023-08-01,Partially Paid,45,500,Balance amount pending
+FEE000131,STU00075,Hostel Fee,Semester Fee,2022-2023,3,30312,2023-12-27,Paid,30,0,Payment completed on time
+FEE000132,STU00075,Library Fee,Annual Fee,2022-2023,3,1445,2025-02-02,Overdue,45,100,Payment overdue - reminder sent
+FEE000133,STU00076,Transport Fee,Semester Fee,2022-2023,4,14533,2024-07-29,Unpaid,15,100,Awaiting payment
+FEE000134,STU00076,Tuition Fee,Semester Fee,2022-2023,4,46710,2024-05-16,Partially Paid,30,0,Balance amount pending
+FEE000135,STU00077,Hostel Fee,Semester Fee,2023-2024,6,30500,2024-11-15,Unpaid,30,500,Awaiting payment
+FEE000136,STU00078,Tuition Fee,Semester Fee,2023-2024,3,57220,2023-08-11,Partially Paid,15,100,Balance amount pending
+FEE000137,STU00079,Hostel Fee,Semester Fee,2024-2025,2,21006,2023-11-25,Partially Paid,30,0,Balance amount pending
+FEE000138,STU00080,Exam Fee,One-time,2023-2024,2,1136,2023-12-20,Partially Paid,60,100,Balance amount pending
+FEE000139,STU00080,Transport Fee,Semester Fee,2023-2024,2,10079,2024-04-06,Unpaid,60,100,Awaiting payment
+FEE000140,STU00081,Exam Fee,One-time,2024-2025,4,1536,2024-07-12,Overdue,30,500,Payment overdue - reminder sent
+FEE000141,STU00081,Tuition Fee,Semester Fee,2024-2025,4,53926,2024-08-06,Overdue,30,500,Payment overdue - reminder sent
+FEE000142,STU00082,Exam Fee,One-time,2022-2023,8,1675,2023-08-25,Unpaid,30,100,Awaiting payment
+FEE000143,STU00083,Exam Fee,One-time,2024-2025,5,1426,2024-09-07,Unpaid,60,500,Awaiting payment
+FEE000144,STU00083,Library Fee,Annual Fee,2024-2025,5,573,2024-05-07,Partially Paid,60,100,Balance amount pending
+FEE000145,STU00084,Hostel Fee,Semester Fee,2024-2025,1,18136,2023-06-14,Unpaid,60,500,Awaiting payment
+FEE000146,STU00085,Exam Fee,One-time,2023-2024,3,1586,2024-10-14,Unpaid,15,500,Awaiting payment
+FEE000147,STU00085,Transport Fee,Semester Fee,2023-2024,3,6636,2023-10-06,Overdue,30,100,Payment overdue - reminder sent
+FEE000148,STU00086,Transport Fee,Semester Fee,2022-2023,1,14349,2024-10-13,Unpaid,15,500,Awaiting payment
+FEE000149,STU00086,Library Fee,Annual Fee,2022-2023,1,1448,2024-08-08,Partially Paid,30,500,Balance amount pending
+FEE000150,STU00087,Transport Fee,Semester Fee,2022-2023,1,6462,2025-03-22,Partially Paid,45,500,Balance amount pending
+FEE000151,STU00088,Transport Fee,Semester Fee,2022-2023,3,10053,2025-02-06,Partially Paid,15,0,Balance amount pending
+FEE000152,STU00089,Exam Fee,One-time,2022-2023,1,1614,2025-01-21,Paid,30,0,Payment completed on time
+FEE000153,STU00090,Hostel Fee,Semester Fee,2024-2025,7,26286,2024-04-05,Overdue,45,500,Payment overdue - reminder sent
+FEE000154,STU00090,Exam Fee,One-time,2024-2025,7,2341,2023-08-31,Paid,45,0,Payment completed on time
+FEE000155,STU00091,Transport Fee,Semester Fee,2023-2024,7,9432,2024-07-12,Unpaid,15,100,Awaiting payment
+FEE000156,STU00092,Tuition Fee,Semester Fee,2023-2024,5,29577,2024-08-01,Overdue,45,500,Payment overdue - reminder sent
+FEE000157,STU00092,Library Fee,Annual Fee,2023-2024,5,674,2023-11-28,Unpaid,30,100,Awaiting payment
+FEE000158,STU00093,Exam Fee,One-time,2023-2024,5,1172,2024-10-27,Paid,60,0,Payment completed on time
+FEE000159,STU00094,Hostel Fee,Semester Fee,2022-2023,2,19932,2023-12-05,Partially Paid,45,500,Balance amount pending
+FEE000160,STU00094,Library Fee,Annual Fee,2022-2023,2,951,2025-03-03,Paid,30,0,Payment completed on time
+FEE000161,STU00094,Tuition Fee,Semester Fee,2022-2023,2,30230,2024-03-27,Paid,60,0,Payment completed on time
+FEE000162,STU00095,Transport Fee,Semester Fee,2023-2024,8,7052,2024-05-16,Paid,30,0,Payment completed on time
+FEE000163,STU00096,Exam Fee,One-time,2023-2024,6,819,2023-08-02,Unpaid,15,0,Awaiting payment
+FEE000164,STU00096,Tuition Fee,Semester Fee,2023-2024,6,31346,2024-01-03,Paid,60,0,Payment completed on time
+FEE000165,STU00097,Library Fee,Annual Fee,2022-2023,6,984,2024-05-11,Overdue,45,250,Payment overdue - reminder sent
+FEE000166,STU00097,Transport Fee,Semester Fee,2022-2023,6,11620,2024-04-18,Partially Paid,45,500,Balance amount pending
+FEE000167,STU00097,Hostel Fee,Semester Fee,2022-2023,6,30400,2025-02-15,Paid,45,0,Payment completed on time
+FEE000168,STU00098,Tuition Fee,Semester Fee,2023-2024,7,54944,2024-07-16,Partially Paid,15,0,Balance amount pending
+FEE000169,STU00098,Library Fee,Annual Fee,2023-2024,7,1389,2024-11-25,Unpaid,30,250,Awaiting payment
+FEE000170,STU00099,Library Fee,Annual Fee,2024-2025,5,1027,2024-07-28,Partially Paid,15,250,Balance amount pending
+FEE000171,STU00099,Exam Fee,One-time,2024-2025,5,834,2025-03-10,Unpaid,15,250,Awaiting payment
+FEE000172,STU00100,Hostel Fee,Semester Fee,2022-2023,7,31112,2025-02-17,Paid,45,0,Payment completed on time
+FEE000173,STU00100,Exam Fee,One-time,2022-2023,7,1676,2024-09-30,Paid,60,0,Payment completed on time
+FEE000174,STU00101,Library Fee,Annual Fee,2022-2023,5,1229,2023-10-25,Paid,30,0,Payment completed on time
+FEE000175,STU00101,Hostel Fee,Semester Fee,2022-2023,5,34316,2023-08-29,Unpaid,60,100,Awaiting payment
+FEE000176,STU00102,Tuition Fee,Semester Fee,2023-2024,6,40787,2024-02-05,Partially Paid,30,0,Balance amount pending
+FEE000177,STU00102,Exam Fee,One-time,2023-2024,6,1016,2024-08-19,Paid,30,0,Payment completed on time
+FEE000178,STU00103,Exam Fee,One-time,2022-2023,1,1251,2024-02-19,Overdue,15,100,Payment overdue - reminder sent
+FEE000179,STU00103,Transport Fee,Semester Fee,2022-2023,1,14757,2025-03-10,Overdue,15,250,Payment overdue - reminder sent
+FEE000180,STU00104,Library Fee,Annual Fee,2023-2024,8,1284,2025-02-05,Paid,45,0,Payment completed on time
+FEE000181,STU00105,Exam Fee,One-time,2022-2023,6,2455,2024-01-25,Partially Paid,45,0,Balance amount pending
+FEE000182,STU00105,Library Fee,Annual Fee,2022-2023,6,797,2023-08-29,Paid,15,0,Payment completed on time
+FEE000183,STU00106,Library Fee,Annual Fee,2024-2025,7,1262,2023-09-27,Unpaid,30,250,Awaiting payment
+FEE000184,STU00106,Hostel Fee,Semester Fee,2024-2025,7,30458,2025-01-11,Paid,45,0,Payment completed on time
+FEE000185,STU00107,Library Fee,Annual Fee,2023-2024,1,1048,2023-12-12,Overdue,60,250,Payment overdue - reminder sent
+FEE000186,STU00108,Hostel Fee,Semester Fee,2024-2025,3,21492,2024-07-09,Paid,60,0,Payment completed on time
+FEE000187,STU00108,Library Fee,Annual Fee,2024-2025,3,823,2023-10-27,Unpaid,30,500,Awaiting payment
+FEE000188,STU00109,Hostel Fee,Semester Fee,2023-2024,3,22779,2023-07-06,Unpaid,45,0,Awaiting payment
+FEE000189,STU00109,Transport Fee,Semester Fee,2023-2024,3,10480,2025-01-08,Overdue,30,500,Payment overdue - reminder sent
+FEE000190,STU00110,Exam Fee,One-time,2023-2024,6,2459,2024-05-07,Partially Paid,30,100,Balance amount pending
+FEE000191,STU00110,Tuition Fee,Semester Fee,2023-2024,6,28444,2023-12-01,Overdue,60,250,Payment overdue - reminder sent
+FEE000192,STU00111,Tuition Fee,Semester Fee,2022-2023,5,50708,2024-05-11,Overdue,60,250,Payment overdue - reminder sent
+FEE000193,STU00112,Exam Fee,One-time,2023-2024,6,1881,2024-03-16,Unpaid,30,500,Awaiting payment
+FEE000194,STU00112,Tuition Fee,Semester Fee,2023-2024,6,31377,2023-10-13,Unpaid,15,250,Awaiting payment
+FEE000195,STU00113,Hostel Fee,Semester Fee,2024-2025,1,32479,2024-10-07,Unpaid,30,100,Awaiting payment
+FEE000196,STU00113,Library Fee,Annual Fee,2024-2025,1,723,2023-12-18,Paid,45,0,Payment completed on time
+FEE000197,STU00114,Tuition Fee,Semester Fee,2024-2025,7,52991,2023-11-20,Paid,15,0,Payment completed on time
+FEE000198,STU00114,Hostel Fee,Semester Fee,2024-2025,7,29651,2024-09-28,Partially Paid,15,0,Balance amount pending
+FEE000199,STU00114,Exam Fee,One-time,2024-2025,7,1855,2025-03-27,Unpaid,60,100,Awaiting payment
+FEE000200,STU00115,Hostel Fee,Semester Fee,2024-2025,5,21892,2024-02-02,Overdue,60,250,Payment overdue - reminder sent
+FEE000201,STU00115,Tuition Fee,Semester Fee,2024-2025,5,36304,2025-03-30,Overdue,15,500,Payment overdue - reminder sent
+FEE000202,STU00116,Transport Fee,Semester Fee,2023-2024,2,12018,2023-06-12,Paid,15,0,Payment completed on time
+FEE000203,STU00116,Exam Fee,One-time,2023-2024,2,969,2023-10-03,Overdue,30,0,Payment overdue - reminder sent
+FEE000204,STU00117,Library Fee,Annual Fee,2022-2023,1,1210,2023-09-05,Partially Paid,60,500,Balance amount pending
+FEE000205,STU00117,Exam Fee,One-time,2022-2023,1,2120,2024-08-18,Unpaid,30,0,Awaiting payment
+FEE000206,STU00117,Hostel Fee,Semester Fee,2022-2023,1,28657,2023-08-05,Partially Paid,60,0,Balance amount pending
+FEE000207,STU00118,Library Fee,Annual Fee,2022-2023,4,565,2024-11-13,Paid,30,0,Payment completed on time
+FEE000208,STU00118,Exam Fee,One-time,2022-2023,4,2148,2023-09-29,Partially Paid,30,0,Balance amount pending
+FEE000209,STU00119,Exam Fee,One-time,2023-2024,8,880,2023-10-10,Partially Paid,30,0,Balance amount pending
+FEE000210,STU00119,Transport Fee,Semester Fee,2023-2024,8,10206,2023-07-06,Paid,15,0,Payment completed on time
+FEE000211,STU00119,Tuition Fee,Semester Fee,2023-2024,8,58170,2024-04-01,Unpaid,30,500,Awaiting payment
+FEE000212,STU00120,Hostel Fee,Semester Fee,2024-2025,2,27850,2023-07-18,Unpaid,60,100,Awaiting payment
+FEE000213,STU00121,Exam Fee,One-time,2024-2025,6,1521,2025-02-10,Partially Paid,15,0,Balance amount pending
+FEE000214,STU00121,Transport Fee,Semester Fee,2024-2025,6,9884,2023-07-08,Partially Paid,30,250,Balance amount pending
+FEE000215,STU00121,Library Fee,Annual Fee,2024-2025,6,1376,2024-01-07,Partially Paid,30,250,Balance amount pending
+FEE000216,STU00122,Hostel Fee,Semester Fee,2023-2024,6,20436,2024-12-15,Unpaid,45,500,Awaiting payment
+FEE000217,STU00122,Exam Fee,One-time,2023-2024,6,2130,2023-11-15,Overdue,60,0,Payment overdue - reminder sent
+FEE000218,STU00123,Exam Fee,One-time,2024-2025,7,1897,2023-12-26,Paid,45,0,Payment completed on time
+FEE000219,STU00123,Hostel Fee,Semester Fee,2024-2025,7,24312,2024-06-16,Partially Paid,60,100,Balance amount pending
+FEE000220,STU00124,Exam Fee,One-time,2024-2025,5,853,2025-02-08,Partially Paid,15,250,Balance amount pending
+FEE000221,STU00124,Library Fee,Annual Fee,2024-2025,5,627,2024-11-26,Paid,60,0,Payment completed on time
+FEE000222,STU00125,Transport Fee,Semester Fee,2023-2024,6,7457,2024-06-06,Unpaid,45,100,Awaiting payment
+FEE000223,STU00126,Transport Fee,Semester Fee,2024-2025,6,6161,2023-09-09,Overdue,30,500,Payment overdue - reminder sent
+FEE000224,STU00127,Tuition Fee,Semester Fee,2024-2025,5,36516,2024-11-21,Unpaid,60,0,Awaiting payment
+FEE000225,STU00128,Transport Fee,Semester Fee,2023-2024,1,10440,2025-02-12,Paid,15,0,Payment completed on time
+FEE000226,STU00128,Library Fee,Annual Fee,2023-2024,1,674,2024-04-21,Overdue,30,250,Payment overdue - reminder sent
+FEE000227,STU00128,Exam Fee,One-time,2023-2024,1,2450,2024-11-26,Overdue,60,100,Payment overdue - reminder sent
+FEE000228,STU00129,Tuition Fee,Semester Fee,2024-2025,8,33281,2023-10-25,Overdue,45,0,Payment overdue - reminder sent
+FEE000229,STU00129,Hostel Fee,Semester Fee,2024-2025,8,30129,2024-02-11,Overdue,60,100,Payment overdue - reminder sent
+FEE000230,STU00130,Transport Fee,Semester Fee,2024-2025,2,14228,2024-03-20,Unpaid,60,100,Awaiting payment
+FEE000231,STU00130,Exam Fee,One-time,2024-2025,2,1425,2025-03-12,Paid,45,0,Payment completed on time
+FEE000232,STU00131,Transport Fee,Semester Fee,2022-2023,8,7302,2023-08-18,Partially Paid,15,100,Balance amount pending
+FEE000233,STU00131,Tuition Fee,Semester Fee,2022-2023,8,28762,2023-08-26,Unpaid,60,0,Awaiting payment
+FEE000234,STU00132,Library Fee,Annual Fee,2023-2024,4,991,2024-10-22,Paid,60,0,Payment completed on time
+FEE000235,STU00132,Hostel Fee,Semester Fee,2023-2024,4,18455,2025-02-21,Partially Paid,15,500,Balance amount pending
+FEE000236,STU00133,Transport Fee,Semester Fee,2022-2023,4,14652,2025-02-13,Paid,60,0,Payment completed on time
+FEE000237,STU00133,Hostel Fee,Semester Fee,2022-2023,4,23522,2024-11-18,Partially Paid,30,0,Balance amount pending
+FEE000238,STU00133,Library Fee,Annual Fee,2022-2023,4,875,2023-10-15,Unpaid,15,500,Awaiting payment
+FEE000239,STU00134,Exam Fee,One-time,2022-2023,7,1564,2023-09-24,Unpaid,30,0,Awaiting payment
+FEE000240,STU00134,Hostel Fee,Semester Fee,2022-2023,7,27504,2024-04-02,Overdue,45,250,Payment overdue - reminder sent
+FEE000241,STU00135,Tuition Fee,Semester Fee,2024-2025,3,50796,2024-01-09,Unpaid,15,500,Awaiting payment
+FEE000242,STU00136,Exam Fee,One-time,2024-2025,3,812,2025-02-20,Overdue,45,250,Payment overdue - reminder sent
+FEE000243,STU00136,Tuition Fee,Semester Fee,2024-2025,3,48192,2023-09-18,Paid,45,0,Payment completed on time
+FEE000244,STU00136,Hostel Fee,Semester Fee,2024-2025,3,24100,2024-07-16,Unpaid,15,0,Awaiting payment
+FEE000245,STU00137,Exam Fee,One-time,2024-2025,8,973,2024-11-23,Partially Paid,60,0,Balance amount pending
+FEE000246,STU00137,Hostel Fee,Semester Fee,2024-2025,8,33971,2023-06-08,Partially Paid,45,100,Balance amount pending
+FEE000247,STU00138,Exam Fee,One-time,2023-2024,6,1412,2024-06-08,Overdue,30,250,Payment overdue - reminder sent
+FEE000248,STU00138,Transport Fee,Semester Fee,2023-2024,6,7780,2024-08-23,Overdue,30,100,Payment overdue - reminder sent
+FEE000249,STU00139,Exam Fee,One-time,2022-2023,4,1535,2023-12-21,Paid,30,0,Payment completed on time
+FEE000250,STU00139,Tuition Fee,Semester Fee,2022-2023,4,43671,2023-07-12,Partially Paid,60,500,Balance amount pending
+FEE000251,STU00140,Tuition Fee,Semester Fee,2024-2025,3,38041,2024-10-03,Unpaid,15,500,Awaiting payment
+FEE000252,STU00140,Hostel Fee,Semester Fee,2024-2025,3,34025,2024-12-15,Overdue,30,250,Payment overdue - reminder sent
+FEE000253,STU00141,Library Fee,Annual Fee,2022-2023,6,634,2023-09-21,Paid,15,0,Payment completed on time
+FEE000254,STU00141,Exam Fee,One-time,2022-2023,6,1058,2023-11-07,Unpaid,15,100,Awaiting payment
+FEE000255,STU00142,Transport Fee,Semester Fee,2022-2023,7,13039,2025-02-01,Paid,60,0,Payment completed on time
+FEE000256,STU00143,Transport Fee,Semester Fee,2022-2023,6,13961,2023-08-24,Overdue,30,100,Payment overdue - reminder sent
+FEE000257,STU00143,Library Fee,Annual Fee,2022-2023,6,1246,2024-11-05,Partially Paid,30,250,Balance amount pending
+FEE000258,STU00144,Transport Fee,Semester Fee,2022-2023,2,10052,2024-08-13,Partially Paid,60,0,Balance amount pending
+FEE000259,STU00145,Library Fee,Annual Fee,2024-2025,7,1375,2025-01-26,Partially Paid,30,0,Balance amount pending
+FEE000260,STU00145,Hostel Fee,Semester Fee,2024-2025,7,22335,2024-07-15,Paid,45,0,Payment completed on time
+FEE000261,STU00145,Tuition Fee,Semester Fee,2024-2025,7,37594,2023-10-28,Overdue,15,100,Payment overdue - reminder sent
+FEE000262,STU00146,Tuition Fee,Semester Fee,2024-2025,6,49926,2024-07-22,Unpaid,30,100,Awaiting payment
+FEE000263,STU00147,Exam Fee,One-time,2024-2025,4,925,2024-11-04,Overdue,15,250,Payment overdue - reminder sent
+FEE000264,STU00147,Library Fee,Annual Fee,2024-2025,4,612,2024-03-02,Unpaid,45,250,Awaiting payment
+FEE000265,STU00148,Hostel Fee,Semester Fee,2024-2025,8,19558,2023-12-04,Paid,15,0,Payment completed on time
+FEE000266,STU00148,Transport Fee,Semester Fee,2024-2025,8,6854,2024-04-25,Partially Paid,45,500,Balance amount pending
+FEE000267,STU00149,Library Fee,Annual Fee,2024-2025,5,941,2023-12-07,Unpaid,60,250,Awaiting payment
+FEE000268,STU00149,Tuition Fee,Semester Fee,2024-2025,5,46907,2024-04-07,Paid,15,0,Payment completed on time
+FEE000269,STU00150,Library Fee,Annual Fee,2023-2024,5,1288,2023-10-12,Unpaid,45,250,Awaiting payment
+FEE000270,STU00151,Library Fee,Annual Fee,2024-2025,5,1165,2024-03-09,Partially Paid,60,0,Balance amount pending
+FEE000271,STU00151,Transport Fee,Semester Fee,2024-2025,5,7742,2023-10-12,Paid,15,0,Payment completed on time
+FEE000272,STU00151,Tuition Fee,Semester Fee,2024-2025,5,37480,2023-12-15,Overdue,15,0,Payment overdue - reminder sent
+FEE000273,STU00152,Library Fee,Annual Fee,2024-2025,2,1242,2024-09-28,Partially Paid,30,0,Balance amount pending
+FEE000274,STU00152,Transport Fee,Semester Fee,2024-2025,2,8094,2023-12-14,Overdue,45,250,Payment overdue - reminder sent
+FEE000275,STU00152,Hostel Fee,Semester Fee,2024-2025,2,29993,2024-09-02,Paid,60,0,Payment completed on time
+FEE000276,STU00153,Exam Fee,One-time,2024-2025,7,1658,2024-11-18,Paid,30,0,Payment completed on time
+FEE000277,STU00154,Transport Fee,Semester Fee,2022-2023,8,6744,2024-12-31,Paid,30,0,Payment completed on time
+FEE000278,STU00154,Hostel Fee,Semester Fee,2022-2023,8,31025,2024-10-19,Paid,30,0,Payment completed on time
+FEE000279,STU00154,Exam Fee,One-time,2022-2023,8,1696,2024-11-03,Overdue,60,500,Payment overdue - reminder sent
+FEE000280,STU00155,Transport Fee,Semester Fee,2024-2025,5,6058,2023-11-11,Partially Paid,15,500,Balance amount pending
+FEE000281,STU00155,Hostel Fee,Semester Fee,2024-2025,5,34509,2024-11-19,Unpaid,45,100,Awaiting payment
+FEE000282,STU00155,Tuition Fee,Semester Fee,2024-2025,5,44422,2024-03-01,Paid,30,0,Payment completed on time
+FEE000283,STU00156,Tuition Fee,Semester Fee,2024-2025,4,59967,2024-01-30,Unpaid,15,100,Awaiting payment
+FEE000284,STU00157,Hostel Fee,Semester Fee,2024-2025,1,19688,2025-03-19,Partially Paid,30,0,Balance amount pending
+FEE000285,STU00157,Transport Fee,Semester Fee,2024-2025,1,6022,2025-03-26,Unpaid,45,250,Awaiting payment
+FEE000286,STU00158,Library Fee,Annual Fee,2024-2025,5,770,2023-10-15,Overdue,45,250,Payment overdue - reminder sent
+FEE000287,STU00159,Tuition Fee,Semester Fee,2024-2025,6,48296,2024-01-11,Unpaid,30,250,Awaiting payment
+FEE000288,STU00160,Library Fee,Annual Fee,2022-2023,8,1173,2025-01-18,Paid,60,0,Payment completed on time
+FEE000289,STU00161,Library Fee,Annual Fee,2023-2024,4,1336,2024-08-26,Partially Paid,45,250,Balance amount pending
+FEE000290,STU00161,Hostel Fee,Semester Fee,2023-2024,4,24682,2025-01-16,Overdue,30,500,Payment overdue - reminder sent
+FEE000291,STU00162,Exam Fee,One-time,2024-2025,8,1554,2023-10-30,Overdue,15,500,Payment overdue - reminder sent
+FEE000292,STU00163,Exam Fee,One-time,2023-2024,2,1178,2023-11-28,Partially Paid,60,100,Balance amount pending
+FEE000293,STU00164,Tuition Fee,Semester Fee,2023-2024,7,35677,2023-11-29,Overdue,30,0,Payment overdue - reminder sent
+FEE000294,STU00164,Transport Fee,Semester Fee,2023-2024,7,8351,2023-08-13,Overdue,30,500,Payment overdue - reminder sent
+FEE000295,STU00165,Tuition Fee,Semester Fee,2022-2023,4,25772,2025-02-07,Paid,60,0,Payment completed on time
+FEE000296,STU00165,Hostel Fee,Semester Fee,2022-2023,4,30582,2023-06-22,Paid,15,0,Payment completed on time
+FEE000297,STU00166,Hostel Fee,Semester Fee,2022-2023,4,26137,2023-08-25,Unpaid,30,0,Awaiting payment
+FEE000298,STU00167,Tuition Fee,Semester Fee,2023-2024,1,47176,2023-08-27,Partially Paid,30,500,Balance amount pending
+FEE000299,STU00168,Exam Fee,One-time,2022-2023,3,1479,2024-10-03,Partially Paid,30,0,Balance amount pending
+FEE000300,STU00168,Hostel Fee,Semester Fee,2022-2023,3,26764,2025-03-04,Paid,15,0,Payment completed on time
+FEE000301,STU00168,Library Fee,Annual Fee,2022-2023,3,1344,2023-07-16,Paid,45,0,Payment completed on time
+FEE000302,STU00169,Library Fee,Annual Fee,2024-2025,7,1407,2024-07-30,Partially Paid,15,100,Balance amount pending
+FEE000303,STU00170,Hostel Fee,Semester Fee,2024-2025,8,31996,2024-06-29,Partially Paid,45,250,Balance amount pending
+FEE000304,STU00171,Exam Fee,One-time,2022-2023,7,2206,2023-09-24,Overdue,30,0,Payment overdue - reminder sent
+FEE000305,STU00172,Tuition Fee,Semester Fee,2023-2024,3,43468,2024-05-31,Paid,45,0,Payment completed on time
+FEE000306,STU00173,Transport Fee,Semester Fee,2023-2024,3,7389,2023-07-15,Partially Paid,30,500,Balance amount pending
+FEE000307,STU00174,Transport Fee,Semester Fee,2023-2024,1,12967,2023-11-01,Unpaid,45,250,Awaiting payment
+FEE000308,STU00174,Hostel Fee,Semester Fee,2023-2024,1,21405,2024-03-04,Overdue,45,250,Payment overdue - reminder sent
+FEE000309,STU00174,Library Fee,Annual Fee,2023-2024,1,1330,2023-08-18,Paid,30,0,Payment completed on time
+FEE000310,STU00175,Transport Fee,Semester Fee,2023-2024,4,8421,2024-07-04,Overdue,60,0,Payment overdue - reminder sent
+FEE000311,STU00176,Library Fee,Annual Fee,2022-2023,3,937,2024-03-12,Partially Paid,15,250,Balance amount pending
+FEE000312,STU00177,Hostel Fee,Semester Fee,2022-2023,1,30616,2024-05-27,Unpaid,60,500,Awaiting payment
+FEE000313,STU00178,Exam Fee,One-time,2024-2025,2,1083,2025-03-31,Partially Paid,60,500,Balance amount pending
+FEE000314,STU00178,Transport Fee,Semester Fee,2024-2025,2,15000,2024-10-22,Overdue,30,500,Payment overdue - reminder sent
+FEE000315,STU00179,Library Fee,Annual Fee,2022-2023,2,1232,2024-08-05,Partially Paid,15,100,Balance amount pending
+FEE000316,STU00180,Tuition Fee,Semester Fee,2024-2025,6,26124,2024-06-06,Overdue,30,0,Payment overdue - reminder sent
+FEE000317,STU00180,Hostel Fee,Semester Fee,2024-2025,6,19952,2024-05-23,Unpaid,30,250,Awaiting payment
+FEE000318,STU00181,Hostel Fee,Semester Fee,2024-2025,7,25946,2024-01-02,Partially Paid,15,100,Balance amount pending
+FEE000319,STU00181,Exam Fee,One-time,2024-2025,7,1040,2023-10-25,Overdue,15,500,Payment overdue - reminder sent
+FEE000320,STU00182,Tuition Fee,Semester Fee,2023-2024,2,29834,2024-10-01,Partially Paid,15,100,Balance amount pending
+FEE000321,STU00182,Library Fee,Annual Fee,2023-2024,2,874,2023-10-23,Paid,30,0,Payment completed on time
+FEE000322,STU00183,Tuition Fee,Semester Fee,2024-2025,5,52295,2023-11-01,Partially Paid,60,100,Balance amount pending
+FEE000323,STU00184,Transport Fee,Semester Fee,2022-2023,7,11526,2024-08-28,Paid,45,0,Payment completed on time
+FEE000324,STU00184,Exam Fee,One-time,2022-2023,7,1027,2023-11-07,Paid,15,0,Payment completed on time
+FEE000325,STU00184,Hostel Fee,Semester Fee,2022-2023,7,23687,2024-10-28,Partially Paid,15,500,Balance amount pending
+FEE000326,STU00185,Exam Fee,One-time,2024-2025,6,1971,2024-10-26,Unpaid,30,500,Awaiting payment
+FEE000327,STU00185,Transport Fee,Semester Fee,2024-2025,6,8569,2024-03-05,Paid,60,0,Payment completed on time
+FEE000328,STU00186,Hostel Fee,Semester Fee,2023-2024,5,31120,2025-02-23,Paid,30,0,Payment completed on time
+FEE000329,STU00187,Hostel Fee,Semester Fee,2022-2023,2,33349,2024-10-01,Unpaid,60,500,Awaiting payment
+FEE000330,STU00187,Tuition Fee,Semester Fee,2022-2023,2,35801,2023-07-26,Unpaid,60,100,Awaiting payment
+FEE000331,STU00188,Tuition Fee,Semester Fee,2024-2025,4,30099,2024-06-06,Unpaid,15,100,Awaiting payment
+FEE000332,STU00188,Library Fee,Annual Fee,2024-2025,4,788,2023-11-14,Paid,15,0,Payment completed on time
+FEE000333,STU00189,Library Fee,Annual Fee,2023-2024,7,511,2024-04-12,Partially Paid,30,0,Balance amount pending
+FEE000334,STU00190,Transport Fee,Semester Fee,2023-2024,5,7393,2025-01-04,Paid,60,0,Payment completed on time
+FEE000335,STU00191,Tuition Fee,Semester Fee,2023-2024,6,45616,2023-09-04,Unpaid,15,250,Awaiting payment
+FEE000336,STU00192,Exam Fee,One-time,2024-2025,2,1444,2024-07-05,Unpaid,30,0,Awaiting payment
+FEE000337,STU00192,Hostel Fee,Semester Fee,2024-2025,2,28856,2024-07-22,Paid,30,0,Payment completed on time
+FEE000338,STU00193,Library Fee,Annual Fee,2022-2023,7,1315,2024-06-26,Overdue,15,250,Payment overdue - reminder sent
+FEE000339,STU00194,Hostel Fee,Semester Fee,2023-2024,8,33175,2023-08-20,Paid,30,0,Payment completed on time
+FEE000340,STU00195,Hostel Fee,Semester Fee,2022-2023,5,23277,2024-10-26,Unpaid,60,100,Awaiting payment
+FEE000341,STU00196,Transport Fee,Semester Fee,2023-2024,6,13059,2023-07-11,Overdue,30,100,Payment overdue - reminder sent
+FEE000342,STU00196,Library Fee,Annual Fee,2023-2024,6,1125,2025-02-11,Paid,30,0,Payment completed on time
+FEE000343,STU00197,Exam Fee,One-time,2023-2024,7,1092,2024-04-12,Paid,60,0,Payment completed on time
+FEE000344,STU00197,Tuition Fee,Semester Fee,2023-2024,7,31167,2024-09-08,Unpaid,30,250,Awaiting payment
+FEE000345,STU00197,Library Fee,Annual Fee,2023-2024,7,665,2023-08-09,Unpaid,45,250,Awaiting payment
+FEE000346,STU00198,Tuition Fee,Semester Fee,2024-2025,6,36743,2024-09-14,Unpaid,60,250,Awaiting payment
+FEE000347,STU00199,Hostel Fee,Semester Fee,2023-2024,3,33999,2023-07-11,Unpaid,45,500,Awaiting payment
+FEE000348,STU00199,Tuition Fee,Semester Fee,2023-2024,3,51806,2025-02-24,Partially Paid,60,250,Balance amount pending
+FEE000349,STU00200,Library Fee,Annual Fee,2023-2024,3,585,2024-07-28,Overdue,45,0,Payment overdue - reminder sent
+FEE000350,STU00200,Transport Fee,Semester Fee,2023-2024,3,6934,2024-02-06,Paid,30,0,Payment completed on time
+FEE000351,STU00200,Hostel Fee,Semester Fee,2023-2024,3,21450,2024-03-24,Overdue,30,500,Payment overdue - reminder sent
+FEE000352,STU00201,Hostel Fee,Semester Fee,2024-2025,8,30721,2024-09-16,Paid,45,0,Payment completed on time
+FEE000353,STU00202,Exam Fee,One-time,2024-2025,7,1023,2023-08-27,Partially Paid,15,500,Balance amount pending
+FEE000354,STU00202,Library Fee,Annual Fee,2024-2025,7,1286,2024-08-17,Partially Paid,60,250,Balance amount pending
+FEE000355,STU00203,Transport Fee,Semester Fee,2023-2024,4,11610,2025-02-08,Overdue,30,500,Payment overdue - reminder sent
+FEE000356,STU00204,Transport Fee,Semester Fee,2024-2025,7,13447,2023-07-10,Partially Paid,60,100,Balance amount pending
+FEE000357,STU00205,Transport Fee,Semester Fee,2022-2023,1,6513,2025-02-05,Overdue,15,250,Payment overdue - reminder sent
+FEE000358,STU00206,Exam Fee,One-time,2024-2025,6,910,2024-01-03,Paid,60,0,Payment completed on time
+FEE000359,STU00206,Hostel Fee,Semester Fee,2024-2025,6,26842,2024-02-14,Partially Paid,15,100,Balance amount pending
+FEE000360,STU00207,Transport Fee,Semester Fee,2023-2024,6,12636,2023-08-23,Unpaid,60,500,Awaiting payment
+FEE000361,STU00208,Hostel Fee,Semester Fee,2024-2025,5,19761,2023-09-03,Overdue,45,250,Payment overdue - reminder sent
+FEE000362,STU00208,Transport Fee,Semester Fee,2024-2025,5,8695,2023-12-21,Unpaid,60,500,Awaiting payment
+FEE000363,STU00208,Tuition Fee,Semester Fee,2024-2025,5,56162,2024-11-30,Partially Paid,60,250,Balance amount pending
+FEE000364,STU00209,Exam Fee,One-time,2024-2025,6,2403,2025-02-01,Partially Paid,15,100,Balance amount pending
+FEE000365,STU00209,Tuition Fee,Semester Fee,2024-2025,6,46216,2024-04-20,Paid,30,0,Payment completed on time
+FEE000366,STU00209,Transport Fee,Semester Fee,2024-2025,6,13514,2023-10-30,Overdue,45,0,Payment overdue - reminder sent
+FEE000367,STU00210,Transport Fee,Semester Fee,2022-2023,7,13381,2023-10-07,Overdue,15,0,Payment overdue - reminder sent
+FEE000368,STU00210,Tuition Fee,Semester Fee,2022-2023,7,39327,2023-12-10,Overdue,30,500,Payment overdue - reminder sent
+FEE000369,STU00211,Transport Fee,Semester Fee,2022-2023,7,9436,2023-12-13,Paid,45,0,Payment completed on time
+FEE000370,STU00212,Tuition Fee,Semester Fee,2023-2024,3,45117,2024-10-27,Paid,60,0,Payment completed on time
+FEE000371,STU00212,Transport Fee,Semester Fee,2023-2024,3,13471,2024-07-28,Overdue,45,250,Payment overdue - reminder sent
+FEE000372,STU00213,Exam Fee,One-time,2024-2025,4,1160,2024-09-12,Overdue,45,100,Payment overdue - reminder sent
+FEE000373,STU00213,Transport Fee,Semester Fee,2024-2025,4,8664,2024-12-07,Overdue,60,250,Payment overdue - reminder sent
+FEE000374,STU00213,Tuition Fee,Semester Fee,2024-2025,4,53671,2025-03-11,Unpaid,15,0,Awaiting payment
+FEE000375,STU00214,Tuition Fee,Semester Fee,2024-2025,7,26076,2025-02-21,Overdue,15,500,Payment overdue - reminder sent
+FEE000376,STU00215,Library Fee,Annual Fee,2022-2023,8,954,2024-10-28,Paid,45,0,Payment completed on time
+FEE000377,STU00215,Tuition Fee,Semester Fee,2022-2023,8,52567,2024-01-03,Partially Paid,60,500,Balance amount pending
+FEE000378,STU00215,Transport Fee,Semester Fee,2022-2023,8,7875,2023-12-18,Overdue,15,250,Payment overdue - reminder sent
+FEE000379,STU00216,Exam Fee,One-time,2023-2024,1,815,2024-06-18,Partially Paid,45,250,Balance amount pending
+FEE000380,STU00216,Library Fee,Annual Fee,2023-2024,1,1400,2024-02-26,Unpaid,60,100,Awaiting payment
+FEE000381,STU00217,Exam Fee,One-time,2024-2025,7,866,2023-06-16,Paid,30,0,Payment completed on time
+FEE000382,STU00218,Library Fee,Annual Fee,2023-2024,5,843,2023-11-22,Overdue,30,500,Payment overdue - reminder sent
+FEE000383,STU00218,Transport Fee,Semester Fee,2023-2024,5,9156,2025-02-21,Overdue,15,500,Payment overdue - reminder sent
+FEE000384,STU00219,Exam Fee,One-time,2024-2025,4,2291,2023-11-25,Overdue,45,100,Payment overdue - reminder sent
+FEE000385,STU00220,Hostel Fee,Semester Fee,2023-2024,1,22139,2024-10-29,Paid,60,0,Payment completed on time
+FEE000386,STU00220,Tuition Fee,Semester Fee,2023-2024,1,42054,2024-12-18,Partially Paid,45,100,Balance amount pending
+FEE000387,STU00221,Tuition Fee,Semester Fee,2022-2023,1,26680,2024-08-21,Paid,30,0,Payment completed on time
+FEE000388,STU00222,Library Fee,Annual Fee,2022-2023,1,1224,2024-12-08,Paid,60,0,Payment completed on time
+FEE000389,STU00223,Hostel Fee,Semester Fee,2023-2024,4,32867,2025-03-11,Unpaid,30,100,Awaiting payment
+FEE000390,STU00224,Transport Fee,Semester Fee,2023-2024,3,9175,2024-11-30,Partially Paid,60,250,Balance amount pending
+FEE000391,STU00225,Transport Fee,Semester Fee,2023-2024,1,7359,2023-10-26,Paid,15,0,Payment completed on time
+FEE000392,STU00226,Exam Fee,One-time,2022-2023,3,2020,2023-10-04,Paid,30,0,Payment completed on time
+FEE000393,STU00227,Transport Fee,Semester Fee,2023-2024,1,7520,2023-08-19,Overdue,45,100,Payment overdue - reminder sent
+FEE000394,STU00227,Hostel Fee,Semester Fee,2023-2024,1,30805,2023-09-12,Overdue,15,500,Payment overdue - reminder sent
+FEE000395,STU00228,Exam Fee,One-time,2022-2023,1,2081,2023-08-18,Partially Paid,60,500,Balance amount pending
+FEE000396,STU00229,Exam Fee,One-time,2024-2025,6,1168,2024-04-01,Paid,30,0,Payment completed on time
+FEE000397,STU00229,Hostel Fee,Semester Fee,2024-2025,6,19030,2023-09-29,Unpaid,45,500,Awaiting payment
+FEE000398,STU00230,Library Fee,Annual Fee,2022-2023,4,1034,2024-02-16,Paid,30,0,Payment completed on time
+FEE000399,STU00230,Tuition Fee,Semester Fee,2022-2023,4,26936,2024-11-30,Paid,30,0,Payment completed on time
+FEE000400,STU00230,Exam Fee,One-time,2022-2023,4,1242,2024-06-08,Paid,30,0,Payment completed on time
+FEE000401,STU00231,Transport Fee,Semester Fee,2024-2025,2,8270,2024-01-12,Paid,30,0,Payment completed on time
+FEE000402,STU00232,Transport Fee,Semester Fee,2023-2024,7,9264,2023-09-03,Unpaid,45,500,Awaiting payment
+FEE000403,STU00232,Exam Fee,One-time,2023-2024,7,2326,2024-10-20,Overdue,60,100,Payment overdue - reminder sent
+FEE000404,STU00233,Hostel Fee,Semester Fee,2023-2024,5,27210,2024-07-07,Paid,45,0,Payment completed on time
+FEE000405,STU00233,Library Fee,Annual Fee,2023-2024,5,669,2023-12-28,Overdue,60,500,Payment overdue - reminder sent
+FEE000406,STU00234,Library Fee,Annual Fee,2023-2024,2,1335,2024-04-22,Paid,60,0,Payment completed on time
+FEE000407,STU00234,Transport Fee,Semester Fee,2023-2024,2,13033,2023-12-22,Unpaid,45,0,Awaiting payment
+FEE000408,STU00235,Hostel Fee,Semester Fee,2024-2025,3,34756,2024-02-15,Overdue,45,250,Payment overdue - reminder sent
+FEE000409,STU00235,Tuition Fee,Semester Fee,2024-2025,3,51103,2023-07-01,Paid,30,0,Payment completed on time
+FEE000410,STU00236,Exam Fee,One-time,2022-2023,5,1532,2024-02-07,Paid,30,0,Payment completed on time
+FEE000411,STU00236,Hostel Fee,Semester Fee,2022-2023,5,30178,2024-06-15,Partially Paid,45,0,Balance amount pending
+FEE000412,STU00237,Transport Fee,Semester Fee,2022-2023,2,6178,2024-05-02,Partially Paid,60,250,Balance amount pending
+FEE000413,STU00238,Library Fee,Annual Fee,2023-2024,4,567,2024-06-29,Unpaid,30,100,Awaiting payment
+FEE000414,STU00239,Library Fee,Annual Fee,2022-2023,3,784,2025-02-12,Paid,60,0,Payment completed on time
+FEE000415,STU00240,Transport Fee,Semester Fee,2022-2023,8,9246,2023-12-19,Paid,60,0,Payment completed on time
+FEE000416,STU00240,Library Fee,Annual Fee,2022-2023,8,1010,2023-07-18,Unpaid,60,0,Awaiting payment
+FEE000417,STU00241,Exam Fee,One-time,2024-2025,5,1150,2025-02-05,Unpaid,60,100,Awaiting payment
+FEE000418,STU00242,Tuition Fee,Semester Fee,2023-2024,6,25304,2024-09-15,Unpaid,30,500,Awaiting payment
+FEE000419,STU00242,Transport Fee,Semester Fee,2023-2024,6,6606,2024-11-28,Paid,45,0,Payment completed on time
+FEE000420,STU00242,Library Fee,Annual Fee,2023-2024,6,1160,2023-06-17,Paid,60,0,Payment completed on time
+FEE000421,STU00243,Exam Fee,One-time,2024-2025,2,2281,2024-04-04,Unpaid,45,250,Awaiting payment
+FEE000422,STU00244,Tuition Fee,Semester Fee,2024-2025,6,57362,2025-02-17,Paid,60,0,Payment completed on time
+FEE000423,STU00244,Transport Fee,Semester Fee,2024-2025,6,10889,2024-09-08,Overdue,15,250,Payment overdue - reminder sent
+FEE000424,STU00245,Tuition Fee,Semester Fee,2022-2023,1,28134,2023-06-11,Partially Paid,15,250,Balance amount pending
+FEE000425,STU00245,Library Fee,Annual Fee,2022-2023,1,1382,2024-08-20,Partially Paid,30,0,Balance amount pending
+FEE000426,STU00245,Exam Fee,One-time,2022-2023,1,1191,2024-06-12,Paid,15,0,Payment completed on time
+FEE000427,STU00246,Tuition Fee,Semester Fee,2023-2024,6,28145,2024-04-07,Paid,45,0,Payment completed on time
+FEE000428,STU00246,Library Fee,Annual Fee,2023-2024,6,837,2025-02-17,Overdue,45,100,Payment overdue - reminder sent
+FEE000429,STU00247,Library Fee,Annual Fee,2022-2023,3,971,2023-10-01,Partially Paid,45,100,Balance amount pending
+FEE000430,STU00248,Exam Fee,One-time,2024-2025,3,1050,2024-11-16,Partially Paid,60,500,Balance amount pending
+FEE000431,STU00248,Library Fee,Annual Fee,2024-2025,3,1499,2024-03-14,Unpaid,60,100,Awaiting payment
+FEE000432,STU00248,Transport Fee,Semester Fee,2024-2025,3,7504,2024-02-26,Unpaid,15,250,Awaiting payment
+FEE000433,STU00249,Hostel Fee,Semester Fee,2023-2024,1,20556,2023-08-16,Overdue,15,100,Payment overdue - reminder sent
+FEE000434,STU00249,Library Fee,Annual Fee,2023-2024,1,513,2024-01-08,Overdue,60,100,Payment overdue - reminder sent
+FEE000435,STU00249,Transport Fee,Semester Fee,2023-2024,1,13989,2023-09-16,Unpaid,30,250,Awaiting payment
+FEE000436,STU00250,Exam Fee,One-time,2024-2025,7,1833,2023-09-17,Partially Paid,30,250,Balance amount pending
+FEE000437,STU00250,Hostel Fee,Semester Fee,2024-2025,7,30634,2024-09-06,Partially Paid,60,100,Balance amount pending
+FEE000438,STU00251,Transport Fee,Semester Fee,2022-2023,8,12931,2023-11-16,Unpaid,15,100,Awaiting payment
+FEE000439,STU00252,Tuition Fee,Semester Fee,2023-2024,2,40765,2023-06-17,Overdue,30,250,Payment overdue - reminder sent
+FEE000440,STU00252,Library Fee,Annual Fee,2023-2024,2,529,2024-09-30,Overdue,45,250,Payment overdue - reminder sent
+FEE000441,STU00253,Library Fee,Annual Fee,2024-2025,3,586,2024-05-28,Overdue,30,100,Payment overdue - reminder sent
+FEE000442,STU00254,Library Fee,Annual Fee,2022-2023,1,1020,2024-05-07,Paid,60,0,Payment completed on time
+FEE000443,STU00254,Exam Fee,One-time,2022-2023,1,1358,2024-06-13,Paid,15,0,Payment completed on time
+FEE000444,STU00255,Exam Fee,One-time,2023-2024,8,1402,2023-12-11,Overdue,30,250,Payment overdue - reminder sent
+FEE000445,STU00255,Hostel Fee,Semester Fee,2023-2024,8,34174,2024-11-13,Overdue,15,0,Payment overdue - reminder sent
+FEE000446,STU00256,Tuition Fee,Semester Fee,2022-2023,3,39390,2023-09-26,Paid,15,0,Payment completed on time
+FEE000447,STU00257,Transport Fee,Semester Fee,2024-2025,5,14718,2023-09-12,Unpaid,30,500,Awaiting payment
+FEE000448,STU00257,Hostel Fee,Semester Fee,2024-2025,5,30842,2024-07-07,Paid,30,0,Payment completed on time
+FEE000449,STU00257,Tuition Fee,Semester Fee,2024-2025,5,42581,2024-10-20,Partially Paid,30,100,Balance amount pending
+FEE000450,STU00258,Transport Fee,Semester Fee,2023-2024,4,6050,2023-09-05,Partially Paid,60,250,Balance amount pending
+FEE000451,STU00258,Library Fee,Annual Fee,2023-2024,4,1373,2024-01-31,Partially Paid,45,0,Balance amount pending
+FEE000452,STU00259,Hostel Fee,Semester Fee,2023-2024,3,28884,2024-09-09,Partially Paid,15,500,Balance amount pending
+FEE000453,STU00260,Transport Fee,Semester Fee,2023-2024,8,8908,2024-02-26,Paid,30,0,Payment completed on time
+FEE000454,STU00260,Tuition Fee,Semester Fee,2023-2024,8,25637,2025-01-29,Unpaid,60,0,Awaiting payment
+FEE000455,STU00261,Hostel Fee,Semester Fee,2024-2025,5,21584,2023-07-17,Paid,45,0,Payment completed on time
+FEE000456,STU00261,Exam Fee,One-time,2024-2025,5,1267,2024-11-19,Partially Paid,30,0,Balance amount pending
+FEE000457,STU00262,Transport Fee,Semester Fee,2024-2025,7,11499,2024-09-06,Overdue,45,250,Payment overdue - reminder sent
+FEE000458,STU00263,Transport Fee,Semester Fee,2024-2025,5,13516,2023-06-14,Unpaid,45,250,Awaiting payment
+FEE000459,STU00263,Library Fee,Annual Fee,2024-2025,5,1412,2024-11-12,Overdue,15,250,Payment overdue - reminder sent
+FEE000460,STU00264,Tuition Fee,Semester Fee,2023-2024,8,39434,2023-10-24,Unpaid,60,0,Awaiting payment
+FEE000461,STU00264,Hostel Fee,Semester Fee,2023-2024,8,26007,2025-01-12,Overdue,45,100,Payment overdue - reminder sent
+FEE000462,STU00264,Exam Fee,One-time,2023-2024,8,2324,2023-08-31,Partially Paid,60,0,Balance amount pending
+FEE000463,STU00265,Library Fee,Annual Fee,2022-2023,4,1481,2024-11-21,Partially Paid,45,250,Balance amount pending
+FEE000464,STU00265,Exam Fee,One-time,2022-2023,4,1478,2024-07-05,Overdue,45,250,Payment overdue - reminder sent
+FEE000465,STU00266,Tuition Fee,Semester Fee,2023-2024,5,59083,2024-05-17,Paid,60,0,Payment completed on time
+FEE000466,STU00267,Library Fee,Annual Fee,2023-2024,7,795,2023-09-21,Paid,60,0,Payment completed on time
+FEE000467,STU00267,Transport Fee,Semester Fee,2023-2024,7,8410,2024-09-20,Partially Paid,45,100,Balance amount pending
+FEE000468,STU00268,Exam Fee,One-time,2024-2025,4,932,2024-03-28,Paid,60,0,Payment completed on time
+FEE000469,STU00268,Transport Fee,Semester Fee,2024-2025,4,6670,2024-01-09,Unpaid,15,0,Awaiting payment
+FEE000470,STU00269,Transport Fee,Semester Fee,2024-2025,3,13050,2024-05-26,Paid,15,0,Payment completed on time
+FEE000471,STU00269,Tuition Fee,Semester Fee,2024-2025,3,41477,2023-10-20,Unpaid,45,100,Awaiting payment
+FEE000472,STU00270,Transport Fee,Semester Fee,2024-2025,2,8337,2023-12-19,Overdue,15,250,Payment overdue - reminder sent
+FEE000473,STU00271,Tuition Fee,Semester Fee,2024-2025,5,56010,2024-05-29,Partially Paid,60,500,Balance amount pending
+FEE000474,STU00272,Tuition Fee,Semester Fee,2023-2024,7,44793,2025-02-01,Unpaid,30,500,Awaiting payment
+FEE000475,STU00272,Transport Fee,Semester Fee,2023-2024,7,11283,2025-01-13,Partially Paid,30,250,Balance amount pending
+FEE000476,STU00273,Exam Fee,One-time,2024-2025,7,1935,2023-12-22,Unpaid,45,0,Awaiting payment
+FEE000477,STU00274,Library Fee,Annual Fee,2024-2025,3,1058,2023-12-05,Overdue,60,0,Payment overdue - reminder sent
+FEE000478,STU00274,Exam Fee,One-time,2024-2025,3,1083,2024-11-21,Overdue,45,250,Payment overdue - reminder sent
+FEE000479,STU00275,Transport Fee,Semester Fee,2022-2023,1,13643,2024-08-04,Overdue,60,0,Payment overdue - reminder sent
+FEE000480,STU00275,Exam Fee,One-time,2022-2023,1,1944,2023-06-28,Overdue,15,100,Payment overdue - reminder sent
+FEE000481,STU00276,Transport Fee,Semester Fee,2023-2024,3,14391,2024-06-17,Partially Paid,45,0,Balance amount pending
+FEE000482,STU00276,Hostel Fee,Semester Fee,2023-2024,3,30866,2023-10-07,Overdue,15,500,Payment overdue - reminder sent
+FEE000483,STU00276,Library Fee,Annual Fee,2023-2024,3,1326,2024-11-12,Overdue,15,0,Payment overdue - reminder sent
+FEE000484,STU00277,Transport Fee,Semester Fee,2023-2024,2,7753,2024-05-07,Paid,45,0,Payment completed on time
+FEE000485,STU00278,Exam Fee,One-time,2023-2024,7,1048,2025-01-19,Paid,30,0,Payment completed on time
+FEE000486,STU00278,Transport Fee,Semester Fee,2023-2024,7,14458,2023-10-26,Overdue,30,100,Payment overdue - reminder sent
+FEE000487,STU00278,Tuition Fee,Semester Fee,2023-2024,7,35143,2024-04-04,Unpaid,15,500,Awaiting payment
+FEE000488,STU00279,Hostel Fee,Semester Fee,2024-2025,4,18001,2023-11-04,Paid,15,0,Payment completed on time
+FEE000489,STU00279,Tuition Fee,Semester Fee,2024-2025,4,41200,2023-12-27,Paid,60,0,Payment completed on time
+FEE000490,STU00279,Exam Fee,One-time,2024-2025,4,850,2024-10-30,Overdue,60,0,Payment overdue - reminder sent
+FEE000491,STU00280,Transport Fee,Semester Fee,2023-2024,2,12628,2024-10-08,Partially Paid,30,250,Balance amount pending
+FEE000492,STU00281,Exam Fee,One-time,2022-2023,3,1099,2025-03-13,Paid,30,0,Payment completed on time
+FEE000493,STU00281,Tuition Fee,Semester Fee,2022-2023,3,34285,2024-02-02,Partially Paid,30,500,Balance amount pending
+FEE000494,STU00281,Hostel Fee,Semester Fee,2022-2023,3,33743,2024-03-23,Unpaid,15,500,Awaiting payment
+FEE000495,STU00282,Transport Fee,Semester Fee,2024-2025,6,12321,2023-09-18,Overdue,60,500,Payment overdue - reminder sent
+FEE000496,STU00282,Exam Fee,One-time,2024-2025,6,1103,2023-06-29,Unpaid,60,0,Awaiting payment
+FEE000497,STU00283,Exam Fee,One-time,2024-2025,5,1420,2023-07-05,Overdue,15,250,Payment overdue - reminder sent
+FEE000498,STU00283,Tuition Fee,Semester Fee,2024-2025,5,34129,2024-09-22,Overdue,45,0,Payment overdue - reminder sent
+FEE000499,STU00283,Transport Fee,Semester Fee,2024-2025,5,8593,2024-06-01,Partially Paid,45,500,Balance amount pending
+FEE000500,STU00284,Tuition Fee,Semester Fee,2022-2023,3,34922,2024-05-26,Unpaid,60,100,Awaiting payment
+FEE000501,STU00284,Hostel Fee,Semester Fee,2022-2023,3,27120,2024-04-06,Overdue,15,500,Payment overdue - reminder sent
+FEE000502,STU00284,Transport Fee,Semester Fee,2022-2023,3,12168,2024-09-26,Partially Paid,45,100,Balance amount pending
+FEE000503,STU00285,Library Fee,Annual Fee,2024-2025,3,1098,2025-02-22,Overdue,15,0,Payment overdue - reminder sent
+FEE000504,STU00285,Transport Fee,Semester Fee,2024-2025,3,6483,2023-11-10,Partially Paid,15,0,Balance amount pending
+FEE000505,STU00286,Exam Fee,One-time,2022-2023,1,2356,2024-01-24,Partially Paid,15,100,Balance amount pending
+FEE000506,STU00286,Transport Fee,Semester Fee,2022-2023,1,12292,2024-08-04,Paid,15,0,Payment completed on time
+FEE000507,STU00287,Transport Fee,Semester Fee,2022-2023,2,7194,2024-08-26,Unpaid,15,100,Awaiting payment
+FEE000508,STU00287,Tuition Fee,Semester Fee,2022-2023,2,46047,2023-09-19,Overdue,60,100,Payment overdue - reminder sent
+FEE000509,STU00287,Exam Fee,One-time,2022-2023,2,2105,2025-01-08,Partially Paid,30,250,Balance amount pending
+FEE000510,STU00288,Exam Fee,One-time,2023-2024,4,1261,2023-12-24,Partially Paid,60,100,Balance amount pending
+FEE000511,STU00288,Transport Fee,Semester Fee,2023-2024,4,7409,2025-01-17,Paid,15,0,Payment completed on time
+FEE000512,STU00289,Tuition Fee,Semester Fee,2023-2024,7,34211,2023-06-06,Unpaid,60,0,Awaiting payment
+FEE000513,STU00290,Hostel Fee,Semester Fee,2024-2025,1,24230,2023-12-30,Overdue,45,250,Payment overdue - reminder sent
+FEE000514,STU00290,Exam Fee,One-time,2024-2025,1,2066,2024-12-24,Partially Paid,15,500,Balance amount pending
+FEE000515,STU00291,Exam Fee,One-time,2023-2024,8,1965,2023-08-20,Partially Paid,45,0,Balance amount pending
+FEE000516,STU00291,Tuition Fee,Semester Fee,2023-2024,8,32728,2024-10-23,Partially Paid,15,250,Balance amount pending
+FEE000517,STU00292,Hostel Fee,Semester Fee,2024-2025,1,27499,2024-02-13,Overdue,45,0,Payment overdue - reminder sent
+FEE000518,STU00293,Transport Fee,Semester Fee,2022-2023,7,7225,2024-11-29,Partially Paid,45,500,Balance amount pending
+FEE000519,STU00294,Tuition Fee,Semester Fee,2023-2024,4,55866,2024-02-25,Paid,15,0,Payment completed on time
+FEE000520,STU00294,Library Fee,Annual Fee,2023-2024,4,846,2024-08-05,Unpaid,30,250,Awaiting payment
+FEE000521,STU00294,Transport Fee,Semester Fee,2023-2024,4,6973,2023-10-21,Partially Paid,45,0,Balance amount pending
+FEE000522,STU00295,Exam Fee,One-time,2022-2023,7,949,2024-12-29,Paid,45,0,Payment completed on time
+FEE000523,STU00296,Exam Fee,One-time,2024-2025,7,2025,2025-02-17,Paid,60,0,Payment completed on time
+FEE000524,STU00297,Transport Fee,Semester Fee,2024-2025,5,6683,2023-09-15,Paid,60,0,Payment completed on time
+FEE000525,STU00298,Hostel Fee,Semester Fee,2022-2023,6,33649,2024-04-06,Partially Paid,15,0,Balance amount pending
+FEE000526,STU00298,Transport Fee,Semester Fee,2022-2023,6,6431,2023-12-18,Overdue,15,500,Payment overdue - reminder sent
+FEE000527,STU00298,Library Fee,Annual Fee,2022-2023,6,553,2024-07-01,Overdue,30,500,Payment overdue - reminder sent
+FEE000528,STU00299,Library Fee,Annual Fee,2024-2025,7,618,2024-08-22,Paid,45,0,Payment completed on time
+FEE000529,STU00299,Hostel Fee,Semester Fee,2024-2025,7,29527,2023-12-16,Unpaid,60,0,Awaiting payment
+FEE000530,STU00300,Hostel Fee,Semester Fee,2024-2025,4,21014,2025-01-23,Paid,30,0,Payment completed on time
+FEE000531,STU00301,Library Fee,Annual Fee,2022-2023,8,1321,2023-06-16,Partially Paid,15,0,Balance amount pending
+FEE000532,STU00301,Tuition Fee,Semester Fee,2022-2023,8,28712,2023-10-08,Overdue,30,250,Payment overdue - reminder sent
+FEE000533,STU00302,Transport Fee,Semester Fee,2024-2025,4,11728,2025-02-06,Partially Paid,45,100,Balance amount pending
+FEE000534,STU00303,Exam Fee,One-time,2023-2024,2,1050,2023-08-18,Paid,45,0,Payment completed on time
+FEE000535,STU00303,Library Fee,Annual Fee,2023-2024,2,1460,2024-12-08,Partially Paid,60,250,Balance amount pending
+FEE000536,STU00303,Transport Fee,Semester Fee,2023-2024,2,9609,2024-08-28,Unpaid,45,250,Awaiting payment
+FEE000537,STU00304,Library Fee,Annual Fee,2022-2023,1,1414,2024-02-29,Unpaid,15,0,Awaiting payment
+FEE000538,STU00305,Exam Fee,One-time,2023-2024,7,1372,2023-08-20,Partially Paid,30,100,Balance amount pending
+FEE000539,STU00305,Library Fee,Annual Fee,2023-2024,7,812,2024-12-18,Partially Paid,15,250,Balance amount pending
+FEE000540,STU00306,Tuition Fee,Semester Fee,2023-2024,4,40407,2024-08-24,Overdue,15,0,Payment overdue - reminder sent
+FEE000541,STU00307,Tuition Fee,Semester Fee,2022-2023,6,43216,2025-01-23,Overdue,45,0,Payment overdue - reminder sent
+FEE000542,STU00307,Transport Fee,Semester Fee,2022-2023,6,6978,2024-03-12,Overdue,60,0,Payment overdue - reminder sent
+FEE000543,STU00308,Exam Fee,One-time,2022-2023,7,890,2024-01-16,Partially Paid,60,100,Balance amount pending
+FEE000544,STU00308,Library Fee,Annual Fee,2022-2023,7,1175,2024-08-15,Paid,45,0,Payment completed on time
+FEE000545,STU00309,Library Fee,Annual Fee,2022-2023,6,1281,2024-05-22,Paid,45,0,Payment completed on time
+FEE000546,STU00310,Library Fee,Annual Fee,2022-2023,5,1275,2023-06-29,Unpaid,60,500,Awaiting payment
+FEE000547,STU00310,Hostel Fee,Semester Fee,2022-2023,5,19871,2023-09-20,Overdue,45,500,Payment overdue - reminder sent
+FEE000548,STU00311,Library Fee,Annual Fee,2023-2024,5,666,2024-06-25,Overdue,30,100,Payment overdue - reminder sent
+FEE000549,STU00311,Transport Fee,Semester Fee,2023-2024,5,6248,2024-03-14,Unpaid,15,100,Awaiting payment
+FEE000550,STU00312,Transport Fee,Semester Fee,2024-2025,2,12465,2023-07-10,Unpaid,45,250,Awaiting payment
+FEE000551,STU00312,Library Fee,Annual Fee,2024-2025,2,1175,2024-02-12,Paid,15,0,Payment completed on time
+FEE000552,STU00312,Exam Fee,One-time,2024-2025,2,1428,2025-01-03,Unpaid,45,100,Awaiting payment
+FEE000553,STU00313,Exam Fee,One-time,2022-2023,7,1700,2023-06-10,Overdue,15,250,Payment overdue - reminder sent
+FEE000554,STU00313,Tuition Fee,Semester Fee,2022-2023,7,56470,2025-03-15,Partially Paid,60,0,Balance amount pending
+FEE000555,STU00314,Tuition Fee,Semester Fee,2022-2023,7,45580,2023-08-05,Overdue,30,250,Payment overdue - reminder sent
+FEE000556,STU00314,Transport Fee,Semester Fee,2022-2023,7,10524,2024-02-21,Overdue,30,100,Payment overdue - reminder sent
+FEE000557,STU00314,Exam Fee,One-time,2022-2023,7,2090,2023-11-26,Partially Paid,15,100,Balance amount pending
+FEE000558,STU00315,Tuition Fee,Semester Fee,2024-2025,5,37075,2024-10-31,Overdue,45,0,Payment overdue - reminder sent
+FEE000559,STU00316,Hostel Fee,Semester Fee,2024-2025,7,26488,2024-02-19,Paid,45,0,Payment completed on time
+FEE000560,STU00316,Tuition Fee,Semester Fee,2024-2025,7,27931,2025-02-04,Partially Paid,45,0,Balance amount pending
+FEE000561,STU00316,Transport Fee,Semester Fee,2024-2025,7,7269,2024-11-01,Overdue,15,0,Payment overdue - reminder sent
+FEE000562,STU00317,Hostel Fee,Semester Fee,2022-2023,1,28675,2025-01-05,Unpaid,60,0,Awaiting payment
+FEE000563,STU00318,Transport Fee,Semester Fee,2024-2025,2,6404,2024-04-30,Unpaid,45,500,Awaiting payment
+FEE000564,STU00318,Hostel Fee,Semester Fee,2024-2025,2,30278,2024-09-24,Unpaid,15,100,Awaiting payment
+FEE000565,STU00319,Tuition Fee,Semester Fee,2022-2023,5,34834,2025-01-26,Paid,15,0,Payment completed on time
+FEE000566,STU00319,Transport Fee,Semester Fee,2022-2023,5,9464,2024-04-16,Unpaid,30,500,Awaiting payment
+FEE000567,STU00320,Tuition Fee,Semester Fee,2023-2024,3,30140,2023-08-19,Partially Paid,60,0,Balance amount pending
+FEE000568,STU00320,Hostel Fee,Semester Fee,2023-2024,3,19685,2025-02-11,Overdue,60,250,Payment overdue - reminder sent
+FEE000569,STU00320,Exam Fee,One-time,2023-2024,3,1351,2023-12-17,Unpaid,30,250,Awaiting payment
+FEE000570,STU00321,Transport Fee,Semester Fee,2023-2024,5,9782,2024-09-09,Unpaid,15,100,Awaiting payment
+FEE000571,STU00322,Exam Fee,One-time,2024-2025,3,963,2024-05-26,Paid,45,0,Payment completed on time
+FEE000572,STU00322,Transport Fee,Semester Fee,2024-2025,3,13932,2025-02-09,Partially Paid,60,500,Balance amount pending
+FEE000573,STU00323,Library Fee,Annual Fee,2023-2024,8,1347,2023-10-07,Partially Paid,60,100,Balance amount pending
+FEE000574,STU00324,Transport Fee,Semester Fee,2024-2025,4,11142,2023-09-29,Paid,60,0,Payment completed on time
+FEE000575,STU00324,Library Fee,Annual Fee,2024-2025,4,931,2024-10-30,Partially Paid,60,100,Balance amount pending
+FEE000576,STU00324,Hostel Fee,Semester Fee,2024-2025,4,23895,2024-09-07,Paid,30,0,Payment completed on time
+FEE000577,STU00325,Exam Fee,One-time,2023-2024,1,1339,2024-12-19,Overdue,15,100,Payment overdue - reminder sent
+FEE000578,STU00326,Exam Fee,One-time,2024-2025,1,849,2023-11-18,Paid,30,0,Payment completed on time
+FEE000579,STU00327,Library Fee,Annual Fee,2022-2023,5,862,2023-10-09,Overdue,30,250,Payment overdue - reminder sent
+FEE000580,STU00327,Exam Fee,One-time,2022-2023,5,1043,2024-05-10,Unpaid,15,0,Awaiting payment
+FEE000581,STU00327,Hostel Fee,Semester Fee,2022-2023,5,20416,2024-05-29,Overdue,60,500,Payment overdue - reminder sent
+FEE000582,STU00328,Transport Fee,Semester Fee,2022-2023,6,8205,2023-12-05,Paid,30,0,Payment completed on time
+FEE000583,STU00328,Exam Fee,One-time,2022-2023,6,815,2025-01-28,Unpaid,60,500,Awaiting payment
+FEE000584,STU00329,Exam Fee,One-time,2022-2023,7,1841,2025-01-23,Unpaid,15,100,Awaiting payment
+FEE000585,STU00329,Hostel Fee,Semester Fee,2022-2023,7,27743,2024-10-18,Unpaid,15,500,Awaiting payment
+FEE000586,STU00330,Transport Fee,Semester Fee,2022-2023,2,11219,2023-11-30,Partially Paid,15,100,Balance amount pending
+FEE000587,STU00330,Exam Fee,One-time,2022-2023,2,1681,2024-11-13,Unpaid,45,0,Awaiting payment
+FEE000588,STU00331,Transport Fee,Semester Fee,2023-2024,4,7942,2024-03-21,Unpaid,60,500,Awaiting payment
+FEE000589,STU00331,Hostel Fee,Semester Fee,2023-2024,4,25328,2023-11-21,Unpaid,45,0,Awaiting payment
+FEE000590,STU00332,Transport Fee,Semester Fee,2023-2024,2,8310,2023-09-07,Partially Paid,30,0,Balance amount pending
+FEE000591,STU00333,Tuition Fee,Semester Fee,2024-2025,8,57005,2023-06-27,Unpaid,30,250,Awaiting payment
+FEE000592,STU00333,Hostel Fee,Semester Fee,2024-2025,8,31975,2024-08-29,Partially Paid,60,250,Balance amount pending
+FEE000593,STU00333,Library Fee,Annual Fee,2024-2025,8,1440,2023-09-21,Paid,60,0,Payment completed on time
+FEE000594,STU00334,Exam Fee,One-time,2023-2024,8,977,2023-10-19,Unpaid,15,250,Awaiting payment
+FEE000595,STU00334,Transport Fee,Semester Fee,2023-2024,8,7295,2024-01-14,Paid,45,0,Payment completed on time
+FEE000596,STU00335,Library Fee,Annual Fee,2023-2024,5,843,2024-03-09,Overdue,15,250,Payment overdue - reminder sent
+FEE000597,STU00336,Exam Fee,One-time,2023-2024,5,1005,2024-11-15,Unpaid,30,0,Awaiting payment
+FEE000598,STU00337,Hostel Fee,Semester Fee,2022-2023,7,22485,2025-01-21,Overdue,30,100,Payment overdue - reminder sent
+FEE000599,STU00338,Exam Fee,One-time,2022-2023,8,1792,2023-12-09,Overdue,45,100,Payment overdue - reminder sent
+FEE000600,STU00338,Hostel Fee,Semester Fee,2022-2023,8,24506,2025-03-12,Paid,30,0,Payment completed on time
+FEE000601,STU00339,Exam Fee,One-time,2022-2023,7,937,2024-10-15,Partially Paid,30,0,Balance amount pending
+FEE000602,STU00340,Transport Fee,Semester Fee,2024-2025,2,9845,2025-03-15,Unpaid,60,100,Awaiting payment
+FEE000603,STU00340,Exam Fee,One-time,2024-2025,2,1414,2024-01-24,Unpaid,60,500,Awaiting payment
+FEE000604,STU00341,Library Fee,Annual Fee,2022-2023,4,1056,2024-10-05,Unpaid,15,100,Awaiting payment
+FEE000605,STU00341,Transport Fee,Semester Fee,2022-2023,4,7841,2024-03-21,Overdue,60,250,Payment overdue - reminder sent
+FEE000606,STU00342,Exam Fee,One-time,2023-2024,5,1037,2023-11-28,Overdue,45,0,Payment overdue - reminder sent
+FEE000607,STU00343,Exam Fee,One-time,2023-2024,1,2384,2024-10-08,Overdue,60,100,Payment overdue - reminder sent
+FEE000608,STU00343,Hostel Fee,Semester Fee,2023-2024,1,18949,2024-03-24,Unpaid,30,500,Awaiting payment
+FEE000609,STU00344,Library Fee,Annual Fee,2023-2024,8,1290,2024-04-26,Unpaid,45,500,Awaiting payment
+FEE000610,STU00345,Exam Fee,One-time,2022-2023,1,1616,2024-02-22,Paid,45,0,Payment completed on time
+FEE000611,STU00345,Library Fee,Annual Fee,2022-2023,1,997,2024-01-11,Unpaid,15,250,Awaiting payment
+FEE000612,STU00346,Exam Fee,One-time,2023-2024,4,1972,2023-11-18,Partially Paid,15,250,Balance amount pending
+FEE000613,STU00346,Hostel Fee,Semester Fee,2023-2024,4,22234,2025-02-09,Paid,15,0,Payment completed on time
+FEE000614,STU00347,Tuition Fee,Semester Fee,2022-2023,2,48114,2024-12-18,Paid,15,0,Payment completed on time
+FEE000615,STU00347,Transport Fee,Semester Fee,2022-2023,2,14497,2024-01-02,Unpaid,30,100,Awaiting payment
+FEE000616,STU00348,Exam Fee,One-time,2024-2025,8,2441,2023-11-13,Unpaid,45,500,Awaiting payment
+FEE000617,STU00348,Hostel Fee,Semester Fee,2024-2025,8,25065,2024-12-18,Partially Paid,15,0,Balance amount pending
+FEE000618,STU00348,Library Fee,Annual Fee,2024-2025,8,1365,2023-06-21,Paid,60,0,Payment completed on time
+FEE000619,STU00349,Tuition Fee,Semester Fee,2024-2025,5,43552,2024-04-04,Paid,30,0,Payment completed on time
+FEE000620,STU00349,Hostel Fee,Semester Fee,2024-2025,5,26103,2023-07-05,Unpaid,15,500,Awaiting payment
+FEE000621,STU00350,Hostel Fee,Semester Fee,2024-2025,5,20782,2023-08-18,Paid,60,0,Payment completed on time
+FEE000622,STU00350,Transport Fee,Semester Fee,2024-2025,5,6330,2023-06-16,Partially Paid,15,500,Balance amount pending
+FEE000623,STU00351,Library Fee,Annual Fee,2022-2023,7,1379,2024-04-15,Unpaid,60,0,Awaiting payment
+FEE000624,STU00352,Transport Fee,Semester Fee,2024-2025,6,9320,2023-09-11,Unpaid,60,500,Awaiting payment
+FEE000625,STU00352,Exam Fee,One-time,2024-2025,6,1396,2024-08-13,Paid,30,0,Payment completed on time
+FEE000626,STU00353,Library Fee,Annual Fee,2023-2024,5,994,2024-03-18,Partially Paid,60,0,Balance amount pending
+FEE000627,STU00353,Transport Fee,Semester Fee,2023-2024,5,14143,2024-07-08,Unpaid,15,500,Awaiting payment
+FEE000628,STU00354,Library Fee,Annual Fee,2024-2025,5,1498,2023-06-26,Overdue,30,500,Payment overdue - reminder sent
+FEE000629,STU00355,Exam Fee,One-time,2024-2025,6,2116,2024-04-14,Unpaid,30,0,Awaiting payment
+FEE000630,STU00355,Tuition Fee,Semester Fee,2024-2025,6,31251,2024-12-26,Partially Paid,30,500,Balance amount pending
+FEE000631,STU00356,Hostel Fee,Semester Fee,2023-2024,7,31211,2025-02-21,Overdue,30,0,Payment overdue - reminder sent
+FEE000632,STU00356,Tuition Fee,Semester Fee,2023-2024,7,57336,2024-02-14,Overdue,45,250,Payment overdue - reminder sent
+FEE000633,STU00356,Exam Fee,One-time,2023-2024,7,1108,2023-07-08,Unpaid,60,0,Awaiting payment
+FEE000634,STU00357,Hostel Fee,Semester Fee,2024-2025,5,34377,2024-04-16,Partially Paid,45,500,Balance amount pending
+FEE000635,STU00357,Exam Fee,One-time,2024-2025,5,2251,2024-10-07,Paid,15,0,Payment completed on time
+FEE000636,STU00358,Tuition Fee,Semester Fee,2022-2023,8,33341,2023-06-14,Partially Paid,15,100,Balance amount pending
+FEE000637,STU00358,Exam Fee,One-time,2022-2023,8,1204,2024-08-22,Paid,15,0,Payment completed on time
+FEE000638,STU00359,Exam Fee,One-time,2022-2023,8,2082,2024-11-19,Overdue,30,500,Payment overdue - reminder sent
+FEE000639,STU00359,Hostel Fee,Semester Fee,2022-2023,8,31087,2023-06-10,Unpaid,15,500,Awaiting payment
+FEE000640,STU00360,Transport Fee,Semester Fee,2024-2025,4,12088,2024-12-29,Partially Paid,30,250,Balance amount pending
+FEE000641,STU00360,Library Fee,Annual Fee,2024-2025,4,1035,2023-12-27,Unpaid,45,500,Awaiting payment
+FEE000642,STU00361,Hostel Fee,Semester Fee,2024-2025,7,22434,2023-11-16,Overdue,15,250,Payment overdue - reminder sent
+FEE000643,STU00361,Transport Fee,Semester Fee,2024-2025,7,12820,2023-12-01,Partially Paid,60,0,Balance amount pending
+FEE000644,STU00362,Transport Fee,Semester Fee,2024-2025,5,9074,2023-12-22,Paid,60,0,Payment completed on time
+FEE000645,STU00363,Tuition Fee,Semester Fee,2023-2024,3,55716,2025-01-29,Partially Paid,15,250,Balance amount pending
+FEE000646,STU00363,Library Fee,Annual Fee,2023-2024,3,1151,2024-12-24,Partially Paid,45,0,Balance amount pending
+FEE000647,STU00364,Transport Fee,Semester Fee,2022-2023,1,10656,2024-08-10,Unpaid,45,500,Awaiting payment
+FEE000648,STU00365,Library Fee,Annual Fee,2024-2025,1,579,2025-01-27,Partially Paid,15,100,Balance amount pending
+FEE000649,STU00365,Hostel Fee,Semester Fee,2024-2025,1,27174,2023-11-30,Unpaid,15,100,Awaiting payment
+FEE000650,STU00366,Library Fee,Annual Fee,2022-2023,3,1089,2025-01-27,Unpaid,60,100,Awaiting payment
+FEE000651,STU00366,Exam Fee,One-time,2022-2023,3,1144,2023-06-03,Partially Paid,30,0,Balance amount pending
+FEE000652,STU00366,Hostel Fee,Semester Fee,2022-2023,3,22800,2023-10-25,Partially Paid,60,0,Balance amount pending
+FEE000653,STU00367,Tuition Fee,Semester Fee,2023-2024,1,33976,2024-11-05,Overdue,60,500,Payment overdue - reminder sent
+FEE000654,STU00367,Library Fee,Annual Fee,2023-2024,1,834,2024-04-05,Paid,30,0,Payment completed on time
+FEE000655,STU00368,Exam Fee,One-time,2023-2024,7,2246,2024-09-28,Unpaid,45,250,Awaiting payment
+FEE000656,STU00368,Library Fee,Annual Fee,2023-2024,7,1043,2023-08-20,Partially Paid,30,250,Balance amount pending
+FEE000657,STU00368,Hostel Fee,Semester Fee,2023-2024,7,22682,2024-08-21,Overdue,60,250,Payment overdue - reminder sent
+FEE000658,STU00369,Library Fee,Annual Fee,2022-2023,5,1421,2024-08-19,Unpaid,30,0,Awaiting payment
+FEE000659,STU00370,Exam Fee,One-time,2024-2025,8,2291,2024-08-08,Partially Paid,30,500,Balance amount pending
+FEE000660,STU00370,Transport Fee,Semester Fee,2024-2025,8,12130,2023-12-01,Paid,30,0,Payment completed on time
+FEE000661,STU00371,Transport Fee,Semester Fee,2024-2025,4,6091,2025-01-21,Unpaid,45,0,Awaiting payment
+FEE000662,STU00371,Hostel Fee,Semester Fee,2024-2025,4,30087,2024-02-15,Paid,45,0,Payment completed on time
+FEE000663,STU00372,Transport Fee,Semester Fee,2023-2024,3,13843,2024-07-12,Paid,45,0,Payment completed on time
+FEE000664,STU00373,Tuition Fee,Semester Fee,2022-2023,6,55854,2025-02-12,Overdue,60,100,Payment overdue - reminder sent
+FEE000665,STU00373,Library Fee,Annual Fee,2022-2023,6,984,2025-03-25,Paid,15,0,Payment completed on time
+FEE000666,STU00374,Tuition Fee,Semester Fee,2023-2024,8,36593,2023-10-13,Paid,60,0,Payment completed on time
+FEE000667,STU00374,Hostel Fee,Semester Fee,2023-2024,8,21913,2023-07-28,Overdue,15,250,Payment overdue - reminder sent
+FEE000668,STU00375,Library Fee,Annual Fee,2024-2025,1,784,2023-12-16,Paid,45,0,Payment completed on time
+FEE000669,STU00376,Hostel Fee,Semester Fee,2024-2025,4,34919,2023-06-15,Overdue,60,0,Payment overdue - reminder sent
+FEE000670,STU00376,Transport Fee,Semester Fee,2024-2025,4,7064,2023-12-15,Partially Paid,45,0,Balance amount pending
+FEE000671,STU00377,Exam Fee,One-time,2024-2025,3,891,2024-03-09,Partially Paid,60,100,Balance amount pending
+FEE000672,STU00378,Transport Fee,Semester Fee,2024-2025,5,10485,2024-12-26,Unpaid,15,250,Awaiting payment
+FEE000673,STU00379,Library Fee,Annual Fee,2022-2023,1,1079,2024-09-17,Paid,15,0,Payment completed on time
+FEE000674,STU00379,Tuition Fee,Semester Fee,2022-2023,1,30935,2023-12-04,Paid,30,0,Payment completed on time
+FEE000675,STU00380,Library Fee,Annual Fee,2024-2025,2,1285,2023-11-21,Paid,30,0,Payment completed on time
+FEE000676,STU00380,Tuition Fee,Semester Fee,2024-2025,2,49545,2024-09-14,Paid,30,0,Payment completed on time
+FEE000677,STU00381,Hostel Fee,Semester Fee,2023-2024,2,28174,2023-07-25,Overdue,45,100,Payment overdue - reminder sent
+FEE000678,STU00381,Library Fee,Annual Fee,2023-2024,2,785,2023-10-22,Unpaid,60,100,Awaiting payment
+FEE000679,STU00382,Transport Fee,Semester Fee,2024-2025,3,9264,2023-11-29,Unpaid,45,500,Awaiting payment
+FEE000680,STU00383,Tuition Fee,Semester Fee,2024-2025,6,48275,2025-01-13,Unpaid,45,500,Awaiting payment
+FEE000681,STU00383,Exam Fee,One-time,2024-2025,6,2498,2025-03-08,Partially Paid,15,500,Balance amount pending
+FEE000682,STU00384,Library Fee,Annual Fee,2024-2025,3,1082,2024-01-02,Overdue,45,250,Payment overdue - reminder sent
+FEE000683,STU00385,Transport Fee,Semester Fee,2023-2024,6,14253,2024-12-16,Unpaid,15,100,Awaiting payment
+FEE000684,STU00386,Hostel Fee,Semester Fee,2023-2024,4,26547,2023-07-03,Paid,30,0,Payment completed on time
+FEE000685,STU00386,Exam Fee,One-time,2023-2024,4,1773,2023-10-22,Overdue,45,250,Payment overdue - reminder sent
+FEE000686,STU00387,Exam Fee,One-time,2024-2025,3,2236,2023-09-16,Unpaid,15,100,Awaiting payment
+FEE000687,STU00387,Tuition Fee,Semester Fee,2024-2025,3,52617,2024-09-29,Unpaid,45,0,Awaiting payment
+FEE000688,STU00387,Hostel Fee,Semester Fee,2024-2025,3,24131,2024-06-01,Unpaid,30,500,Awaiting payment
+FEE000689,STU00388,Hostel Fee,Semester Fee,2022-2023,7,32956,2025-01-28,Overdue,60,500,Payment overdue - reminder sent
+FEE000690,STU00388,Tuition Fee,Semester Fee,2022-2023,7,40963,2024-02-14,Unpaid,45,500,Awaiting payment
+FEE000691,STU00388,Library Fee,Annual Fee,2022-2023,7,1194,2024-07-15,Unpaid,15,100,Awaiting payment
+FEE000692,STU00389,Tuition Fee,Semester Fee,2022-2023,4,42652,2025-01-12,Overdue,15,100,Payment overdue - reminder sent
+FEE000693,STU00389,Exam Fee,One-time,2022-2023,4,1848,2023-11-18,Unpaid,30,100,Awaiting payment
+FEE000694,STU00389,Hostel Fee,Semester Fee,2022-2023,4,22256,2024-05-07,Paid,15,0,Payment completed on time
+FEE000695,STU00390,Hostel Fee,Semester Fee,2022-2023,3,33031,2024-07-10,Partially Paid,60,0,Balance amount pending
+FEE000696,STU00390,Transport Fee,Semester Fee,2022-2023,3,8416,2023-12-23,Partially Paid,45,250,Balance amount pending
+FEE000697,STU00391,Hostel Fee,Semester Fee,2023-2024,8,25739,2023-12-26,Overdue,15,100,Payment overdue - reminder sent
+FEE000698,STU00392,Library Fee,Annual Fee,2024-2025,2,1365,2024-06-18,Paid,60,0,Payment completed on time
+FEE000699,STU00393,Transport Fee,Semester Fee,2024-2025,3,7636,2024-09-25,Overdue,30,500,Payment overdue - reminder sent
+FEE000700,STU00394,Exam Fee,One-time,2024-2025,2,2362,2023-09-07,Overdue,30,250,Payment overdue - reminder sent
+FEE000701,STU00394,Hostel Fee,Semester Fee,2024-2025,2,22375,2024-07-14,Unpaid,45,500,Awaiting payment
+FEE000702,STU00395,Exam Fee,One-time,2024-2025,4,1800,2025-01-21,Paid,30,0,Payment completed on time
+FEE000703,STU00395,Tuition Fee,Semester Fee,2024-2025,4,36675,2024-01-27,Unpaid,45,250,Awaiting payment
+FEE000704,STU00395,Hostel Fee,Semester Fee,2024-2025,4,34431,2023-06-02,Overdue,15,100,Payment overdue - reminder sent
+FEE000705,STU00396,Exam Fee,One-time,2022-2023,6,1184,2023-07-16,Partially Paid,45,500,Balance amount pending
+FEE000706,STU00397,Transport Fee,Semester Fee,2023-2024,2,12292,2025-03-31,Partially Paid,60,100,Balance amount pending
+FEE000707,STU00398,Transport Fee,Semester Fee,2024-2025,4,13875,2023-07-06,Unpaid,60,100,Awaiting payment
+FEE000708,STU00398,Exam Fee,One-time,2024-2025,4,1134,2024-07-12,Paid,60,0,Payment completed on time
+FEE000709,STU00399,Transport Fee,Semester Fee,2024-2025,1,7661,2024-07-19,Paid,30,0,Payment completed on time
+FEE000710,STU00400,Hostel Fee,Semester Fee,2022-2023,1,32899,2023-06-12,Overdue,60,500,Payment overdue - reminder sent
+FEE000711,STU00400,Exam Fee,One-time,2022-2023,1,2379,2023-07-26,Unpaid,60,250,Awaiting payment
+FEE000712,STU00401,Library Fee,Annual Fee,2023-2024,4,1326,2024-09-04,Unpaid,60,250,Awaiting payment
+FEE000713,STU00402,Transport Fee,Semester Fee,2023-2024,6,12947,2024-11-26,Overdue,15,100,Payment overdue - reminder sent
+FEE000714,STU00402,Tuition Fee,Semester Fee,2023-2024,6,25455,2024-05-11,Unpaid,30,500,Awaiting payment
+FEE000715,STU00402,Exam Fee,One-time,2023-2024,6,1690,2023-07-20,Overdue,45,0,Payment overdue - reminder sent
+FEE000716,STU00403,Exam Fee,One-time,2023-2024,5,1742,2024-06-10,Paid,45,0,Payment completed on time
+FEE000717,STU00404,Exam Fee,One-time,2022-2023,4,2182,2024-03-30,Paid,45,0,Payment completed on time
+FEE000718,STU00404,Transport Fee,Semester Fee,2022-2023,4,8928,2024-03-27,Unpaid,60,0,Awaiting payment
+FEE000719,STU00405,Transport Fee,Semester Fee,2023-2024,7,6583,2025-01-31,Paid,45,0,Payment completed on time
+FEE000720,STU00405,Library Fee,Annual Fee,2023-2024,7,1249,2023-07-08,Overdue,30,100,Payment overdue - reminder sent
+FEE000721,STU00406,Library Fee,Annual Fee,2022-2023,4,596,2023-10-08,Partially Paid,60,500,Balance amount pending
+FEE000722,STU00407,Transport Fee,Semester Fee,2024-2025,5,9999,2024-11-18,Overdue,15,0,Payment overdue - reminder sent
+FEE000723,STU00407,Exam Fee,One-time,2024-2025,5,1468,2024-06-16,Paid,30,0,Payment completed on time
+FEE000724,STU00408,Tuition Fee,Semester Fee,2024-2025,8,30161,2024-05-11,Unpaid,60,500,Awaiting payment
+FEE000725,STU00408,Exam Fee,One-time,2024-2025,8,845,2023-12-06,Unpaid,15,500,Awaiting payment
+FEE000726,STU00408,Transport Fee,Semester Fee,2024-2025,8,7907,2023-12-14,Unpaid,45,100,Awaiting payment
+FEE000727,STU00409,Transport Fee,Semester Fee,2023-2024,8,13748,2024-01-07,Overdue,45,100,Payment overdue - reminder sent
+FEE000728,STU00410,Library Fee,Annual Fee,2023-2024,4,1119,2024-07-13,Partially Paid,45,250,Balance amount pending
+FEE000729,STU00410,Tuition Fee,Semester Fee,2023-2024,4,25331,2024-07-21,Partially Paid,15,500,Balance amount pending
+FEE000730,STU00411,Transport Fee,Semester Fee,2024-2025,6,10375,2024-09-16,Unpaid,15,100,Awaiting payment
+FEE000731,STU00412,Tuition Fee,Semester Fee,2022-2023,7,46273,2024-01-13,Paid,45,0,Payment completed on time
+FEE000732,STU00413,Exam Fee,One-time,2024-2025,5,2019,2024-05-02,Overdue,60,0,Payment overdue - reminder sent
+FEE000733,STU00413,Library Fee,Annual Fee,2024-2025,5,851,2024-05-14,Unpaid,45,500,Awaiting payment
+FEE000734,STU00413,Transport Fee,Semester Fee,2024-2025,5,8486,2024-09-16,Overdue,30,100,Payment overdue - reminder sent
+FEE000735,STU00414,Transport Fee,Semester Fee,2023-2024,7,6528,2025-01-06,Paid,60,0,Payment completed on time
+FEE000736,STU00414,Exam Fee,One-time,2023-2024,7,1949,2024-05-19,Paid,30,0,Payment completed on time
+FEE000737,STU00415,Transport Fee,Semester Fee,2024-2025,2,11166,2024-09-05,Overdue,15,100,Payment overdue - reminder sent
+FEE000738,STU00415,Library Fee,Annual Fee,2024-2025,2,1139,2025-01-19,Partially Paid,45,500,Balance amount pending
+FEE000739,STU00415,Hostel Fee,Semester Fee,2024-2025,2,31611,2023-06-24,Unpaid,60,100,Awaiting payment
+FEE000740,STU00416,Library Fee,Annual Fee,2024-2025,4,887,2025-02-11,Paid,15,0,Payment completed on time
+FEE000741,STU00416,Hostel Fee,Semester Fee,2024-2025,4,30967,2024-01-10,Partially Paid,15,250,Balance amount pending
+FEE000742,STU00417,Hostel Fee,Semester Fee,2024-2025,3,31143,2024-12-15,Overdue,45,100,Payment overdue - reminder sent
+FEE000743,STU00418,Library Fee,Annual Fee,2023-2024,1,827,2024-06-06,Paid,45,0,Payment completed on time
+FEE000744,STU00418,Transport Fee,Semester Fee,2023-2024,1,14229,2024-11-30,Overdue,30,500,Payment overdue - reminder sent
+FEE000745,STU00419,Exam Fee,One-time,2024-2025,1,2491,2024-09-03,Partially Paid,30,500,Balance amount pending
+FEE000746,STU00419,Transport Fee,Semester Fee,2024-2025,1,10725,2023-06-04,Unpaid,60,100,Awaiting payment
+FEE000747,STU00420,Exam Fee,One-time,2022-2023,7,1988,2025-03-30,Overdue,60,500,Payment overdue - reminder sent
+FEE000748,STU00421,Tuition Fee,Semester Fee,2022-2023,7,39692,2023-10-20,Paid,60,0,Payment completed on time
+FEE000749,STU00422,Transport Fee,Semester Fee,2024-2025,5,10095,2023-11-18,Overdue,15,250,Payment overdue - reminder sent
+FEE000750,STU00423,Library Fee,Annual Fee,2023-2024,3,1404,2025-03-31,Overdue,30,100,Payment overdue - reminder sent
+FEE000751,STU00424,Transport Fee,Semester Fee,2024-2025,8,8870,2024-09-26,Partially Paid,45,100,Balance amount pending
+FEE000752,STU00424,Hostel Fee,Semester Fee,2024-2025,8,27600,2023-08-06,Paid,30,0,Payment completed on time
+FEE000753,STU00425,Exam Fee,One-time,2022-2023,3,2200,2025-02-07,Overdue,30,100,Payment overdue - reminder sent
+FEE000754,STU00425,Library Fee,Annual Fee,2022-2023,3,1496,2024-09-15,Paid,45,0,Payment completed on time
+FEE000755,STU00425,Tuition Fee,Semester Fee,2022-2023,3,35437,2024-02-06,Overdue,15,0,Payment overdue - reminder sent
+FEE000756,STU00426,Exam Fee,One-time,2023-2024,1,1864,2024-09-24,Overdue,15,500,Payment overdue - reminder sent
+FEE000757,STU00427,Library Fee,Annual Fee,2023-2024,4,1232,2025-02-11,Paid,60,0,Payment completed on time
+FEE000758,STU00427,Tuition Fee,Semester Fee,2023-2024,4,56510,2023-08-01,Unpaid,60,0,Awaiting payment
+FEE000759,STU00428,Exam Fee,One-time,2022-2023,6,1677,2023-10-06,Paid,30,0,Payment completed on time
+FEE000760,STU00428,Library Fee,Annual Fee,2022-2023,6,1367,2024-02-24,Paid,30,0,Payment completed on time
+FEE000761,STU00429,Exam Fee,One-time,2022-2023,1,1090,2024-02-04,Overdue,30,250,Payment overdue - reminder sent
+FEE000762,STU00429,Transport Fee,Semester Fee,2022-2023,1,7591,2024-05-03,Paid,60,0,Payment completed on time
+FEE000763,STU00430,Hostel Fee,Semester Fee,2022-2023,6,29221,2024-03-29,Overdue,45,500,Payment overdue - reminder sent
+FEE000764,STU00430,Transport Fee,Semester Fee,2022-2023,6,10225,2025-01-02,Unpaid,15,100,Awaiting payment
+FEE000765,STU00431,Library Fee,Annual Fee,2024-2025,2,795,2023-06-27,Partially Paid,45,250,Balance amount pending
+FEE000766,STU00432,Transport Fee,Semester Fee,2022-2023,8,10992,2024-09-29,Overdue,45,100,Payment overdue - reminder sent
+FEE000767,STU00432,Hostel Fee,Semester Fee,2022-2023,8,22212,2023-10-29,Unpaid,60,250,Awaiting payment
+FEE000768,STU00433,Tuition Fee,Semester Fee,2023-2024,7,38871,2025-01-18,Unpaid,30,0,Awaiting payment
+FEE000769,STU00434,Transport Fee,Semester Fee,2024-2025,7,13814,2025-02-23,Partially Paid,45,100,Balance amount pending
+FEE000770,STU00434,Exam Fee,One-time,2024-2025,7,2002,2024-10-26,Unpaid,45,500,Awaiting payment
+FEE000771,STU00435,Hostel Fee,Semester Fee,2022-2023,7,23747,2024-10-08,Overdue,15,0,Payment overdue - reminder sent
+FEE000772,STU00435,Exam Fee,One-time,2022-2023,7,1501,2024-01-17,Unpaid,30,100,Awaiting payment
+FEE000773,STU00436,Transport Fee,Semester Fee,2024-2025,1,7959,2025-03-27,Partially Paid,45,500,Balance amount pending
+FEE000774,STU00437,Library Fee,Annual Fee,2023-2024,4,1360,2024-11-18,Partially Paid,30,250,Balance amount pending
+FEE000775,STU00437,Tuition Fee,Semester Fee,2023-2024,4,27152,2024-07-13,Paid,45,0,Payment completed on time
+FEE000776,STU00438,Tuition Fee,Semester Fee,2023-2024,1,30206,2023-07-28,Overdue,30,100,Payment overdue - reminder sent
+FEE000777,STU00438,Transport Fee,Semester Fee,2023-2024,1,10195,2023-12-05,Partially Paid,30,500,Balance amount pending
+FEE000778,STU00438,Exam Fee,One-time,2023-2024,1,1163,2023-07-12,Unpaid,45,0,Awaiting payment
+FEE000779,STU00439,Tuition Fee,Semester Fee,2024-2025,5,33686,2024-11-17,Unpaid,15,100,Awaiting payment
+FEE000780,STU00440,Hostel Fee,Semester Fee,2022-2023,8,33639,2024-09-18,Paid,15,0,Payment completed on time
+FEE000781,STU00441,Tuition Fee,Semester Fee,2022-2023,3,56345,2023-09-28,Overdue,15,500,Payment overdue - reminder sent
+FEE000782,STU00441,Hostel Fee,Semester Fee,2022-2023,3,24468,2023-09-11,Partially Paid,60,250,Balance amount pending
+FEE000783,STU00442,Tuition Fee,Semester Fee,2023-2024,7,54008,2025-03-20,Partially Paid,60,0,Balance amount pending
+FEE000784,STU00442,Exam Fee,One-time,2023-2024,7,1315,2024-07-21,Unpaid,60,100,Awaiting payment
+FEE000785,STU00442,Library Fee,Annual Fee,2023-2024,7,836,2024-11-01,Overdue,45,250,Payment overdue - reminder sent
+FEE000786,STU00443,Library Fee,Annual Fee,2023-2024,8,849,2024-03-08,Unpaid,60,0,Awaiting payment
+FEE000787,STU00443,Hostel Fee,Semester Fee,2023-2024,8,23969,2024-10-12,Paid,45,0,Payment completed on time
+FEE000788,STU00444,Exam Fee,One-time,2023-2024,3,1166,2023-08-07,Overdue,45,0,Payment overdue - reminder sent
+FEE000789,STU00444,Library Fee,Annual Fee,2023-2024,3,1447,2024-08-27,Unpaid,30,100,Awaiting payment
+FEE000790,STU00444,Tuition Fee,Semester Fee,2023-2024,3,32124,2024-01-24,Partially Paid,45,250,Balance amount pending
+FEE000791,STU00445,Library Fee,Annual Fee,2024-2025,1,605,2024-04-03,Partially Paid,30,250,Balance amount pending
+FEE000792,STU00445,Exam Fee,One-time,2024-2025,1,1120,2023-12-14,Overdue,30,100,Payment overdue - reminder sent
+FEE000793,STU00446,Hostel Fee,Semester Fee,2024-2025,2,33524,2025-03-31,Overdue,45,100,Payment overdue - reminder sent
+FEE000794,STU00446,Transport Fee,Semester Fee,2024-2025,2,10306,2024-09-26,Unpaid,45,100,Awaiting payment
+FEE000795,STU00446,Exam Fee,One-time,2024-2025,2,1427,2024-05-07,Unpaid,45,500,Awaiting payment
+FEE000796,STU00447,Exam Fee,One-time,2023-2024,6,2361,2024-08-01,Paid,60,0,Payment completed on time
+FEE000797,STU00447,Library Fee,Annual Fee,2023-2024,6,556,2024-07-23,Unpaid,30,500,Awaiting payment
+FEE000798,STU00448,Tuition Fee,Semester Fee,2024-2025,1,38671,2024-02-18,Unpaid,45,0,Awaiting payment
+FEE000799,STU00448,Hostel Fee,Semester Fee,2024-2025,1,28546,2024-08-11,Overdue,45,100,Payment overdue - reminder sent
+FEE000800,STU00449,Library Fee,Annual Fee,2022-2023,8,1015,2024-08-24,Unpaid,15,0,Awaiting payment
+FEE000801,STU00450,Hostel Fee,Semester Fee,2024-2025,2,28665,2024-10-04,Overdue,15,500,Payment overdue - reminder sent
+FEE000802,STU00451,Hostel Fee,Semester Fee,2022-2023,6,30288,2023-07-31,Paid,15,0,Payment completed on time
+FEE000803,STU00451,Transport Fee,Semester Fee,2022-2023,6,11614,2024-03-09,Unpaid,60,250,Awaiting payment
+FEE000804,STU00452,Exam Fee,One-time,2024-2025,6,1075,2023-08-15,Unpaid,60,100,Awaiting payment
+FEE000805,STU00453,Library Fee,Annual Fee,2023-2024,7,806,2025-01-08,Partially Paid,15,500,Balance amount pending
+FEE000806,STU00454,Transport Fee,Semester Fee,2024-2025,2,14955,2024-02-22,Unpaid,15,100,Awaiting payment
+FEE000807,STU00455,Transport Fee,Semester Fee,2024-2025,8,11918,2024-08-30,Partially Paid,30,250,Balance amount pending
+FEE000808,STU00456,Hostel Fee,Semester Fee,2024-2025,8,29868,2024-05-07,Partially Paid,45,250,Balance amount pending
+FEE000809,STU00456,Exam Fee,One-time,2024-2025,8,2036,2023-06-24,Partially Paid,15,500,Balance amount pending
+FEE000810,STU00457,Exam Fee,One-time,2024-2025,4,2434,2023-07-20,Paid,45,0,Payment completed on time
+FEE000811,STU00457,Library Fee,Annual Fee,2024-2025,4,516,2024-12-31,Overdue,15,250,Payment overdue - reminder sent
+FEE000812,STU00458,Exam Fee,One-time,2024-2025,5,1483,2025-03-11,Paid,15,0,Payment completed on time
+FEE000813,STU00458,Transport Fee,Semester Fee,2024-2025,5,7509,2024-12-23,Paid,30,0,Payment completed on time
+FEE000814,STU00458,Library Fee,Annual Fee,2024-2025,5,1317,2024-11-07,Paid,60,0,Payment completed on time
+FEE000815,STU00459,Hostel Fee,Semester Fee,2023-2024,7,32121,2024-03-10,Overdue,60,100,Payment overdue - reminder sent
+FEE000816,STU00459,Tuition Fee,Semester Fee,2023-2024,7,46655,2023-08-14,Partially Paid,45,500,Balance amount pending
+FEE000817,STU00459,Transport Fee,Semester Fee,2023-2024,7,14646,2024-08-16,Paid,60,0,Payment completed on time
+FEE000818,STU00460,Transport Fee,Semester Fee,2022-2023,3,12388,2023-06-20,Paid,30,0,Payment completed on time
+FEE000819,STU00460,Tuition Fee,Semester Fee,2022-2023,3,46127,2024-08-11,Partially Paid,45,100,Balance amount pending
+FEE000820,STU00460,Library Fee,Annual Fee,2022-2023,3,1098,2024-04-30,Overdue,30,250,Payment overdue - reminder sent
+FEE000821,STU00461,Hostel Fee,Semester Fee,2024-2025,2,24754,2024-04-11,Partially Paid,15,0,Balance amount pending
+FEE000822,STU00461,Library Fee,Annual Fee,2024-2025,2,1046,2025-02-06,Paid,30,0,Payment completed on time
+FEE000823,STU00461,Tuition Fee,Semester Fee,2024-2025,2,47840,2023-08-10,Unpaid,45,100,Awaiting payment
+FEE000824,STU00462,Hostel Fee,Semester Fee,2024-2025,5,27926,2023-11-15,Overdue,45,100,Payment overdue - reminder sent
+FEE000825,STU00463,Transport Fee,Semester Fee,2023-2024,4,6447,2023-10-19,Overdue,15,500,Payment overdue - reminder sent
+FEE000826,STU00464,Exam Fee,One-time,2023-2024,6,2323,2023-12-31,Overdue,15,500,Payment overdue - reminder sent
+FEE000827,STU00465,Exam Fee,One-time,2022-2023,5,1221,2024-06-24,Paid,15,0,Payment completed on time
+FEE000828,STU00465,Hostel Fee,Semester Fee,2022-2023,5,23737,2024-10-31,Paid,30,0,Payment completed on time
+FEE000829,STU00466,Tuition Fee,Semester Fee,2024-2025,5,57054,2025-02-09,Unpaid,45,500,Awaiting payment
+FEE000830,STU00467,Hostel Fee,Semester Fee,2024-2025,8,20975,2024-11-01,Unpaid,60,250,Awaiting payment
+FEE000831,STU00468,Tuition Fee,Semester Fee,2022-2023,4,25475,2024-06-24,Overdue,60,0,Payment overdue - reminder sent
+FEE000832,STU00468,Exam Fee,One-time,2022-2023,4,1526,2024-06-04,Unpaid,15,500,Awaiting payment
+FEE000833,STU00468,Library Fee,Annual Fee,2022-2023,4,1468,2025-03-29,Unpaid,30,0,Awaiting payment
+FEE000834,STU00469,Exam Fee,One-time,2024-2025,1,1362,2025-03-24,Unpaid,15,100,Awaiting payment
+FEE000835,STU00469,Tuition Fee,Semester Fee,2024-2025,1,41318,2023-11-29,Paid,30,0,Payment completed on time
+FEE000836,STU00470,Hostel Fee,Semester Fee,2023-2024,2,33394,2023-07-10,Paid,30,0,Payment completed on time
+FEE000837,STU00470,Library Fee,Annual Fee,2023-2024,2,1387,2024-03-27,Unpaid,60,100,Awaiting payment
+FEE000838,STU00470,Transport Fee,Semester Fee,2023-2024,2,12868,2023-11-24,Partially Paid,30,100,Balance amount pending
+FEE000839,STU00471,Tuition Fee,Semester Fee,2023-2024,6,26964,2024-10-22,Partially Paid,45,500,Balance amount pending
+FEE000840,STU00471,Hostel Fee,Semester Fee,2023-2024,6,30228,2024-02-27,Unpaid,15,0,Awaiting payment
+FEE000841,STU00472,Tuition Fee,Semester Fee,2023-2024,1,27242,2023-10-26,Overdue,15,500,Payment overdue - reminder sent
+FEE000842,STU00472,Exam Fee,One-time,2023-2024,1,2361,2025-02-02,Partially Paid,30,0,Balance amount pending
+FEE000843,STU00473,Transport Fee,Semester Fee,2024-2025,8,9648,2023-09-03,Overdue,15,0,Payment overdue - reminder sent
+FEE000844,STU00474,Exam Fee,One-time,2024-2025,3,1899,2024-08-24,Partially Paid,15,250,Balance amount pending
+FEE000845,STU00474,Library Fee,Annual Fee,2024-2025,3,987,2024-09-23,Unpaid,30,250,Awaiting payment
+FEE000846,STU00475,Transport Fee,Semester Fee,2023-2024,1,14074,2025-01-05,Partially Paid,30,100,Balance amount pending
+FEE000847,STU00475,Tuition Fee,Semester Fee,2023-2024,1,58733,2023-10-11,Partially Paid,30,0,Balance amount pending
+FEE000848,STU00475,Hostel Fee,Semester Fee,2023-2024,1,21106,2024-07-18,Unpaid,15,100,Awaiting payment
+FEE000849,STU00476,Transport Fee,Semester Fee,2024-2025,1,9024,2024-04-04,Unpaid,60,250,Awaiting payment
+FEE000850,STU00477,Transport Fee,Semester Fee,2022-2023,1,12914,2024-06-18,Partially Paid,15,500,Balance amount pending
+FEE000851,STU00478,Hostel Fee,Semester Fee,2022-2023,8,23969,2023-06-15,Partially Paid,15,100,Balance amount pending
+FEE000852,STU00479,Exam Fee,One-time,2022-2023,6,1460,2023-06-12,Overdue,60,250,Payment overdue - reminder sent
+FEE000853,STU00480,Library Fee,Annual Fee,2024-2025,6,915,2024-09-05,Partially Paid,60,250,Balance amount pending
+FEE000854,STU00481,Exam Fee,One-time,2023-2024,7,1372,2024-11-08,Unpaid,45,100,Awaiting payment
+FEE000855,STU00481,Tuition Fee,Semester Fee,2023-2024,7,41730,2024-05-15,Overdue,60,0,Payment overdue - reminder sent
+FEE000856,STU00481,Transport Fee,Semester Fee,2023-2024,7,11609,2024-11-13,Unpaid,15,250,Awaiting payment
+FEE000857,STU00482,Tuition Fee,Semester Fee,2022-2023,8,31198,2024-01-19,Overdue,15,0,Payment overdue - reminder sent
+FEE000858,STU00482,Hostel Fee,Semester Fee,2022-2023,8,27689,2023-10-08,Unpaid,45,500,Awaiting payment
+FEE000859,STU00483,Library Fee,Annual Fee,2022-2023,1,1489,2024-10-29,Partially Paid,60,100,Balance amount pending
+FEE000860,STU00483,Tuition Fee,Semester Fee,2022-2023,1,34287,2024-01-14,Paid,30,0,Payment completed on time
+FEE000861,STU00484,Library Fee,Annual Fee,2023-2024,1,1076,2024-11-25,Paid,45,0,Payment completed on time
+FEE000862,STU00484,Hostel Fee,Semester Fee,2023-2024,1,25550,2024-11-25,Partially Paid,45,100,Balance amount pending
+FEE000863,STU00485,Hostel Fee,Semester Fee,2023-2024,1,25414,2023-11-03,Overdue,30,250,Payment overdue - reminder sent
+FEE000864,STU00486,Exam Fee,One-time,2022-2023,6,1407,2024-07-04,Overdue,60,500,Payment overdue - reminder sent
+FEE000865,STU00487,Hostel Fee,Semester Fee,2023-2024,4,18011,2023-08-16,Unpaid,45,100,Awaiting payment
+FEE000866,STU00487,Transport Fee,Semester Fee,2023-2024,4,7094,2023-07-31,Overdue,30,100,Payment overdue - reminder sent
+FEE000867,STU00488,Hostel Fee,Semester Fee,2022-2023,7,30820,2023-11-11,Overdue,60,100,Payment overdue - reminder sent
+FEE000868,STU00488,Library Fee,Annual Fee,2022-2023,7,754,2024-05-24,Paid,30,0,Payment completed on time
+FEE000869,STU00489,Hostel Fee,Semester Fee,2022-2023,3,22045,2025-01-20,Partially Paid,30,500,Balance amount pending
+FEE000870,STU00489,Exam Fee,One-time,2022-2023,3,1091,2024-03-09,Unpaid,15,0,Awaiting payment
+FEE000871,STU00490,Transport Fee,Semester Fee,2024-2025,4,13718,2024-01-24,Overdue,45,0,Payment overdue - reminder sent
+FEE000872,STU00490,Tuition Fee,Semester Fee,2024-2025,4,54777,2023-11-05,Paid,45,0,Payment completed on time
+FEE000873,STU00490,Library Fee,Annual Fee,2024-2025,4,1396,2024-03-05,Paid,60,0,Payment completed on time
+FEE000874,STU00491,Tuition Fee,Semester Fee,2022-2023,4,52912,2025-01-20,Partially Paid,60,250,Balance amount pending
+FEE000875,STU00491,Exam Fee,One-time,2022-2023,4,1260,2024-11-17,Paid,15,0,Payment completed on time
+FEE000876,STU00492,Library Fee,Annual Fee,2023-2024,7,1390,2024-10-19,Overdue,60,0,Payment overdue - reminder sent
+FEE000877,STU00492,Transport Fee,Semester Fee,2023-2024,7,7723,2024-03-13,Unpaid,45,250,Awaiting payment
+FEE000878,STU00492,Tuition Fee,Semester Fee,2023-2024,7,52501,2024-02-13,Unpaid,15,0,Awaiting payment
+FEE000879,STU00493,Exam Fee,One-time,2023-2024,3,1297,2025-01-20,Overdue,30,500,Payment overdue - reminder sent
+FEE000880,STU00494,Tuition Fee,Semester Fee,2023-2024,6,49629,2025-02-11,Overdue,15,0,Payment overdue - reminder sent
+FEE000881,STU00494,Exam Fee,One-time,2023-2024,6,2009,2025-03-20,Paid,15,0,Payment completed on time
+FEE000882,STU00495,Hostel Fee,Semester Fee,2022-2023,3,29819,2025-01-15,Overdue,60,0,Payment overdue - reminder sent
+FEE000883,STU00496,Exam Fee,One-time,2023-2024,5,1974,2024-11-17,Paid,60,0,Payment completed on time
+FEE000884,STU00496,Library Fee,Annual Fee,2023-2024,5,1332,2025-03-05,Overdue,15,100,Payment overdue - reminder sent
+FEE000885,STU00497,Hostel Fee,Semester Fee,2022-2023,1,28779,2023-09-10,Unpaid,60,0,Awaiting payment
+FEE000886,STU00497,Tuition Fee,Semester Fee,2022-2023,1,54925,2024-02-15,Unpaid,45,250,Awaiting payment
+FEE000887,STU00497,Transport Fee,Semester Fee,2022-2023,1,10074,2024-03-10,Overdue,15,250,Payment overdue - reminder sent
+FEE000888,STU00498,Transport Fee,Semester Fee,2022-2023,3,9430,2024-12-23,Unpaid,60,250,Awaiting payment
+FEE000889,STU00498,Hostel Fee,Semester Fee,2022-2023,3,23637,2024-10-24,Paid,45,0,Payment completed on time
+FEE000890,STU00499,Library Fee,Annual Fee,2023-2024,1,824,2024-04-09,Paid,15,0,Payment completed on time
+FEE000891,STU00499,Hostel Fee,Semester Fee,2023-2024,1,31305,2024-04-16,Overdue,30,500,Payment overdue - reminder sent
+FEE000892,STU00500,Transport Fee,Semester Fee,2024-2025,2,13953,2024-05-25,Unpaid,60,250,Awaiting payment
+FEE000893,STU00501,Hostel Fee,Semester Fee,2023-2024,3,28576,2023-06-17,Paid,30,0,Payment completed on time
+FEE000894,STU00502,Transport Fee,Semester Fee,2024-2025,3,14818,2023-11-30,Overdue,15,100,Payment overdue - reminder sent
+FEE000895,STU00502,Library Fee,Annual Fee,2024-2025,3,595,2023-09-01,Overdue,45,100,Payment overdue - reminder sent
+FEE000896,STU00502,Exam Fee,One-time,2024-2025,3,2266,2024-05-14,Unpaid,60,100,Awaiting payment
+FEE000897,STU00503,Tuition Fee,Semester Fee,2022-2023,7,30387,2024-04-27,Partially Paid,60,0,Balance amount pending
+FEE000898,STU00503,Transport Fee,Semester Fee,2022-2023,7,10028,2024-12-13,Partially Paid,45,0,Balance amount pending
+FEE000899,STU00504,Hostel Fee,Semester Fee,2023-2024,2,26039,2024-01-18,Overdue,30,100,Payment overdue - reminder sent
+FEE000900,STU00504,Library Fee,Annual Fee,2023-2024,2,512,2024-03-30,Partially Paid,15,500,Balance amount pending
+FEE000901,STU00505,Exam Fee,One-time,2023-2024,6,1644,2023-12-08,Overdue,60,250,Payment overdue - reminder sent
+FEE000902,STU00505,Hostel Fee,Semester Fee,2023-2024,6,29926,2024-02-25,Overdue,45,250,Payment overdue - reminder sent
+FEE000903,STU00506,Transport Fee,Semester Fee,2023-2024,6,14853,2024-05-31,Paid,30,0,Payment completed on time
+FEE000904,STU00507,Hostel Fee,Semester Fee,2024-2025,5,21166,2024-11-01,Overdue,45,0,Payment overdue - reminder sent
+FEE000905,STU00507,Library Fee,Annual Fee,2024-2025,5,1326,2025-02-08,Partially Paid,45,100,Balance amount pending
+FEE000906,STU00508,Transport Fee,Semester Fee,2023-2024,5,13540,2025-02-23,Overdue,60,500,Payment overdue - reminder sent
+FEE000907,STU00508,Tuition Fee,Semester Fee,2023-2024,5,29237,2023-11-23,Paid,60,0,Payment completed on time
+FEE000908,STU00509,Tuition Fee,Semester Fee,2023-2024,1,34691,2023-08-05,Unpaid,15,250,Awaiting payment
+FEE000909,STU00509,Transport Fee,Semester Fee,2023-2024,1,10128,2023-06-29,Overdue,60,100,Payment overdue - reminder sent
+FEE000910,STU00509,Hostel Fee,Semester Fee,2023-2024,1,30984,2024-01-07,Overdue,45,250,Payment overdue - reminder sent
+FEE000911,STU00510,Hostel Fee,Semester Fee,2022-2023,7,22726,2024-12-04,Unpaid,15,0,Awaiting payment
+FEE000912,STU00510,Exam Fee,One-time,2022-2023,7,2258,2024-06-01,Paid,15,0,Payment completed on time
+FEE000913,STU00511,Tuition Fee,Semester Fee,2022-2023,4,35564,2023-12-17,Partially Paid,30,100,Balance amount pending
+FEE000914,STU00511,Exam Fee,One-time,2022-2023,4,860,2025-03-26,Overdue,15,250,Payment overdue - reminder sent
+FEE000915,STU00511,Transport Fee,Semester Fee,2022-2023,4,7459,2023-09-05,Overdue,60,500,Payment overdue - reminder sent
+FEE000916,STU00512,Exam Fee,One-time,2023-2024,8,1503,2023-12-05,Paid,45,0,Payment completed on time
+FEE000917,STU00512,Hostel Fee,Semester Fee,2023-2024,8,29637,2023-11-29,Overdue,45,500,Payment overdue - reminder sent
+FEE000918,STU00513,Hostel Fee,Semester Fee,2022-2023,3,26536,2024-07-16,Partially Paid,30,250,Balance amount pending
+FEE000919,STU00514,Transport Fee,Semester Fee,2024-2025,2,13401,2023-09-05,Unpaid,15,0,Awaiting payment
+FEE000920,STU00515,Tuition Fee,Semester Fee,2023-2024,3,36043,2023-06-02,Paid,15,0,Payment completed on time
+FEE000921,STU00515,Transport Fee,Semester Fee,2023-2024,3,11355,2024-06-28,Unpaid,15,250,Awaiting payment
+FEE000922,STU00515,Library Fee,Annual Fee,2023-2024,3,1379,2023-08-11,Partially Paid,30,500,Balance amount pending
+FEE000923,STU00516,Library Fee,Annual Fee,2022-2023,3,723,2024-05-19,Paid,30,0,Payment completed on time
+FEE000924,STU00517,Transport Fee,Semester Fee,2022-2023,5,8908,2024-11-01,Partially Paid,60,0,Balance amount pending
+FEE000925,STU00517,Hostel Fee,Semester Fee,2022-2023,5,19270,2024-12-02,Paid,45,0,Payment completed on time
+FEE000926,STU00517,Exam Fee,One-time,2022-2023,5,1396,2023-09-19,Unpaid,30,100,Awaiting payment
+FEE000927,STU00518,Exam Fee,One-time,2024-2025,1,1195,2025-02-07,Partially Paid,45,500,Balance amount pending
+FEE000928,STU00519,Exam Fee,One-time,2023-2024,3,2169,2024-12-19,Paid,45,0,Payment completed on time
+FEE000929,STU00519,Library Fee,Annual Fee,2023-2024,3,752,2024-06-09,Partially Paid,30,500,Balance amount pending
+FEE000930,STU00519,Tuition Fee,Semester Fee,2023-2024,3,37343,2024-07-18,Paid,45,0,Payment completed on time
+FEE000931,STU00520,Exam Fee,One-time,2024-2025,3,2460,2025-01-26,Paid,15,0,Payment completed on time
+FEE000932,STU00521,Library Fee,Annual Fee,2023-2024,6,1275,2024-12-11,Partially Paid,45,250,Balance amount pending
+FEE000933,STU00521,Exam Fee,One-time,2023-2024,6,1077,2024-09-01,Partially Paid,45,500,Balance amount pending
+FEE000934,STU00522,Exam Fee,One-time,2022-2023,8,968,2024-10-15,Paid,60,0,Payment completed on time
+FEE000935,STU00522,Library Fee,Annual Fee,2022-2023,8,606,2024-04-25,Overdue,60,250,Payment overdue - reminder sent
+FEE000936,STU00523,Transport Fee,Semester Fee,2024-2025,7,14643,2023-07-13,Partially Paid,15,250,Balance amount pending
+FEE000937,STU00523,Tuition Fee,Semester Fee,2024-2025,7,36361,2025-03-18,Unpaid,15,0,Awaiting payment
+FEE000938,STU00524,Transport Fee,Semester Fee,2023-2024,7,12306,2023-12-10,Unpaid,15,500,Awaiting payment
+FEE000939,STU00525,Library Fee,Annual Fee,2022-2023,7,879,2023-07-16,Partially Paid,15,500,Balance amount pending
+FEE000940,STU00525,Hostel Fee,Semester Fee,2022-2023,7,24085,2024-01-13,Unpaid,15,100,Awaiting payment
+FEE000941,STU00525,Transport Fee,Semester Fee,2022-2023,7,14114,2023-12-29,Paid,15,0,Payment completed on time
+FEE000942,STU00526,Hostel Fee,Semester Fee,2023-2024,5,27517,2023-06-05,Partially Paid,45,100,Balance amount pending
+FEE000943,STU00526,Tuition Fee,Semester Fee,2023-2024,5,50553,2024-01-20,Unpaid,60,0,Awaiting payment
+FEE000944,STU00527,Hostel Fee,Semester Fee,2023-2024,8,26066,2025-02-26,Unpaid,60,250,Awaiting payment
+FEE000945,STU00528,Transport Fee,Semester Fee,2022-2023,1,12704,2023-06-11,Overdue,60,500,Payment overdue - reminder sent
+FEE000946,STU00529,Hostel Fee,Semester Fee,2024-2025,1,26304,2025-02-04,Paid,60,0,Payment completed on time
+FEE000947,STU00529,Exam Fee,One-time,2024-2025,1,885,2024-09-02,Partially Paid,30,0,Balance amount pending
+FEE000948,STU00530,Tuition Fee,Semester Fee,2022-2023,7,35415,2024-10-13,Paid,30,0,Payment completed on time
+FEE000949,STU00531,Transport Fee,Semester Fee,2023-2024,6,10202,2024-07-12,Unpaid,45,250,Awaiting payment
+FEE000950,STU00531,Hostel Fee,Semester Fee,2023-2024,6,26568,2023-09-20,Paid,60,0,Payment completed on time
+FEE000951,STU00531,Library Fee,Annual Fee,2023-2024,6,1342,2023-12-24,Paid,60,0,Payment completed on time
+FEE000952,STU00532,Hostel Fee,Semester Fee,2023-2024,8,34981,2023-07-07,Overdue,60,0,Payment overdue - reminder sent
+FEE000953,STU00533,Hostel Fee,Semester Fee,2022-2023,8,19246,2024-07-02,Partially Paid,15,0,Balance amount pending
+FEE000954,STU00534,Exam Fee,One-time,2023-2024,2,2060,2024-06-14,Overdue,30,500,Payment overdue - reminder sent
+FEE000955,STU00535,Tuition Fee,Semester Fee,2023-2024,7,45835,2023-07-15,Paid,30,0,Payment completed on time
+FEE000956,STU00535,Hostel Fee,Semester Fee,2023-2024,7,29185,2024-02-12,Partially Paid,45,500,Balance amount pending
+FEE000957,STU00535,Library Fee,Annual Fee,2023-2024,7,705,2025-03-21,Paid,60,0,Payment completed on time
+FEE000958,STU00536,Hostel Fee,Semester Fee,2023-2024,3,34567,2023-08-05,Partially Paid,30,100,Balance amount pending
+FEE000959,STU00536,Transport Fee,Semester Fee,2023-2024,3,11503,2024-08-23,Paid,60,0,Payment completed on time
+FEE000960,STU00537,Hostel Fee,Semester Fee,2024-2025,6,27430,2024-12-22,Partially Paid,30,250,Balance amount pending
+FEE000961,STU00538,Tuition Fee,Semester Fee,2023-2024,6,29268,2024-07-24,Paid,30,0,Payment completed on time
+FEE000962,STU00539,Transport Fee,Semester Fee,2023-2024,1,8350,2023-09-15,Partially Paid,15,500,Balance amount pending
+FEE000963,STU00539,Tuition Fee,Semester Fee,2023-2024,1,25224,2024-12-28,Paid,60,0,Payment completed on time
+FEE000964,STU00540,Tuition Fee,Semester Fee,2023-2024,5,27306,2024-12-29,Paid,15,0,Payment completed on time
+FEE000965,STU00540,Hostel Fee,Semester Fee,2023-2024,5,33611,2025-01-06,Overdue,45,500,Payment overdue - reminder sent
+FEE000966,STU00540,Transport Fee,Semester Fee,2023-2024,5,13367,2024-01-30,Overdue,45,250,Payment overdue - reminder sent
+FEE000967,STU00541,Exam Fee,One-time,2023-2024,3,1730,2024-12-01,Unpaid,30,100,Awaiting payment
+FEE000968,STU00541,Hostel Fee,Semester Fee,2023-2024,3,27399,2025-03-14,Partially Paid,60,250,Balance amount pending
+FEE000969,STU00542,Transport Fee,Semester Fee,2024-2025,6,6343,2024-08-16,Unpaid,30,0,Awaiting payment
+FEE000970,STU00543,Exam Fee,One-time,2023-2024,4,1623,2023-10-07,Unpaid,30,500,Awaiting payment
+FEE000971,STU00543,Hostel Fee,Semester Fee,2023-2024,4,31799,2024-08-01,Overdue,60,500,Payment overdue - reminder sent
+FEE000972,STU00544,Exam Fee,One-time,2024-2025,2,1491,2024-04-29,Overdue,30,100,Payment overdue - reminder sent
+FEE000973,STU00544,Transport Fee,Semester Fee,2024-2025,2,10030,2024-01-09,Partially Paid,30,250,Balance amount pending
+FEE000974,STU00545,Library Fee,Annual Fee,2023-2024,4,883,2025-03-21,Unpaid,30,500,Awaiting payment
+FEE000975,STU00545,Exam Fee,One-time,2023-2024,4,1089,2024-09-24,Paid,60,0,Payment completed on time
+FEE000976,STU00546,Library Fee,Annual Fee,2023-2024,5,552,2023-12-22,Partially Paid,45,100,Balance amount pending
+FEE000977,STU00546,Exam Fee,One-time,2023-2024,5,2150,2024-06-28,Overdue,30,500,Payment overdue - reminder sent
+FEE000978,STU00547,Hostel Fee,Semester Fee,2022-2023,8,30647,2025-01-02,Partially Paid,45,100,Balance amount pending
+FEE000979,STU00548,Library Fee,Annual Fee,2024-2025,7,654,2024-07-26,Unpaid,60,100,Awaiting payment
+FEE000980,STU00548,Hostel Fee,Semester Fee,2024-2025,7,22278,2024-10-11,Unpaid,15,0,Awaiting payment
+FEE000981,STU00549,Tuition Fee,Semester Fee,2022-2023,8,26406,2023-06-09,Paid,45,0,Payment completed on time
+FEE000982,STU00550,Transport Fee,Semester Fee,2023-2024,6,11844,2023-12-25,Partially Paid,30,250,Balance amount pending
+FEE000983,STU00551,Transport Fee,Semester Fee,2022-2023,5,11169,2025-01-18,Overdue,60,250,Payment overdue - reminder sent
+FEE000984,STU00552,Transport Fee,Semester Fee,2022-2023,2,10968,2023-09-12,Partially Paid,30,100,Balance amount pending
+FEE000985,STU00553,Tuition Fee,Semester Fee,2022-2023,7,35373,2024-12-27,Overdue,45,100,Payment overdue - reminder sent
+FEE000986,STU00553,Exam Fee,One-time,2022-2023,7,1032,2023-10-29,Overdue,15,0,Payment overdue - reminder sent
+FEE000987,STU00554,Exam Fee,One-time,2024-2025,1,1768,2024-06-23,Overdue,30,0,Payment overdue - reminder sent
+FEE000988,STU00555,Transport Fee,Semester Fee,2023-2024,7,8979,2024-09-01,Paid,60,0,Payment completed on time
+FEE000989,STU00555,Exam Fee,One-time,2023-2024,7,2175,2025-01-01,Unpaid,45,0,Awaiting payment
+FEE000990,STU00555,Library Fee,Annual Fee,2023-2024,7,1407,2024-06-13,Paid,30,0,Payment completed on time
+FEE000991,STU00556,Library Fee,Annual Fee,2022-2023,4,807,2024-07-08,Partially Paid,15,100,Balance amount pending
+FEE000992,STU00557,Transport Fee,Semester Fee,2024-2025,7,11811,2025-02-07,Overdue,15,500,Payment overdue - reminder sent
+FEE000993,STU00557,Tuition Fee,Semester Fee,2024-2025,7,36079,2024-06-08,Unpaid,30,250,Awaiting payment
+FEE000994,STU00558,Tuition Fee,Semester Fee,2024-2025,4,35936,2023-07-24,Partially Paid,45,250,Balance amount pending
+FEE000995,STU00558,Exam Fee,One-time,2024-2025,4,1719,2024-08-17,Unpaid,15,250,Awaiting payment
+FEE000996,STU00558,Hostel Fee,Semester Fee,2024-2025,4,33010,2023-08-22,Unpaid,15,100,Awaiting payment
+FEE000997,STU00559,Tuition Fee,Semester Fee,2023-2024,8,49947,2023-12-22,Overdue,60,500,Payment overdue - reminder sent
+FEE000998,STU00559,Library Fee,Annual Fee,2023-2024,8,536,2024-03-03,Overdue,45,250,Payment overdue - reminder sent
+FEE000999,STU00559,Hostel Fee,Semester Fee,2023-2024,8,34796,2024-08-08,Overdue,45,100,Payment overdue - reminder sent
+FEE001000,STU00560,Transport Fee,Semester Fee,2022-2023,4,14008,2024-03-15,Unpaid,15,500,Awaiting payment
+FEE001001,STU00560,Hostel Fee,Semester Fee,2022-2023,4,20778,2024-04-22,Paid,15,0,Payment completed on time
+FEE001002,STU00561,Tuition Fee,Semester Fee,2022-2023,4,40922,2023-08-16,Partially Paid,45,0,Balance amount pending
+FEE001003,STU00562,Library Fee,Annual Fee,2022-2023,8,1320,2024-01-29,Paid,15,0,Payment completed on time
+FEE001004,STU00563,Tuition Fee,Semester Fee,2024-2025,3,47356,2025-02-22,Paid,30,0,Payment completed on time
+FEE001005,STU00564,Exam Fee,One-time,2024-2025,7,1016,2025-02-17,Paid,15,0,Payment completed on time
+FEE001006,STU00564,Transport Fee,Semester Fee,2024-2025,7,8272,2023-12-22,Paid,30,0,Payment completed on time
+FEE001007,STU00564,Library Fee,Annual Fee,2024-2025,7,593,2023-09-02,Paid,60,0,Payment completed on time
+FEE001008,STU00565,Hostel Fee,Semester Fee,2023-2024,8,19638,2023-08-21,Overdue,45,100,Payment overdue - reminder sent
+FEE001009,STU00566,Hostel Fee,Semester Fee,2024-2025,7,24096,2024-09-23,Unpaid,15,500,Awaiting payment
+FEE001010,STU00566,Exam Fee,One-time,2024-2025,7,1178,2024-11-01,Paid,15,0,Payment completed on time
+FEE001011,STU00567,Hostel Fee,Semester Fee,2024-2025,5,26626,2023-10-26,Partially Paid,15,0,Balance amount pending
+FEE001012,STU00568,Hostel Fee,Semester Fee,2024-2025,5,28531,2024-01-20,Partially Paid,60,250,Balance amount pending
+FEE001013,STU00569,Exam Fee,One-time,2022-2023,8,1673,2024-02-12,Unpaid,30,0,Awaiting payment
+FEE001014,STU00569,Transport Fee,Semester Fee,2022-2023,8,10123,2024-03-15,Partially Paid,15,0,Balance amount pending
+FEE001015,STU00569,Tuition Fee,Semester Fee,2022-2023,8,29114,2024-10-18,Unpaid,15,500,Awaiting payment
+FEE001016,STU00570,Exam Fee,One-time,2022-2023,6,824,2023-08-30,Unpaid,45,0,Awaiting payment
+FEE001017,STU00571,Transport Fee,Semester Fee,2022-2023,8,11867,2024-10-04,Unpaid,60,250,Awaiting payment
+FEE001018,STU00571,Library Fee,Annual Fee,2022-2023,8,1281,2024-10-13,Unpaid,30,100,Awaiting payment
+FEE001019,STU00571,Hostel Fee,Semester Fee,2022-2023,8,23588,2023-07-14,Unpaid,60,500,Awaiting payment
+FEE001020,STU00572,Transport Fee,Semester Fee,2023-2024,8,13596,2024-09-18,Overdue,30,100,Payment overdue - reminder sent
+FEE001021,STU00572,Exam Fee,One-time,2023-2024,8,2311,2024-06-29,Overdue,15,100,Payment overdue - reminder sent
+FEE001022,STU00573,Exam Fee,One-time,2022-2023,7,1618,2024-06-09,Paid,60,0,Payment completed on time
+FEE001023,STU00573,Hostel Fee,Semester Fee,2022-2023,7,23661,2023-11-02,Partially Paid,30,0,Balance amount pending
+FEE001024,STU00574,Exam Fee,One-time,2024-2025,1,1767,2023-11-01,Unpaid,45,100,Awaiting payment
+FEE001025,STU00575,Exam Fee,One-time,2022-2023,5,1603,2023-11-10,Unpaid,45,100,Awaiting payment
+FEE001026,STU00576,Exam Fee,One-time,2022-2023,5,2042,2024-10-24,Overdue,60,100,Payment overdue - reminder sent
+FEE001027,STU00577,Tuition Fee,Semester Fee,2023-2024,1,31947,2023-08-08,Unpaid,60,250,Awaiting payment
+FEE001028,STU00577,Transport Fee,Semester Fee,2023-2024,1,8317,2024-01-27,Overdue,30,500,Payment overdue - reminder sent
+FEE001029,STU00578,Tuition Fee,Semester Fee,2022-2023,4,35394,2024-05-12,Unpaid,60,0,Awaiting payment
+FEE001030,STU00578,Transport Fee,Semester Fee,2022-2023,4,8120,2024-11-24,Unpaid,45,250,Awaiting payment
+FEE001031,STU00579,Transport Fee,Semester Fee,2022-2023,1,13758,2023-08-04,Paid,60,0,Payment completed on time
+FEE001032,STU00580,Exam Fee,One-time,2022-2023,2,1228,2024-04-30,Partially Paid,45,500,Balance amount pending
+FEE001033,STU00580,Hostel Fee,Semester Fee,2022-2023,2,27192,2024-12-20,Unpaid,45,100,Awaiting payment
+FEE001034,STU00581,Transport Fee,Semester Fee,2022-2023,5,9750,2025-01-28,Partially Paid,30,500,Balance amount pending
+FEE001035,STU00582,Exam Fee,One-time,2023-2024,1,1846,2023-09-06,Overdue,30,250,Payment overdue - reminder sent
+FEE001036,STU00582,Tuition Fee,Semester Fee,2023-2024,1,30328,2024-11-23,Overdue,60,250,Payment overdue - reminder sent
+FEE001037,STU00582,Hostel Fee,Semester Fee,2023-2024,1,20193,2024-09-03,Overdue,30,250,Payment overdue - reminder sent
+FEE001038,STU00583,Transport Fee,Semester Fee,2023-2024,7,6967,2024-09-28,Partially Paid,30,0,Balance amount pending
+FEE001039,STU00584,Transport Fee,Semester Fee,2022-2023,3,8394,2024-03-06,Unpaid,60,250,Awaiting payment
+FEE001040,STU00584,Exam Fee,One-time,2022-2023,3,2038,2024-12-01,Partially Paid,30,0,Balance amount pending
+FEE001041,STU00585,Tuition Fee,Semester Fee,2023-2024,6,59308,2024-10-29,Unpaid,30,500,Awaiting payment
+FEE001042,STU00585,Hostel Fee,Semester Fee,2023-2024,6,31860,2023-06-12,Unpaid,45,100,Awaiting payment
+FEE001043,STU00586,Transport Fee,Semester Fee,2022-2023,6,6414,2023-06-30,Overdue,15,250,Payment overdue - reminder sent
+FEE001044,STU00587,Hostel Fee,Semester Fee,2024-2025,5,30518,2024-12-20,Partially Paid,60,250,Balance amount pending
+FEE001045,STU00587,Exam Fee,One-time,2024-2025,5,1020,2024-03-07,Overdue,45,100,Payment overdue - reminder sent
+FEE001046,STU00588,Exam Fee,One-time,2022-2023,5,2001,2023-10-10,Unpaid,15,0,Awaiting payment
+FEE001047,STU00588,Transport Fee,Semester Fee,2022-2023,5,6858,2024-04-30,Overdue,45,100,Payment overdue - reminder sent
+FEE001048,STU00588,Tuition Fee,Semester Fee,2022-2023,5,45661,2024-06-19,Paid,60,0,Payment completed on time
+FEE001049,STU00589,Exam Fee,One-time,2023-2024,5,1468,2025-02-17,Paid,45,0,Payment completed on time
+FEE001050,STU00589,Hostel Fee,Semester Fee,2023-2024,5,28617,2024-12-31,Paid,15,0,Payment completed on time
+FEE001051,STU00590,Exam Fee,One-time,2022-2023,8,930,2023-08-09,Partially Paid,30,0,Balance amount pending
+FEE001052,STU00591,Hostel Fee,Semester Fee,2024-2025,5,29806,2024-05-31,Unpaid,15,500,Awaiting payment
+FEE001053,STU00591,Library Fee,Annual Fee,2024-2025,5,851,2023-08-11,Overdue,60,0,Payment overdue - reminder sent
+FEE001054,STU00591,Tuition Fee,Semester Fee,2024-2025,5,59385,2024-07-31,Overdue,30,0,Payment overdue - reminder sent
+FEE001055,STU00592,Exam Fee,One-time,2024-2025,4,1125,2023-09-27,Unpaid,30,100,Awaiting payment
+FEE001056,STU00593,Library Fee,Annual Fee,2024-2025,2,524,2023-07-24,Partially Paid,60,0,Balance amount pending
+FEE001057,STU00594,Hostel Fee,Semester Fee,2023-2024,4,25623,2023-11-04,Partially Paid,45,250,Balance amount pending
+FEE001058,STU00595,Exam Fee,One-time,2022-2023,5,1844,2024-03-23,Overdue,15,500,Payment overdue - reminder sent
+FEE001059,STU00595,Tuition Fee,Semester Fee,2022-2023,5,29453,2023-07-12,Partially Paid,15,100,Balance amount pending
+FEE001060,STU00596,Library Fee,Annual Fee,2023-2024,5,1003,2023-06-08,Unpaid,15,250,Awaiting payment
+FEE001061,STU00597,Hostel Fee,Semester Fee,2022-2023,7,22989,2024-12-01,Paid,45,0,Payment completed on time
+FEE001062,STU00597,Exam Fee,One-time,2022-2023,7,1344,2024-12-21,Unpaid,60,100,Awaiting payment
+FEE001063,STU00597,Tuition Fee,Semester Fee,2022-2023,7,38211,2025-02-12,Unpaid,45,100,Awaiting payment
+FEE001064,STU00598,Transport Fee,Semester Fee,2022-2023,2,7952,2025-03-28,Unpaid,60,0,Awaiting payment
+FEE001065,STU00598,Exam Fee,One-time,2022-2023,2,1712,2025-02-07,Overdue,30,100,Payment overdue - reminder sent
+FEE001066,STU00599,Tuition Fee,Semester Fee,2022-2023,2,50392,2023-09-18,Partially Paid,30,250,Balance amount pending
+FEE001067,STU00600,Library Fee,Annual Fee,2023-2024,1,1337,2024-04-06,Unpaid,60,0,Awaiting payment

@@ -1,0 +1,601 @@
+Student_ID,Student_Name,Gender,Date_of_Birth,Department_ID,Department,Course,Year,Semester,Academic_Year,Category,Admission_Date,Student_Status,Region,State,District,Hostel_Status,Transport_Status,Parent_Income
+STU00001,Arun Balan,Male,2004-02-01,D08,B.Com Computer Applications,B.Com(CA),2,4,2024-2025,General,2024-06-21,Active,South,Telangana,Hyderabad,Day Scholar,College Bus,142489
+STU00002,Dinesh Subramaniam,Male,2006-09-01,D01,Computer Science Engineering,B.E,2,3,2022-2023,ST,2022-12-22,Dropout,South,Tamil Nadu,Tiruppur,Hosteller,Hostel Resident,966286
+STU00003,Nithya Iyer,Female,2003-06-01,D11,B.Sc Computer Science,B.Sc,1,2,2023-2024,General,2023-06-06,Dropout,South,Tamil Nadu,Erode,Day Scholar,College Bus,1043483
+STU00004,Yogesh Babu,Male,2001-11-19,D18,M.Sc Computer Science,M.Sc,3,5,2024-2025,OBC,2021-10-21,Active,West,Maharashtra,Pune,Hosteller,Hostel Resident,686890
+STU00005,Deepak Subramaniam,Male,2002-02-18,D13,B.Sc Physics,B.Sc,3,5,2024-2025,SC,2022-04-30,Active,South,Tamil Nadu,Erode,Hosteller,Hostel Resident,639893
+STU00006,Sanjay Selvan,Male,2002-12-02,D18,M.Sc Computer Science,M.Sc,2,4,2023-2024,ST,2022-12-05,Inactive,North,Delhi,New Delhi,Hosteller,Hostel Resident,760070
+STU00007,Manoj Kannan,Male,2001-05-12,D11,B.Sc Computer Science,B.Sc,4,7,2022-2023,OBC,2024-08-05,Inactive,South,Tamil Nadu,Erode,Hosteller,Hostel Resident,1126963
+STU00008,Haritha Sekar,Female,2006-02-23,D05,Civil Engineering,B.E,3,6,2022-2023,EWS,2024-06-08,Active,North,Delhi,New Delhi,Day Scholar,Walk,839161
+STU00009,Ramesh Gopal,Male,2006-07-15,D03,Electrical Engineering,B.E,1,2,2022-2023,OBC,2023-10-13,Graduated,South,Tamil Nadu,Coimbatore,Day Scholar,Walk,1061571
+STU00010,Keerthana Muthu,Female,2001-02-17,D04,Mechanical Engineering,B.E,3,5,2022-2023,SC,2023-11-08,Active,South,Karnataka,Bengaluru,Hosteller,Hostel Resident,632366
+STU00011,Selvam Sekar,Male,2002-03-12,D10,MBA,MBA,2,4,2023-2024,OBC,2024-06-09,Dropout,South,Andhra Pradesh,Vijayawada,Hosteller,Hostel Resident,759804
+STU00012,Priya Murthy,Female,2005-01-26,D10,MBA,MBA,2,4,2022-2023,EWS,2021-11-09,Active,North,Delhi,New Delhi,Day Scholar,College Bus,1197165
+STU00013,Ramesh Thangaraj,Male,2006-05-01,D18,M.Sc Computer Science,M.Sc,2,3,2024-2025,EWS,2023-10-15,Active,South,Andhra Pradesh,Vijayawada,Hosteller,Hostel Resident,733716
+STU00014,Nisha Selvan,Female,2005-03-10,D15,BA Economics,BA,4,8,2022-2023,OBC,2021-10-10,Active,South,Tamil Nadu,Tiruppur,Hosteller,Hostel Resident,541829
+STU00015,Karthik Velan,Male,2001-08-30,D08,B.Com Computer Applications,B.Com(CA),1,2,2023-2024,General,2024-04-18,Active,South,Tamil Nadu,Salem,Day Scholar,Own Vehicle,357478
+STU00016,Saranya Elango,Female,2006-04-22,D14,BA English,BA,2,4,2022-2023,ST,2023-05-27,Active,South,Kerala,Kochi,Day Scholar,College Bus,286397
+STU00017,Sathish Balan,Male,2004-10-21,D04,Mechanical Engineering,B.E,2,4,2022-2023,EWS,2023-12-06,Active,South,Kerala,Kochi,Hosteller,Hostel Resident,664151
+STU00018,Saranya Muthu,Female,2001-11-05,D15,BA Economics,BA,1,2,2024-2025,EWS,2021-07-01,Active,East,West Bengal,Kolkata,Hosteller,Hostel Resident,428779
+STU00019,Ramya Devan,Female,2003-05-26,D13,B.Sc Physics,B.Sc,1,2,2023-2024,General,2023-08-09,Active,East,West Bengal,Kolkata,Day Scholar,Public Transport,967110
+STU00020,Kavitha Menon,Female,2004-04-30,D07,B.Com General,B.Com,1,2,2024-2025,SC,2021-09-26,Active,South,Telangana,Hyderabad,Day Scholar,Own Vehicle,199285
+STU00021,Deepak Nair,Male,2001-10-08,D03,Electrical Engineering,B.E,2,3,2022-2023,EWS,2022-10-18,Graduated,South,Telangana,Hyderabad,Hosteller,Hostel Resident,251931
+STU00022,Nisha Pandian,Female,2006-11-12,D11,B.Sc Computer Science,B.Sc,3,6,2024-2025,SC,2022-10-02,Active,South,Kerala,Kochi,Hosteller,Hostel Resident,709139
+STU00023,Swathi Sekar,Female,2001-10-25,D01,Computer Science Engineering,B.E,4,8,2022-2023,EWS,2022-08-11,Graduated,South,Tamil Nadu,Salem,Hosteller,Hostel Resident,811924
+STU00024,Raghu Subramaniam,Male,2005-02-22,D10,MBA,MBA,2,3,2024-2025,SC,2024-05-19,Active,West,Maharashtra,Pune,Day Scholar,College Bus,361628
+STU00025,Deepa Rangan,Female,2002-03-15,D18,M.Sc Computer Science,M.Sc,2,3,2023-2024,EWS,2022-08-06,Inactive,South,Tamil Nadu,Erode,Hosteller,Hostel Resident,633614
+STU00026,Nithya Rangan,Female,2001-07-28,D03,Electrical Engineering,B.E,4,7,2022-2023,General,2023-04-15,Dropout,South,Tamil Nadu,Chennai,Day Scholar,Own Vehicle,1006596
+STU00027,Keerthana Kumar,Female,2002-04-04,D03,Electrical Engineering,B.E,2,4,2023-2024,EWS,2024-07-06,Active,South,Kerala,Kochi,Hosteller,Hostel Resident,167721
+STU00028,Pooja Rangan,Female,2001-06-13,D12,B.Sc Mathematics,B.Sc,2,4,2024-2025,General,2023-05-26,Dropout,South,Andhra Pradesh,Vijayawada,Day Scholar,Own Vehicle,576474
+STU00029,Mukesh Elango,Male,2002-12-27,D14,BA English,BA,1,2,2024-2025,SC,2023-09-22,Dropout,West,Maharashtra,Pune,Hosteller,Hostel Resident,639532
+STU00030,Mukesh Velan,Male,2002-03-19,D13,B.Sc Physics,B.Sc,1,1,2022-2023,OBC,2023-12-30,Active,South,Tamil Nadu,Salem,Hosteller,Hostel Resident,547504
+STU00031,Kishore Menon,Male,2005-06-21,D11,B.Sc Computer Science,B.Sc,3,6,2023-2024,SC,2024-04-09,Active,West,Maharashtra,Pune,Day Scholar,College Bus,321889
+STU00032,Anitha Pandian,Female,2003-12-24,D02,Electronics & Communication,B.E,1,1,2023-2024,SC,2023-11-11,Graduated,South,Andhra Pradesh,Vijayawada,Hosteller,Hostel Resident,887813
+STU00033,Senthil Raj,Male,2005-11-22,D01,Computer Science Engineering,B.E,2,3,2023-2024,General,2023-04-08,Graduated,South,Tamil Nadu,Erode,Hosteller,Hostel Resident,709821
+STU00034,Nisha Anand,Female,2004-08-29,D13,B.Sc Physics,B.Sc,3,6,2022-2023,ST,2023-07-17,Inactive,North,Delhi,New Delhi,Hosteller,Hostel Resident,711137
+STU00035,Keerthana Kannan,Female,2001-01-02,D10,MBA,MBA,3,6,2023-2024,EWS,2023-03-22,Active,South,Karnataka,Bengaluru,Day Scholar,Own Vehicle,1152009
+STU00036,Sindhu Rangan,Female,2002-11-27,D03,Electrical Engineering,B.E,3,5,2022-2023,OBC,2023-02-26,Active,East,West Bengal,Kolkata,Hosteller,Hostel Resident,389023
+STU00037,Vijay Subramaniam,Male,2006-05-01,D03,Electrical Engineering,B.E,4,7,2024-2025,EWS,2022-07-04,Inactive,North,Delhi,New Delhi,Day Scholar,Walk,918132
+STU00038,Ramesh Selvan,Male,2001-01-23,D04,Mechanical Engineering,B.E,4,8,2022-2023,EWS,2024-01-08,Active,South,Andhra Pradesh,Vijayawada,Hosteller,Hostel Resident,334507
+STU00039,Kavitha Elango,Female,2006-03-19,D17,MCA,MCA,3,5,2024-2025,EWS,2023-10-22,Dropout,South,Andhra Pradesh,Vijayawada,Day Scholar,Own Vehicle,1075464
+STU00040,Nithya Ganesan,Female,2003-10-10,D09,BBA,BBA,4,8,2023-2024,ST,2021-11-06,Inactive,South,Tamil Nadu,Salem,Hosteller,Hostel Resident,649827
+STU00041,Swathi Rangan,Female,2001-11-27,D05,Civil Engineering,B.E,2,4,2023-2024,OBC,2022-08-13,Active,South,Kerala,Kochi,Day Scholar,Public Transport,1057114
+STU00042,Meena Menon,Female,2005-09-17,D13,B.Sc Physics,B.Sc,1,1,2023-2024,General,2023-05-22,Active,East,West Bengal,Kolkata,Day Scholar,Walk,542503
+STU00043,Saranya Krishnan,Female,2005-11-21,D16,B.Sc Biotechnology,B.Sc,1,1,2023-2024,ST,2022-05-05,Dropout,South,Karnataka,Bengaluru,Hosteller,Hostel Resident,136552
+STU00044,Gayathri Pandian,Female,2001-04-22,D03,Electrical Engineering,B.E,4,8,2023-2024,OBC,2021-09-11,Active,South,Kerala,Kochi,Day Scholar,Own Vehicle,1033573
+STU00045,Swathi Ganesan,Female,2005-04-02,D09,BBA,BBA,4,7,2022-2023,ST,2021-07-10,Inactive,South,Andhra Pradesh,Vijayawada,Hosteller,Hostel Resident,813920
+STU00046,Vignesh Prasad,Male,2001-06-14,D01,Computer Science Engineering,B.E,2,4,2022-2023,EWS,2022-04-09,Active,South,Tamil Nadu,Chennai,Day Scholar,College Bus,537104
+STU00047,Preethi Krishnan,Female,2005-02-19,D06,Information Technology,B.Tech,1,2,2023-2024,General,2024-08-29,Active,South,Tamil Nadu,Salem,Day Scholar,Walk,495927
+STU00048,Anand Velan,Male,2003-09-22,D04,Mechanical Engineering,B.E,3,6,2024-2025,General,2023-05-13,Graduated,South,Kerala,Kochi,Day Scholar,College Bus,1141076
+STU00049,Priya Muthu,Female,2005-09-17,D16,B.Sc Biotechnology,B.Sc,1,1,2023-2024,ST,2022-04-10,Active,South,Tamil Nadu,Chennai,Day Scholar,Walk,1054910
+STU00050,Janani Balan,Female,2004-01-05,D11,B.Sc Computer Science,B.Sc,2,4,2023-2024,ST,2022-10-13,Dropout,South,Karnataka,Bengaluru,Day Scholar,Public Transport,140188
+STU00051,Abitha Shankar,Female,2003-01-15,D16,B.Sc Biotechnology,B.Sc,2,3,2023-2024,SC,2022-12-25,Graduated,North,Delhi,New Delhi,Day Scholar,College Bus,1163445
+STU00052,Karthik Subramaniam,Male,2005-07-23,D16,B.Sc Biotechnology,B.Sc,2,3,2024-2025,ST,2023-12-05,Dropout,South,Tamil Nadu,Tiruppur,Hosteller,Hostel Resident,697056
+STU00053,Sathish Velan,Male,2003-09-24,D10,MBA,MBA,3,5,2024-2025,EWS,2023-05-06,Active,North,Delhi,New Delhi,Day Scholar,Public Transport,1031572
+STU00054,Divya Krishnan,Female,2003-08-03,D04,Mechanical Engineering,B.E,2,3,2022-2023,EWS,2022-06-15,Active,South,Tamil Nadu,Madurai,Day Scholar,Public Transport,1180243
+STU00055,Deepa Kannan,Female,2003-03-07,D10,MBA,MBA,2,3,2022-2023,SC,2021-06-29,Inactive,South,Andhra Pradesh,Vijayawada,Hosteller,Hostel Resident,655272
+STU00056,Vijay Mani,Male,2004-04-11,D05,Civil Engineering,B.E,4,8,2022-2023,EWS,2023-01-04,Active,South,Karnataka,Bengaluru,Day Scholar,Public Transport,466638
+STU00057,Senthil Muthu,Male,2006-05-11,D04,Mechanical Engineering,B.E,1,1,2023-2024,General,2024-08-25,Inactive,West,Maharashtra,Pune,Hosteller,Hostel Resident,398194
+STU00058,Mukesh Pandian,Male,2004-05-29,D03,Electrical Engineering,B.E,2,4,2024-2025,ST,2022-09-06,Dropout,South,Andhra Pradesh,Vijayawada,Day Scholar,Walk,1008453
+STU00059,Abitha Pandian,Female,2005-10-23,D10,MBA,MBA,1,2,2022-2023,OBC,2022-11-24,Inactive,South,Tamil Nadu,Coimbatore,Hosteller,Hostel Resident,583033
+STU00060,Mohan Prasad,Male,2002-10-04,D01,Computer Science Engineering,B.E,4,7,2024-2025,EWS,2024-01-19,Active,South,Tamil Nadu,Tiruppur,Hosteller,Hostel Resident,684199
+STU00061,Preethi Muthu,Female,2006-02-03,D03,Electrical Engineering,B.E,2,3,2024-2025,EWS,2022-07-11,Active,South,Tamil Nadu,Coimbatore,Hosteller,Hostel Resident,392453
+STU00062,Janani Iyer,Female,2001-10-20,D02,Electronics & Communication,B.E,2,3,2024-2025,EWS,2023-01-13,Active,South,Tamil Nadu,Coimbatore,Day Scholar,Public Transport,924121
+STU00063,Shalini Mani,Female,2006-07-16,D15,BA Economics,BA,1,2,2023-2024,SC,2022-10-26,Active,South,Tamil Nadu,Coimbatore,Hosteller,Hostel Resident,123506
+STU00064,Gayathri Raj,Female,2002-12-19,D16,B.Sc Biotechnology,B.Sc,4,7,2022-2023,EWS,2023-11-10,Inactive,South,Karnataka,Bengaluru,Hosteller,Hostel Resident,1065683
+STU00065,Sangeetha Shankar,Female,2004-08-08,D04,Mechanical Engineering,B.E,2,3,2023-2024,ST,2023-01-12,Inactive,South,Kerala,Kochi,Hosteller,Hostel Resident,1033839
+STU00066,Gokul Krishnan,Male,2004-08-17,D04,Mechanical Engineering,B.E,4,8,2024-2025,EWS,2024-01-03,Active,South,Tamil Nadu,Tiruppur,Hosteller,Hostel Resident,1167246
+STU00067,Bhavani Ganesan,Female,2006-08-04,D15,BA Economics,BA,1,2,2023-2024,EWS,2022-02-24,Active,South,Karnataka,Bengaluru,Day Scholar,College Bus,140543
+STU00068,Aravind Nair,Male,2004-06-26,D18,M.Sc Computer Science,M.Sc,1,1,2022-2023,OBC,2022-01-19,Active,South,Tamil Nadu,Coimbatore,Hosteller,Hostel Resident,1125169
+STU00069,Shalini Velan,Female,2004-01-25,D14,BA English,BA,4,7,2022-2023,ST,2024-07-03,Active,South,Kerala,Kochi,Hosteller,Hostel Resident,1145858
+STU00070,Deepak Prasad,Male,2004-02-06,D14,BA English,BA,3,5,2022-2023,SC,2023-02-02,Dropout,South,Telangana,Hyderabad,Day Scholar,Own Vehicle,1016477
+STU00071,Pooja Shankar,Female,2005-03-26,D15,BA Economics,BA,3,6,2024-2025,OBC,2024-08-15,Active,South,Tamil Nadu,Madurai,Day Scholar,College Bus,747264
+STU00072,Preethi Sekar,Female,2005-04-11,D13,B.Sc Physics,B.Sc,2,3,2022-2023,OBC,2024-03-25,Graduated,South,Tamil Nadu,Erode,Hosteller,Hostel Resident,1003389
+STU00073,Selvam Sekar,Male,2006-02-15,D01,Computer Science Engineering,B.E,2,3,2024-2025,OBC,2021-11-01,Active,East,West Bengal,Kolkata,Day Scholar,Public Transport,913582
+STU00074,Deepak Shankar,Male,2006-12-26,D13,B.Sc Physics,B.Sc,3,5,2024-2025,General,2021-10-19,Active,West,Maharashtra,Pune,Day Scholar,Own Vehicle,269539
+STU00075,Deepa Ganesan,Female,2002-02-16,D15,BA Economics,BA,2,3,2022-2023,General,2023-03-27,Dropout,South,Tamil Nadu,Tiruppur,Day Scholar,Public Transport,866098
+STU00076,Kavitha Subramaniam,Female,2006-12-16,D14,BA English,BA,2,4,2022-2023,General,2023-07-24,Graduated,West,Maharashtra,Pune,Hosteller,Hostel Resident,1123683
+STU00077,Manoj Chandran,Male,2003-11-07,D15,BA Economics,BA,3,6,2023-2024,SC,2024-06-24,Active,South,Tamil Nadu,Coimbatore,Day Scholar,Public Transport,707371
+STU00078,Preethi Krishnan,Female,2006-02-15,D10,MBA,MBA,2,3,2023-2024,General,2022-09-29,Active,South,Telangana,Hyderabad,Day Scholar,Public Transport,699143
+STU00079,Ashok Thangaraj,Male,2005-06-10,D09,BBA,BBA,1,2,2024-2025,ST,2023-01-08,Dropout,East,West Bengal,Kolkata,Hosteller,Hostel Resident,818870
+STU00080,Vignesh Menon,Male,2003-10-24,D05,Civil Engineering,B.E,1,2,2023-2024,ST,2021-08-08,Graduated,South,Tamil Nadu,Erode,Hosteller,Hostel Resident,269023
+STU00081,Swathi Balan,Female,2005-08-29,D06,Information Technology,B.Tech,2,4,2024-2025,SC,2024-05-23,Graduated,South,Tamil Nadu,Salem,Hosteller,Hostel Resident,618905
+STU00082,Sindhu Narayanan,Female,2004-10-19,D04,Mechanical Engineering,B.E,4,8,2022-2023,OBC,2023-08-23,Dropout,East,West Bengal,Kolkata,Day Scholar,College Bus,907482
+STU00083,Senthil Mani,Male,2002-05-22,D15,BA Economics,BA,3,5,2024-2025,ST,2023-07-01,Active,West,Maharashtra,Pune,Hosteller,Hostel Resident,1068758
+STU00084,Sanjay Rangan,Male,2004-09-05,D08,B.Com Computer Applications,B.Com(CA),1,1,2024-2025,SC,2023-09-15,Active,South,Tamil Nadu,Chennai,Hosteller,Hostel Resident,158039
+STU00085,Ramya Murthy,Female,2002-02-03,D08,B.Com Computer Applications,B.Com(CA),2,3,2023-2024,SC,2024-06-11,Active,South,Telangana,Hyderabad,Hosteller,Hostel Resident,950075
+STU00086,Ashok Devan,Male,2005-07-30,D09,BBA,BBA,1,1,2022-2023,ST,2023-11-28,Active,South,Tamil Nadu,Erode,Hosteller,Hostel Resident,850357
+STU00087,Meena Babu,Female,2004-02-05,D07,B.Com General,B.Com,1,1,2022-2023,OBC,2021-07-14,Active,East,West Bengal,Kolkata,Day Scholar,Own Vehicle,344081
+STU00088,Karthik Kannan,Male,2003-04-29,D07,B.Com General,B.Com,2,3,2022-2023,EWS,2021-06-06,Active,South,Tamil Nadu,Chennai,Hosteller,Hostel Resident,605659
+STU00089,Suresh Thangaraj,Male,2001-04-16,D05,Civil Engineering,B.E,1,1,2022-2023,EWS,2023-03-26,Active,South,Tamil Nadu,Chennai,Day Scholar,College Bus,345831
+STU00090,Shalini Murthy,Female,2001-09-18,D16,B.Sc Biotechnology,B.Sc,4,7,2024-2025,EWS,2022-01-10,Active,South,Andhra Pradesh,Vijayawada,Hosteller,Hostel Resident,170943
+STU00091,Vidya Selvan,Female,2001-05-08,D02,Electronics & Communication,B.E,4,7,2023-2024,General,2024-03-01,Inactive,South,Karnataka,Bengaluru,Hosteller,Hostel Resident,249429
+STU00092,Bhavani Iyer,Female,2001-09-27,D05,Civil Engineering,B.E,3,5,2023-2024,EWS,2024-05-22,Active,South,Karnataka,Bengaluru,Day Scholar,College Bus,319943
+STU00093,Naveen Chandran,Male,2003-07-25,D14,BA English,BA,3,5,2023-2024,ST,2021-12-12,Active,South,Kerala,Kochi,Day Scholar,Public Transport,864966
+STU00094,Kishore Sekar,Male,2006-04-27,D03,Electrical Engineering,B.E,1,2,2022-2023,ST,2021-12-15,Inactive,North,Delhi,New Delhi,Day Scholar,Own Vehicle,205789
+STU00095,Nisha Murthy,Female,2005-08-10,D12,B.Sc Mathematics,B.Sc,4,8,2023-2024,EWS,2023-03-02,Active,South,Tamil Nadu,Coimbatore,Hosteller,Hostel Resident,404492
+STU00096,Saranya Muthu,Female,2002-03-20,D12,B.Sc Mathematics,B.Sc,3,6,2023-2024,EWS,2022-09-07,Dropout,South,Kerala,Kochi,Hosteller,Hostel Resident,640878
+STU00097,Prakash Krishnan,Male,2004-06-19,D11,B.Sc Computer Science,B.Sc,3,6,2022-2023,OBC,2024-08-03,Inactive,South,Kerala,Kochi,Hosteller,Hostel Resident,377532
+STU00098,Karthik Balan,Male,2006-12-13,D07,B.Com General,B.Com,4,7,2023-2024,SC,2022-04-19,Active,South,Tamil Nadu,Salem,Day Scholar,College Bus,190328
+STU00099,Prakash Ganesan,Male,2001-07-23,D03,Electrical Engineering,B.E,3,5,2024-2025,ST,2024-02-20,Graduated,South,Karnataka,Bengaluru,Day Scholar,Public Transport,532080
+STU00100,Hari Anand,Male,2002-03-31,D10,MBA,MBA,4,7,2022-2023,OBC,2023-08-19,Graduated,South,Tamil Nadu,Tiruppur,Hosteller,Hostel Resident,508706
+STU00101,Revathi Ganesan,Female,2002-07-17,D09,BBA,BBA,3,5,2022-2023,General,2024-03-15,Inactive,South,Kerala,Kochi,Hosteller,Hostel Resident,350922
+STU00102,Keerthana Velan,Female,2003-08-01,D17,MCA,MCA,3,6,2023-2024,General,2023-11-11,Active,South,Karnataka,Bengaluru,Hosteller,Hostel Resident,736535
+STU00103,Gayathri Babu,Female,2005-09-07,D10,MBA,MBA,1,1,2022-2023,SC,2022-05-18,Dropout,South,Telangana,Hyderabad,Day Scholar,Public Transport,264821
+STU00104,Abitha Murthy,Female,2003-09-24,D14,BA English,BA,4,8,2023-2024,SC,2023-04-27,Active,South,Tamil Nadu,Erode,Hosteller,Hostel Resident,240179
+STU00105,Selvam Gopal,Male,2003-03-06,D12,B.Sc Mathematics,B.Sc,3,6,2022-2023,General,2022-03-27,Active,South,Tamil Nadu,Madurai,Hosteller,Hostel Resident,400591
+STU00106,Prakash Ganesan,Male,2006-07-17,D15,BA Economics,BA,4,7,2024-2025,SC,2022-04-06,Active,South,Tamil Nadu,Coimbatore,Day Scholar,Walk,715060
+STU00107,Gayathri Raj,Female,2004-12-12,D17,MCA,MCA,1,1,2023-2024,ST,2021-08-17,Active,South,Tamil Nadu,Erode,Day Scholar,College Bus,269365
+STU00108,Vidya Pandian,Female,2001-06-18,D15,BA Economics,BA,2,3,2024-2025,ST,2024-03-23,Active,South,Tamil Nadu,Tiruppur,Day Scholar,College Bus,800241
+STU00109,Selvam Selvan,Male,2002-12-08,D02,Electronics & Communication,B.E,2,3,2023-2024,EWS,2024-05-06,Graduated,South,Tamil Nadu,Chennai,Day Scholar,Public Transport,673270
+STU00110,Sangeetha Ganesan,Female,2004-10-17,D02,Electronics & Communication,B.E,3,6,2023-2024,General,2024-07-17,Inactive,South,Kerala,Kochi,Day Scholar,Public Transport,395355
+STU00111,Lakshmi Pandian,Female,2002-08-03,D12,B.Sc Mathematics,B.Sc,3,5,2022-2023,EWS,2021-11-21,Active,South,Andhra Pradesh,Vijayawada,Day Scholar,Public Transport,348002
+STU00112,Vignesh Thangaraj,Male,2005-10-01,D17,MCA,MCA,3,6,2023-2024,SC,2022-06-05,Active,South,Tamil Nadu,Erode,Day Scholar,Own Vehicle,555095
+STU00113,Ramesh Prasad,Male,2004-04-26,D04,Mechanical Engineering,B.E,1,1,2024-2025,OBC,2023-07-12,Active,South,Tamil Nadu,Chennai,Hosteller,Hostel Resident,427160
+STU00114,Meena Anand,Female,2005-02-01,D08,B.Com Computer Applications,B.Com(CA),4,7,2024-2025,ST,2022-09-23,Graduated,South,Tamil Nadu,Madurai,Day Scholar,Walk,486881
+STU00115,Nisha Pandian,Female,2005-12-10,D15,BA Economics,BA,3,5,2024-2025,EWS,2023-10-06,Active,South,Tamil Nadu,Madurai,Hosteller,Hostel Resident,604294
+STU00116,Vignesh Devan,Male,2005-03-01,D18,M.Sc Computer Science,M.Sc,1,2,2023-2024,General,2022-04-25,Active,South,Karnataka,Bengaluru,Hosteller,Hostel Resident,997446
+STU00117,Yogesh Subramaniam,Male,2006-01-22,D12,B.Sc Mathematics,B.Sc,1,1,2022-2023,ST,2024-03-25,Active,South,Tamil Nadu,Madurai,Day Scholar,College Bus,866248
+STU00118,Arun Shankar,Male,2002-02-10,D11,B.Sc Computer Science,B.Sc,2,4,2022-2023,SC,2024-01-24,Inactive,South,Tamil Nadu,Chennai,Day Scholar,Walk,91012
+STU00119,Arun Krishnan,Male,2003-06-03,D05,Civil Engineering,B.E,4,8,2023-2024,OBC,2023-02-07,Active,South,Tamil Nadu,Tiruppur,Hosteller,Hostel Resident,960437
+STU00120,Lakshmi Murthy,Female,2006-08-10,D18,M.Sc Computer Science,M.Sc,1,2,2024-2025,OBC,2023-01-18,Active,South,Tamil Nadu,Tiruppur,Day Scholar,Own Vehicle,953605
+STU00121,Kishore Thangaraj,Male,2001-12-17,D17,MCA,MCA,3,6,2024-2025,EWS,2024-04-05,Dropout,South,Andhra Pradesh,Vijayawada,Hosteller,Hostel Resident,898840
+STU00122,Meena Selvan,Female,2005-05-04,D12,B.Sc Mathematics,B.Sc,3,6,2023-2024,General,2023-05-08,Active,North,Delhi,New Delhi,Hosteller,Hostel Resident,777342
+STU00123,Vijay Rajan,Male,2004-10-18,D06,Information Technology,B.Tech,4,7,2024-2025,OBC,2022-03-04,Active,North,Delhi,New Delhi,Day Scholar,College Bus,695393
+STU00124,Vijay Elango,Male,2003-03-29,D02,Electronics & Communication,B.E,3,5,2024-2025,ST,2024-06-17,Active,South,Tamil Nadu,Salem,Hosteller,Hostel Resident,480772
+STU00125,Pooja Muthu,Female,2001-07-15,D11,B.Sc Computer Science,B.Sc,3,6,2023-2024,ST,2023-08-29,Inactive,South,Karnataka,Bengaluru,Day Scholar,Public Transport,471784
+STU00126,Preethi Devan,Female,2005-02-13,D17,MCA,MCA,3,6,2024-2025,ST,2021-11-09,Active,South,Telangana,Hyderabad,Hosteller,Hostel Resident,696072
+STU00127,Deepa Prasad,Female,2004-09-05,D10,MBA,MBA,3,5,2024-2025,ST,2022-05-08,Inactive,South,Karnataka,Bengaluru,Day Scholar,Walk,168825
+STU00128,Bhavani Anand,Female,2004-01-30,D02,Electronics & Communication,B.E,1,1,2023-2024,EWS,2022-04-24,Active,South,Tamil Nadu,Chennai,Day Scholar,College Bus,344723
+STU00129,Manoj Ganesan,Male,2005-02-09,D12,B.Sc Mathematics,B.Sc,4,8,2024-2025,OBC,2023-12-09,Active,South,Tamil Nadu,Erode,Day Scholar,College Bus,368767
+STU00130,Aishwarya Shankar,Female,2004-02-16,D08,B.Com Computer Applications,B.Com(CA),1,2,2024-2025,OBC,2024-03-19,Graduated,South,Kerala,Kochi,Hosteller,Hostel Resident,628985
+STU00131,Preethi Chandran,Female,2003-05-29,D10,MBA,MBA,4,8,2022-2023,OBC,2021-10-30,Active,South,Tamil Nadu,Chennai,Day Scholar,College Bus,750224
+STU00132,Preethi Prasad,Female,2004-04-04,D10,MBA,MBA,2,4,2023-2024,EWS,2022-09-03,Active,South,Tamil Nadu,Madurai,Hosteller,Hostel Resident,576471
+STU00133,Priya Rajan,Female,2005-02-20,D15,BA Economics,BA,2,4,2022-2023,SC,2023-08-25,Inactive,North,Delhi,New Delhi,Day Scholar,Walk,938644
+STU00134,Ramesh Shankar,Male,2001-10-31,D15,BA Economics,BA,4,7,2022-2023,EWS,2022-06-08,Dropout,South,Tamil Nadu,Chennai,Day Scholar,College Bus,340384
+STU00135,Bala Nair,Male,2002-10-26,D11,B.Sc Computer Science,B.Sc,2,3,2024-2025,SC,2021-11-09,Active,South,Tamil Nadu,Madurai,Day Scholar,Own Vehicle,715069
+STU00136,Selvam Selvan,Male,2002-11-22,D05,Civil Engineering,B.E,2,3,2024-2025,General,2021-07-29,Active,South,Tamil Nadu,Tiruppur,Day Scholar,Own Vehicle,953645
+STU00137,Rajesh Rangan,Male,2004-04-01,D10,MBA,MBA,4,8,2024-2025,ST,2023-01-31,Active,South,Tamil Nadu,Coimbatore,Hosteller,Hostel Resident,411518
+STU00138,Sangeetha Devan,Female,2006-03-18,D07,B.Com General,B.Com,3,6,2023-2024,SC,2023-05-09,Active,South,Tamil Nadu,Chennai,Day Scholar,College Bus,749234
+STU00139,Praveen Murthy,Male,2004-01-01,D15,BA Economics,BA,2,4,2022-2023,General,2023-01-16,Active,South,Telangana,Hyderabad,Day Scholar,Own Vehicle,414914
+STU00140,Sneha Pandian,Female,2004-07-04,D07,B.Com General,B.Com,2,3,2024-2025,ST,2024-03-18,Active,South,Karnataka,Bengaluru,Hosteller,Hostel Resident,268846
+STU00141,Shalini Chandran,Female,2003-09-14,D07,B.Com General,B.Com,3,6,2022-2023,SC,2024-03-10,Graduated,West,Maharashtra,Pune,Day Scholar,Public Transport,97149
+STU00142,Naveen Iyer,Male,2003-12-20,D12,B.Sc Mathematics,B.Sc,4,7,2022-2023,ST,2021-09-13,Graduated,South,Andhra Pradesh,Vijayawada,Hosteller,Hostel Resident,840267
+STU00143,Lakshmi Babu,Female,2006-08-28,D15,BA Economics,BA,3,6,2022-2023,General,2023-08-16,Active,East,West Bengal,Kolkata,Day Scholar,Public Transport,382550
+STU00144,Sanjay Gopal,Male,2005-07-03,D17,MCA,MCA,1,2,2022-2023,OBC,2023-04-14,Dropout,South,Karnataka,Bengaluru,Day Scholar,Own Vehicle,1161093
+STU00145,Gokul Sekar,Male,2004-07-28,D06,Information Technology,B.Tech,4,7,2024-2025,SC,2024-04-04,Dropout,South,Andhra Pradesh,Vijayawada,Day Scholar,Public Transport,1075921
+STU00146,Hari Shankar,Male,2002-03-25,D14,BA English,BA,3,6,2024-2025,ST,2022-11-26,Inactive,East,West Bengal,Kolkata,Hosteller,Hostel Resident,187699
+STU00147,Anitha Gopal,Female,2005-04-07,D05,Civil Engineering,B.E,2,4,2024-2025,General,2022-06-26,Active,South,Karnataka,Bengaluru,Day Scholar,Walk,397574
+STU00148,Preethi Menon,Female,2005-08-08,D17,MCA,MCA,4,8,2024-2025,OBC,2024-04-28,Active,South,Andhra Pradesh,Vijayawada,Day Scholar,Walk,1182005
+STU00149,Swathi Nair,Female,2006-02-26,D18,M.Sc Computer Science,M.Sc,3,5,2024-2025,SC,2024-02-17,Active,South,Tamil Nadu,Madurai,Day Scholar,Public Transport,551580
+STU00150,Madhumitha Narayanan,Female,2003-04-30,D16,B.Sc Biotechnology,B.Sc,3,5,2023-2024,EWS,2022-12-13,Active,South,Tamil Nadu,Coimbatore,Day Scholar,Walk,803799
+STU00151,Bala Raj,Male,2004-03-24,D03,Electrical Engineering,B.E,3,5,2024-2025,SC,2024-02-07,Active,South,Tamil Nadu,Madurai,Day Scholar,Public Transport,367882
+STU00152,Sanjay Balan,Male,2003-09-08,D08,B.Com Computer Applications,B.Com(CA),1,2,2024-2025,OBC,2021-09-16,Active,South,Kerala,Kochi,Day Scholar,Walk,290857
+STU00153,Arun Mani,Male,2002-10-09,D14,BA English,BA,4,7,2024-2025,OBC,2023-01-10,Active,South,Tamil Nadu,Salem,Hosteller,Hostel Resident,267612
+STU00154,Mohan Balan,Male,2001-06-02,D06,Information Technology,B.Tech,4,8,2022-2023,ST,2024-03-11,Active,North,Delhi,New Delhi,Day Scholar,College Bus,99434
+STU00155,Gayathri Raman,Female,2002-03-16,D11,B.Sc Computer Science,B.Sc,3,5,2024-2025,EWS,2024-05-09,Active,South,Tamil Nadu,Chennai,Day Scholar,Public Transport,484354
+STU00156,Gokul Nair,Male,2006-02-23,D09,BBA,BBA,2,4,2024-2025,SC,2023-01-26,Graduated,West,Maharashtra,Pune,Hosteller,Hostel Resident,448039
+STU00157,Janani Anand,Female,2006-10-12,D11,B.Sc Computer Science,B.Sc,1,1,2024-2025,General,2022-06-14,Active,South,Karnataka,Bengaluru,Day Scholar,Own Vehicle,94323
+STU00158,Aishwarya Subramaniam,Female,2006-01-04,D09,BBA,BBA,3,5,2024-2025,EWS,2021-06-24,Active,West,Maharashtra,Pune,Day Scholar,Own Vehicle,210284
+STU00159,Praveen Narayanan,Male,2002-10-17,D13,B.Sc Physics,B.Sc,3,6,2024-2025,SC,2023-06-23,Graduated,South,Tamil Nadu,Madurai,Hosteller,Hostel Resident,360114
+STU00160,Kavitha Chandran,Female,2005-03-11,D14,BA English,BA,4,8,2022-2023,EWS,2021-11-15,Graduated,South,Karnataka,Bengaluru,Day Scholar,College Bus,315318
+STU00161,Ashok Mani,Male,2006-09-02,D07,B.Com General,B.Com,2,4,2023-2024,EWS,2023-11-22,Active,West,Maharashtra,Pune,Hosteller,Hostel Resident,1105146
+STU00162,Raghu Gopal,Male,2005-12-30,D02,Electronics & Communication,B.E,4,8,2024-2025,ST,2023-12-23,Graduated,South,Tamil Nadu,Tiruppur,Day Scholar,Public Transport,125655
+STU00163,Nithya Kannan,Female,2001-01-13,D07,B.Com General,B.Com,1,2,2023-2024,SC,2021-10-09,Graduated,South,Tamil Nadu,Tiruppur,Hosteller,Hostel Resident,1070005
+STU00164,Bala Anand,Male,2003-01-08,D05,Civil Engineering,B.E,4,7,2023-2024,ST,2023-07-14,Active,South,Tamil Nadu,Coimbatore,Hosteller,Hostel Resident,809326
+STU00165,Prakash Mani,Male,2005-05-29,D17,MCA,MCA,2,4,2022-2023,General,2023-02-02,Active,West,Maharashtra,Pune,Day Scholar,Walk,561640
+STU00166,Praveen Rajan,Male,2002-09-28,D09,BBA,BBA,2,4,2022-2023,ST,2021-07-03,Active,South,Tamil Nadu,Madurai,Hosteller,Hostel Resident,291595
+STU00167,Praveen Raman,Male,2001-07-19,D08,B.Com Computer Applications,B.Com(CA),1,1,2023-2024,OBC,2024-06-10,Active,East,West Bengal,Kolkata,Hosteller,Hostel Resident,373885
+STU00168,Saranya Kannan,Female,2004-07-30,D11,B.Sc Computer Science,B.Sc,2,3,2022-2023,EWS,2022-08-27,Active,South,Tamil Nadu,Salem,Day Scholar,College Bus,447280
+STU00169,Keerthana Devan,Female,2001-07-12,D12,B.Sc Mathematics,B.Sc,4,7,2024-2025,ST,2023-09-15,Active,South,Tamil Nadu,Salem,Day Scholar,Own Vehicle,1073040
+STU00170,Deepak Subramaniam,Male,2004-05-16,D05,Civil Engineering,B.E,4,8,2024-2025,ST,2023-10-02,Graduated,South,Andhra Pradesh,Vijayawada,Hosteller,Hostel Resident,894573
+STU00171,Senthil Menon,Male,2004-09-14,D03,Electrical Engineering,B.E,4,7,2022-2023,EWS,2022-06-26,Active,South,Tamil Nadu,Salem,Day Scholar,College Bus,232639
+STU00172,Mukesh Ganesan,Male,2003-06-08,D16,B.Sc Biotechnology,B.Sc,2,3,2023-2024,General,2022-08-08,Active,North,Delhi,New Delhi,Hosteller,Hostel Resident,1084369
+STU00173,Aravind Raman,Male,2003-04-18,D13,B.Sc Physics,B.Sc,2,3,2023-2024,ST,2024-01-11,Graduated,West,Maharashtra,Pune,Day Scholar,Public Transport,628534
+STU00174,Shalini Rangan,Female,2006-07-30,D15,BA Economics,BA,1,1,2023-2024,OBC,2023-06-30,Active,South,Kerala,Kochi,Hosteller,Hostel Resident,544045
+STU00175,Arun Krishnan,Male,2005-09-07,D10,MBA,MBA,2,4,2023-2024,OBC,2023-07-18,Graduated,South,Tamil Nadu,Madurai,Day Scholar,Public Transport,619653
+STU00176,Vaishnavi Selvan,Female,2006-07-03,D15,BA Economics,BA,2,3,2022-2023,OBC,2024-06-24,Active,South,Tamil Nadu,Chennai,Hosteller,Hostel Resident,1178791
+STU00177,Ashok Muthu,Male,2001-11-01,D02,Electronics & Communication,B.E,1,1,2022-2023,OBC,2021-10-18,Inactive,South,Tamil Nadu,Chennai,Hosteller,Hostel Resident,538688
+STU00178,Pooja Raj,Female,2006-06-03,D16,B.Sc Biotechnology,B.Sc,1,2,2024-2025,EWS,2023-09-21,Active,South,Tamil Nadu,Tiruppur,Day Scholar,Public Transport,115950
+STU00179,Sindhu Sekar,Female,2003-01-05,D04,Mechanical Engineering,B.E,1,2,2022-2023,OBC,2024-05-14,Active,South,Tamil Nadu,Erode,Day Scholar,Walk,245715
+STU00180,Aishwarya Chandran,Female,2003-09-24,D08,B.Com Computer Applications,B.Com(CA),3,6,2024-2025,General,2021-12-09,Active,South,Kerala,Kochi,Day Scholar,Walk,197681
+STU00181,Aravind Nair,Male,2001-12-05,D16,B.Sc Biotechnology,B.Sc,4,7,2024-2025,General,2024-05-17,Active,South,Tamil Nadu,Madurai,Hosteller,Hostel Resident,1077196
+STU00182,Meena Sekar,Female,2001-11-01,D09,BBA,BBA,1,2,2023-2024,General,2022-07-30,Graduated,South,Tamil Nadu,Chennai,Day Scholar,College Bus,707629
+STU00183,Anand Subramaniam,Male,2005-05-13,D18,M.Sc Computer Science,M.Sc,3,5,2024-2025,OBC,2021-11-08,Graduated,North,Delhi,New Delhi,Day Scholar,College Bus,284861
+STU00184,Saranya Kannan,Female,2001-11-08,D11,B.Sc Computer Science,B.Sc,4,7,2022-2023,SC,2023-12-10,Active,South,Tamil Nadu,Madurai,Day Scholar,Walk,985650
+STU00185,Kishore Pandian,Male,2005-04-06,D03,Electrical Engineering,B.E,3,6,2024-2025,General,2021-11-16,Active,South,Tamil Nadu,Chennai,Day Scholar,Own Vehicle,897096
+STU00186,Pooja Murthy,Female,2002-01-10,D01,Computer Science Engineering,B.E,3,5,2023-2024,SC,2021-12-27,Active,South,Tamil Nadu,Coimbatore,Hosteller,Hostel Resident,983829
+STU00187,Keerthana Mani,Female,2006-09-30,D14,BA English,BA,1,2,2022-2023,SC,2024-07-10,Active,South,Telangana,Hyderabad,Day Scholar,Walk,105880
+STU00188,Sangeetha Babu,Female,2001-12-13,D18,M.Sc Computer Science,M.Sc,2,4,2024-2025,ST,2022-05-14,Active,South,Tamil Nadu,Salem,Day Scholar,Public Transport,1114155
+STU00189,Karthik Nair,Male,2005-11-16,D09,BBA,BBA,4,7,2023-2024,General,2023-06-10,Active,South,Tamil Nadu,Madurai,Day Scholar,Own Vehicle,1040205
+STU00190,Ramesh Narayanan,Male,2001-01-28,D13,B.Sc Physics,B.Sc,3,5,2023-2024,ST,2023-04-17,Active,West,Maharashtra,Pune,Hosteller,Hostel Resident,710058
+STU00191,Bhavani Velan,Female,2003-04-03,D16,B.Sc Biotechnology,B.Sc,3,6,2023-2024,SC,2023-01-18,Inactive,North,Delhi,New Delhi,Day Scholar,Own Vehicle,763432
+STU00192,Nithya Kannan,Female,2005-05-29,D12,B.Sc Mathematics,B.Sc,1,2,2024-2025,EWS,2022-06-04,Inactive,East,West Bengal,Kolkata,Hosteller,Hostel Resident,1048091
+STU00193,Praveen Elango,Male,2004-04-08,D03,Electrical Engineering,B.E,4,7,2022-2023,SC,2022-10-09,Active,West,Maharashtra,Pune,Hosteller,Hostel Resident,967363
+STU00194,Lakshmi Chandran,Female,2006-05-17,D13,B.Sc Physics,B.Sc,4,8,2023-2024,EWS,2021-11-22,Active,East,West Bengal,Kolkata,Hosteller,Hostel Resident,824507
+STU00195,Vignesh Raman,Male,2001-07-01,D13,B.Sc Physics,B.Sc,3,5,2022-2023,General,2021-12-19,Active,South,Tamil Nadu,Madurai,Hosteller,Hostel Resident,1014865
+STU00196,Aishwarya Chandran,Female,2006-08-12,D05,Civil Engineering,B.E,3,6,2023-2024,General,2023-01-27,Active,South,Tamil Nadu,Coimbatore,Hosteller,Hostel Resident,377114
+STU00197,Divya Shankar,Female,2006-02-09,D07,B.Com General,B.Com,4,7,2023-2024,General,2023-11-15,Inactive,North,Delhi,New Delhi,Day Scholar,Public Transport,220874
+STU00198,Meena Elango,Female,2002-04-17,D01,Computer Science Engineering,B.E,3,6,2024-2025,OBC,2022-10-13,Graduated,South,Tamil Nadu,Chennai,Hosteller,Hostel Resident,774135
+STU00199,Vidya Subramaniam,Female,2005-07-18,D06,Information Technology,B.Tech,2,3,2023-2024,General,2022-07-10,Active,South,Telangana,Hyderabad,Day Scholar,Walk,89332
+STU00200,Dinesh Krishnan,Male,2001-09-14,D04,Mechanical Engineering,B.E,2,3,2023-2024,OBC,2023-12-25,Active,South,Tamil Nadu,Salem,Day Scholar,Public Transport,895035
+STU00201,Gayathri Murthy,Female,2004-11-26,D12,B.Sc Mathematics,B.Sc,4,8,2024-2025,SC,2021-11-21,Inactive,South,Tamil Nadu,Chennai,Day Scholar,College Bus,580323
+STU00202,Deepa Nair,Female,2005-03-10,D05,Civil Engineering,B.E,4,7,2024-2025,OBC,2024-08-21,Active,South,Kerala,Kochi,Hosteller,Hostel Resident,1100621
+STU00203,Mohan Nair,Male,2006-06-29,D10,MBA,MBA,2,4,2023-2024,ST,2021-09-18,Dropout,South,Tamil Nadu,Erode,Hosteller,Hostel Resident,1096298
+STU00204,Dinesh Kannan,Male,2005-04-22,D18,M.Sc Computer Science,M.Sc,4,7,2024-2025,ST,2023-09-30,Inactive,South,Karnataka,Bengaluru,Day Scholar,Own Vehicle,253372
+STU00205,Mukesh Ganesan,Male,2003-06-23,D10,MBA,MBA,1,1,2022-2023,EWS,2023-01-13,Active,East,West Bengal,Kolkata,Day Scholar,Walk,1151237
+STU00206,Anand Murthy,Male,2004-01-03,D18,M.Sc Computer Science,M.Sc,3,6,2024-2025,ST,2024-06-23,Active,South,Kerala,Kochi,Hosteller,Hostel Resident,599111
+STU00207,Abitha Raj,Female,2006-01-17,D09,BBA,BBA,3,6,2023-2024,General,2022-09-29,Active,East,West Bengal,Kolkata,Day Scholar,Walk,428088
+STU00208,Mukesh Menon,Male,2003-04-28,D02,Electronics & Communication,B.E,3,5,2024-2025,EWS,2022-05-11,Active,North,Delhi,New Delhi,Day Scholar,Public Transport,640659
+STU00209,Ramesh Ganesan,Male,2005-08-13,D02,Electronics & Communication,B.E,3,6,2024-2025,OBC,2022-10-25,Active,North,Delhi,New Delhi,Day Scholar,Own Vehicle,903553
+STU00210,Kavitha Pandian,Female,2004-01-06,D14,BA English,BA,4,7,2022-2023,General,2023-09-04,Graduated,North,Delhi,New Delhi,Day Scholar,Public Transport,1033565
+STU00211,Swathi Pandian,Female,2001-01-11,D03,Electrical Engineering,B.E,4,7,2022-2023,EWS,2023-08-24,Active,South,Kerala,Kochi,Hosteller,Hostel Resident,1117492
+STU00212,Swathi Kannan,Female,2004-03-07,D11,B.Sc Computer Science,B.Sc,2,3,2023-2024,General,2021-09-03,Active,West,Maharashtra,Pune,Day Scholar,College Bus,340544
+STU00213,Praveen Chandran,Male,2001-01-03,D14,BA English,BA,2,4,2024-2025,SC,2022-04-22,Dropout,South,Tamil Nadu,Salem,Hosteller,Hostel Resident,835887
+STU00214,Lakshmi Rajan,Female,2002-11-09,D02,Electronics & Communication,B.E,4,7,2024-2025,OBC,2023-10-28,Inactive,South,Tamil Nadu,Coimbatore,Hosteller,Hostel Resident,82278
+STU00215,Rajesh Prasad,Male,2002-06-28,D08,B.Com Computer Applications,B.Com(CA),4,8,2022-2023,SC,2022-02-02,Dropout,South,Kerala,Kochi,Hosteller,Hostel Resident,1081810
+STU00216,Manoj Babu,Male,2002-01-01,D04,Mechanical Engineering,B.E,1,1,2023-2024,SC,2022-03-08,Active,East,West Bengal,Kolkata,Hosteller,Hostel Resident,379584
+STU00217,Selvam Pandian,Male,2001-02-04,D06,Information Technology,B.Tech,4,7,2024-2025,OBC,2022-04-07,Active,South,Telangana,Hyderabad,Day Scholar,Own Vehicle,261797
+STU00218,Ramesh Ganesan,Male,2002-05-20,D13,B.Sc Physics,B.Sc,3,5,2023-2024,OBC,2022-10-21,Active,West,Maharashtra,Pune,Hosteller,Hostel Resident,600443
+STU00219,Madhumitha Velan,Female,2001-04-20,D10,MBA,MBA,2,4,2024-2025,ST,2023-01-27,Inactive,South,Tamil Nadu,Tiruppur,Hosteller,Hostel Resident,1117854
+STU00220,Deepa Subramaniam,Female,2006-08-09,D03,Electrical Engineering,B.E,1,1,2023-2024,OBC,2023-08-02,Dropout,South,Telangana,Hyderabad,Day Scholar,Public Transport,442325
+STU00221,Madhumitha Prasad,Female,2001-03-10,D03,Electrical Engineering,B.E,1,1,2022-2023,General,2021-10-02,Dropout,South,Kerala,Kochi,Day Scholar,Walk,968301
+STU00222,Lakshmi Selvan,Female,2002-09-18,D09,BBA,BBA,1,1,2022-2023,EWS,2022-07-22,Dropout,South,Tamil Nadu,Chennai,Day Scholar,Walk,218653
+STU00223,Preethi Anand,Female,2003-09-05,D02,Electronics & Communication,B.E,2,4,2023-2024,General,2023-12-16,Graduated,South,Telangana,Hyderabad,Hosteller,Hostel Resident,728628
+STU00224,Suresh Kumar,Male,2002-07-17,D01,Computer Science Engineering,B.E,2,3,2023-2024,EWS,2024-04-25,Dropout,North,Delhi,New Delhi,Day Scholar,Own Vehicle,859866
+STU00225,Pradeep Ganesan,Male,2004-01-06,D04,Mechanical Engineering,B.E,1,1,2023-2024,SC,2024-05-08,Active,South,Tamil Nadu,Salem,Hosteller,Hostel Resident,1120496
+STU00226,Shalini Rajan,Female,2001-08-16,D16,B.Sc Biotechnology,B.Sc,2,3,2022-2023,SC,2021-12-28,Graduated,West,Maharashtra,Pune,Hosteller,Hostel Resident,558998
+STU00227,Vijay Muthu,Male,2001-02-20,D08,B.Com Computer Applications,B.Com(CA),1,1,2023-2024,ST,2022-04-04,Active,South,Tamil Nadu,Tiruppur,Day Scholar,Own Vehicle,754867
+STU00228,Naveen Sekar,Male,2004-08-03,D09,BBA,BBA,1,1,2022-2023,EWS,2021-09-16,Active,South,Tamil Nadu,Madurai,Hosteller,Hostel Resident,920800
+STU00229,Raghu Chandran,Male,2004-03-02,D10,MBA,MBA,3,6,2024-2025,ST,2021-06-17,Active,South,Tamil Nadu,Madurai,Day Scholar,Public Transport,588735
+STU00230,Pooja Pandian,Female,2006-07-14,D07,B.Com General,B.Com,2,4,2022-2023,ST,2021-07-19,Active,South,Andhra Pradesh,Vijayawada,Day Scholar,College Bus,782582
+STU00231,Ganesh Thangaraj,Male,2005-03-22,D10,MBA,MBA,1,2,2024-2025,OBC,2023-10-08,Active,South,Tamil Nadu,Tiruppur,Hosteller,Hostel Resident,666836
+STU00232,Vijay Sekar,Male,2003-08-07,D17,MCA,MCA,4,7,2023-2024,General,2021-12-13,Graduated,South,Tamil Nadu,Chennai,Day Scholar,College Bus,210616
+STU00233,Nisha Iyer,Female,2003-08-28,D10,MBA,MBA,3,5,2023-2024,SC,2023-03-14,Active,South,Tamil Nadu,Salem,Hosteller,Hostel Resident,236630
+STU00234,Ramesh Ganesan,Male,2002-03-23,D05,Civil Engineering,B.E,1,2,2023-2024,ST,2023-03-06,Active,South,Tamil Nadu,Coimbatore,Day Scholar,Own Vehicle,1027738
+STU00235,Vidya Krishnan,Female,2002-05-07,D03,Electrical Engineering,B.E,2,3,2024-2025,EWS,2021-08-22,Active,South,Tamil Nadu,Erode,Hosteller,Hostel Resident,271287
+STU00236,Hari Babu,Male,2006-10-05,D02,Electronics & Communication,B.E,3,5,2022-2023,General,2023-09-07,Dropout,South,Karnataka,Bengaluru,Hosteller,Hostel Resident,278653
+STU00237,Deepa Elango,Female,2002-07-27,D04,Mechanical Engineering,B.E,1,2,2022-2023,OBC,2022-07-11,Dropout,South,Kerala,Kochi,Day Scholar,College Bus,622786
+STU00238,Arun Prasad,Male,2003-03-21,D15,BA Economics,BA,2,4,2023-2024,General,2021-08-27,Active,South,Tamil Nadu,Tiruppur,Hosteller,Hostel Resident,988394
+STU00239,Ramya Kumar,Female,2005-04-17,D14,BA English,BA,2,3,2022-2023,OBC,2022-12-16,Active,South,Karnataka,Bengaluru,Hosteller,Hostel Resident,152665
+STU00240,Vignesh Narayanan,Male,2006-08-06,D14,BA English,BA,4,8,2022-2023,SC,2023-07-25,Active,South,Kerala,Kochi,Hosteller,Hostel Resident,1182712
+STU00241,Vignesh Elango,Male,2001-03-21,D13,B.Sc Physics,B.Sc,3,5,2024-2025,ST,2023-05-06,Graduated,South,Andhra Pradesh,Vijayawada,Day Scholar,Walk,647144
+STU00242,Arun Shankar,Male,2003-06-17,D01,Computer Science Engineering,B.E,3,6,2023-2024,EWS,2023-06-03,Dropout,South,Telangana,Hyderabad,Hosteller,Hostel Resident,414757
+STU00243,Manoj Thangaraj,Male,2003-09-15,D09,BBA,BBA,1,2,2024-2025,ST,2023-05-28,Dropout,South,Tamil Nadu,Chennai,Hosteller,Hostel Resident,576083
+STU00244,Sindhu Balan,Female,2005-01-09,D01,Computer Science Engineering,B.E,3,6,2024-2025,OBC,2024-03-05,Graduated,South,Tamil Nadu,Salem,Hosteller,Hostel Resident,1108519
+STU00245,Karthik Raj,Male,2003-08-11,D08,B.Com Computer Applications,B.Com(CA),1,1,2022-2023,SC,2022-07-18,Dropout,South,Tamil Nadu,Chennai,Day Scholar,Own Vehicle,758614
+STU00246,Arun Iyer,Male,2002-08-04,D04,Mechanical Engineering,B.E,3,6,2023-2024,ST,2021-12-24,Active,South,Tamil Nadu,Salem,Day Scholar,Own Vehicle,410309
+STU00247,Sindhu Selvan,Female,2006-06-19,D11,B.Sc Computer Science,B.Sc,2,3,2022-2023,EWS,2022-05-26,Active,South,Tamil Nadu,Salem,Day Scholar,Own Vehicle,452681
+STU00248,Aravind Pandian,Male,2005-05-23,D02,Electronics & Communication,B.E,2,3,2024-2025,OBC,2024-08-02,Active,South,Karnataka,Bengaluru,Hosteller,Hostel Resident,774510
+STU00249,Manoj Rajan,Male,2004-08-01,D06,Information Technology,B.Tech,1,1,2023-2024,General,2022-11-26,Active,South,Tamil Nadu,Madurai,Hosteller,Hostel Resident,815012
+STU00250,Sindhu Murthy,Female,2001-01-06,D02,Electronics & Communication,B.E,4,7,2024-2025,ST,2022-05-07,Active,South,Karnataka,Bengaluru,Day Scholar,Public Transport,867160
+STU00251,Ashok Devan,Male,2003-07-13,D06,Information Technology,B.Tech,4,8,2022-2023,SC,2021-07-12,Active,South,Tamil Nadu,Salem,Hosteller,Hostel Resident,235609
+STU00252,Anitha Rangan,Female,2005-03-18,D06,Information Technology,B.Tech,1,2,2023-2024,EWS,2024-02-14,Inactive,South,Tamil Nadu,Tiruppur,Day Scholar,Own Vehicle,990584
+STU00253,Vijay Murthy,Male,2004-09-18,D07,B.Com General,B.Com,2,3,2024-2025,EWS,2024-06-11,Active,West,Maharashtra,Pune,Day Scholar,Public Transport,578174
+STU00254,Vijay Babu,Male,2006-07-04,D05,Civil Engineering,B.E,1,1,2022-2023,ST,2021-11-27,Active,West,Maharashtra,Pune,Day Scholar,Own Vehicle,283396
+STU00255,Dinesh Nair,Male,2004-04-10,D03,Electrical Engineering,B.E,4,8,2023-2024,ST,2024-01-21,Active,West,Maharashtra,Pune,Day Scholar,College Bus,892703
+STU00256,Hari Rangan,Male,2005-04-12,D12,B.Sc Mathematics,B.Sc,2,3,2022-2023,SC,2023-11-18,Active,South,Tamil Nadu,Salem,Hosteller,Hostel Resident,643215
+STU00257,Ramesh Ganesan,Male,2002-02-01,D03,Electrical Engineering,B.E,3,5,2024-2025,OBC,2024-07-08,Active,South,Kerala,Kochi,Day Scholar,Walk,574177
+STU00258,Divya Prasad,Female,2005-06-06,D02,Electronics & Communication,B.E,2,4,2023-2024,OBC,2022-05-09,Active,East,West Bengal,Kolkata,Hosteller,Hostel Resident,344631
+STU00259,Naveen Prasad,Male,2005-11-19,D07,B.Com General,B.Com,2,3,2023-2024,General,2021-11-26,Active,South,Andhra Pradesh,Vijayawada,Day Scholar,Public Transport,659235
+STU00260,Sneha Muthu,Female,2001-02-20,D17,MCA,MCA,4,8,2023-2024,OBC,2022-03-31,Graduated,South,Telangana,Hyderabad,Hosteller,Hostel Resident,301532
+STU00261,Mukesh Narayanan,Male,2004-11-09,D14,BA English,BA,3,5,2024-2025,ST,2024-08-15,Graduated,South,Karnataka,Bengaluru,Hosteller,Hostel Resident,441129
+STU00262,Aishwarya Iyer,Female,2005-07-04,D02,Electronics & Communication,B.E,4,7,2024-2025,OBC,2021-09-09,Inactive,South,Karnataka,Bengaluru,Day Scholar,Public Transport,122431
+STU00263,Janani Elango,Female,2004-05-26,D10,MBA,MBA,3,5,2024-2025,General,2022-09-10,Active,South,Tamil Nadu,Salem,Day Scholar,Public Transport,645014
+STU00264,Bhavani Selvan,Female,2002-01-01,D07,B.Com General,B.Com,4,8,2023-2024,ST,2024-04-23,Dropout,South,Tamil Nadu,Erode,Hosteller,Hostel Resident,1160598
+STU00265,Karthik Narayanan,Male,2006-09-07,D13,B.Sc Physics,B.Sc,2,4,2022-2023,OBC,2022-07-17,Dropout,South,Tamil Nadu,Tiruppur,Hosteller,Hostel Resident,149355
+STU00266,Meena Sekar,Female,2005-01-16,D07,B.Com General,B.Com,3,5,2023-2024,EWS,2023-08-22,Inactive,South,Tamil Nadu,Coimbatore,Hosteller,Hostel Resident,587380
+STU00267,Ramya Raman,Female,2006-01-02,D06,Information Technology,B.Tech,4,7,2023-2024,OBC,2022-11-12,Inactive,North,Delhi,New Delhi,Hosteller,Hostel Resident,677833
+STU00268,Sathish Raj,Male,2002-10-30,D07,B.Com General,B.Com,2,4,2024-2025,OBC,2022-12-04,Inactive,South,Kerala,Kochi,Hosteller,Hostel Resident,98660
+STU00269,Sneha Iyer,Female,2002-12-11,D01,Computer Science Engineering,B.E,2,3,2024-2025,SC,2022-12-16,Active,South,Kerala,Kochi,Day Scholar,Walk,608479
+STU00270,Praveen Narayanan,Male,2006-11-03,D13,B.Sc Physics,B.Sc,1,2,2024-2025,SC,2024-07-24,Inactive,South,Telangana,Hyderabad,Day Scholar,Public Transport,306711
+STU00271,Lakshmi Shankar,Female,2004-02-07,D11,B.Sc Computer Science,B.Sc,3,5,2024-2025,SC,2022-06-21,Active,South,Andhra Pradesh,Vijayawada,Hosteller,Hostel Resident,199065
+STU00272,Nisha Shankar,Female,2002-07-28,D01,Computer Science Engineering,B.E,4,7,2023-2024,ST,2023-09-07,Active,North,Delhi,New Delhi,Hosteller,Hostel Resident,478280
+STU00273,Vaishnavi Velan,Female,2003-06-30,D18,M.Sc Computer Science,M.Sc,4,7,2024-2025,SC,2022-05-15,Dropout,West,Maharashtra,Pune,Hosteller,Hostel Resident,696109
+STU00274,Rajesh Iyer,Male,2003-11-26,D18,M.Sc Computer Science,M.Sc,2,3,2024-2025,General,2022-08-30,Active,South,Tamil Nadu,Madurai,Day Scholar,Walk,774822
+STU00275,Nithya Pandian,Female,2004-04-19,D15,BA Economics,BA,1,1,2022-2023,EWS,2021-10-24,Active,South,Tamil Nadu,Madurai,Hosteller,Hostel Resident,880418
+STU00276,Sangeetha Raj,Female,2002-09-10,D05,Civil Engineering,B.E,2,3,2023-2024,EWS,2023-12-25,Active,South,Tamil Nadu,Erode,Hosteller,Hostel Resident,249473
+STU00277,Swathi Selvan,Female,2002-12-26,D11,B.Sc Computer Science,B.Sc,1,2,2023-2024,SC,2022-08-03,Dropout,East,West Bengal,Kolkata,Hosteller,Hostel Resident,412262
+STU00278,Sindhu Ganesan,Female,2001-12-27,D05,Civil Engineering,B.E,4,7,2023-2024,ST,2024-02-03,Active,South,Tamil Nadu,Tiruppur,Hosteller,Hostel Resident,1199423
+STU00279,Pradeep Rajan,Male,2001-02-27,D11,B.Sc Computer Science,B.Sc,2,4,2024-2025,General,2022-10-23,Active,North,Delhi,New Delhi,Day Scholar,Public Transport,350387
+STU00280,Sathish Gopal,Male,2004-06-07,D06,Information Technology,B.Tech,1,2,2023-2024,SC,2023-12-21,Inactive,South,Andhra Pradesh,Vijayawada,Day Scholar,Walk,360576
+STU00281,Haritha Devan,Female,2005-01-11,D07,B.Com General,B.Com,2,3,2022-2023,OBC,2022-09-03,Inactive,South,Tamil Nadu,Chennai,Hosteller,Hostel Resident,125955
+STU00282,Suresh Rajan,Male,2001-06-03,D13,B.Sc Physics,B.Sc,3,6,2024-2025,General,2022-01-08,Inactive,South,Tamil Nadu,Tiruppur,Hosteller,Hostel Resident,322828
+STU00283,Vidya Babu,Female,2002-05-22,D18,M.Sc Computer Science,M.Sc,3,5,2024-2025,OBC,2022-07-26,Inactive,West,Maharashtra,Pune,Hosteller,Hostel Resident,711486
+STU00284,Nisha Murthy,Female,2006-11-02,D09,BBA,BBA,2,3,2022-2023,EWS,2022-01-28,Active,South,Tamil Nadu,Coimbatore,Hosteller,Hostel Resident,1123834
+STU00285,Sanjay Menon,Male,2003-12-14,D17,MCA,MCA,2,3,2024-2025,ST,2023-01-26,Active,South,Tamil Nadu,Tiruppur,Day Scholar,Own Vehicle,1088025
+STU00286,Saranya Kumar,Female,2001-02-22,D03,Electrical Engineering,B.E,1,1,2022-2023,General,2024-04-13,Active,North,Delhi,New Delhi,Hosteller,Hostel Resident,616644
+STU00287,Praveen Narayanan,Male,2003-12-18,D15,BA Economics,BA,1,2,2022-2023,General,2023-01-17,Active,East,West Bengal,Kolkata,Day Scholar,Walk,323062
+STU00288,Deepak Ganesan,Male,2001-07-07,D01,Computer Science Engineering,B.E,2,4,2023-2024,SC,2023-11-14,Graduated,South,Tamil Nadu,Salem,Hosteller,Hostel Resident,861445
+STU00289,Anitha Murthy,Female,2005-06-30,D13,B.Sc Physics,B.Sc,4,7,2023-2024,ST,2023-10-12,Inactive,East,West Bengal,Kolkata,Hosteller,Hostel Resident,317096
+STU00290,Aravind Balan,Male,2001-08-29,D06,Information Technology,B.Tech,1,1,2024-2025,ST,2024-08-09,Inactive,South,Karnataka,Bengaluru,Hosteller,Hostel Resident,876395
+STU00291,Bhavani Kumar,Female,2002-06-20,D16,B.Sc Biotechnology,B.Sc,4,8,2023-2024,ST,2021-09-03,Active,South,Tamil Nadu,Salem,Day Scholar,College Bus,1180622
+STU00292,Kishore Muthu,Male,2004-10-17,D17,MCA,MCA,1,1,2024-2025,OBC,2024-02-12,Active,West,Maharashtra,Pune,Day Scholar,Own Vehicle,194433
+STU00293,Vignesh Sekar,Male,2002-10-05,D17,MCA,MCA,4,7,2022-2023,General,2024-03-03,Active,South,Tamil Nadu,Madurai,Day Scholar,Public Transport,185593
+STU00294,Mohan Selvan,Male,2005-03-31,D13,B.Sc Physics,B.Sc,2,4,2023-2024,ST,2024-08-17,Active,South,Tamil Nadu,Coimbatore,Day Scholar,Walk,742829
+STU00295,Rajesh Balan,Male,2001-03-14,D04,Mechanical Engineering,B.E,4,7,2022-2023,EWS,2024-06-29,Active,South,Tamil Nadu,Coimbatore,Day Scholar,Own Vehicle,1036737
+STU00296,Pooja Kannan,Female,2001-08-11,D08,B.Com Computer Applications,B.Com(CA),4,7,2024-2025,EWS,2024-01-25,Inactive,West,Maharashtra,Pune,Day Scholar,Walk,319124
+STU00297,Ganesh Thangaraj,Male,2003-06-28,D01,Computer Science Engineering,B.E,3,5,2024-2025,SC,2024-06-26,Graduated,South,Tamil Nadu,Erode,Hosteller,Hostel Resident,176003
+STU00298,Rajesh Iyer,Male,2005-08-04,D04,Mechanical Engineering,B.E,3,6,2022-2023,General,2023-08-14,Active,South,Karnataka,Bengaluru,Hosteller,Hostel Resident,788698
+STU00299,Ganesh Anand,Male,2001-07-10,D04,Mechanical Engineering,B.E,4,7,2024-2025,EWS,2024-03-29,Active,South,Karnataka,Bengaluru,Hosteller,Hostel Resident,1192254
+STU00300,Mohan Sekar,Male,2005-11-08,D16,B.Sc Biotechnology,B.Sc,2,4,2024-2025,OBC,2021-12-30,Active,West,Maharashtra,Pune,Day Scholar,Walk,958003
+STU00301,Senthil Babu,Male,2004-11-05,D10,MBA,MBA,4,8,2022-2023,ST,2024-04-15,Active,North,Delhi,New Delhi,Day Scholar,Own Vehicle,501294
+STU00302,Sanjay Velan,Male,2004-04-05,D12,B.Sc Mathematics,B.Sc,2,4,2024-2025,EWS,2023-03-23,Inactive,South,Tamil Nadu,Coimbatore,Day Scholar,Walk,955514
+STU00303,Haritha Muthu,Female,2005-09-27,D01,Computer Science Engineering,B.E,1,2,2023-2024,OBC,2021-09-17,Inactive,South,Tamil Nadu,Tiruppur,Hosteller,Hostel Resident,639894
+STU00304,Bala Thangaraj,Male,2003-10-24,D05,Civil Engineering,B.E,1,1,2022-2023,EWS,2021-08-06,Active,South,Karnataka,Bengaluru,Hosteller,Hostel Resident,550406
+STU00305,Saranya Gopal,Female,2004-03-24,D02,Electronics & Communication,B.E,4,7,2023-2024,SC,2024-07-05,Active,South,Tamil Nadu,Tiruppur,Day Scholar,Own Vehicle,1009172
+STU00306,Yogesh Selvan,Male,2005-02-15,D18,M.Sc Computer Science,M.Sc,2,4,2023-2024,ST,2022-05-30,Inactive,South,Tamil Nadu,Coimbatore,Hosteller,Hostel Resident,444474
+STU00307,Sathish Raj,Male,2005-10-22,D09,BBA,BBA,3,6,2022-2023,EWS,2022-11-05,Active,South,Tamil Nadu,Erode,Day Scholar,Own Vehicle,163761
+STU00308,Yogesh Shankar,Male,2001-07-28,D10,MBA,MBA,4,7,2022-2023,SC,2024-05-12,Active,South,Tamil Nadu,Chennai,Hosteller,Hostel Resident,1139356
+STU00309,Naveen Mani,Male,2005-07-11,D03,Electrical Engineering,B.E,3,6,2022-2023,SC,2023-04-10,Active,South,Tamil Nadu,Salem,Hosteller,Hostel Resident,1192536
+STU00310,Keerthana Kannan,Female,2001-02-06,D04,Mechanical Engineering,B.E,3,5,2022-2023,EWS,2022-10-13,Active,West,Maharashtra,Pune,Day Scholar,Walk,317762
+STU00311,Nithya Mani,Female,2004-03-04,D01,Computer Science Engineering,B.E,3,5,2023-2024,General,2023-01-29,Inactive,South,Tamil Nadu,Madurai,Day Scholar,College Bus,281235
+STU00312,Ganesh Mani,Male,2006-12-25,D01,Computer Science Engineering,B.E,1,2,2024-2025,OBC,2023-10-17,Dropout,South,Tamil Nadu,Coimbatore,Hosteller,Hostel Resident,992759
+STU00313,Pradeep Thangaraj,Male,2002-09-22,D01,Computer Science Engineering,B.E,4,7,2022-2023,General,2021-10-29,Active,South,Tamil Nadu,Chennai,Day Scholar,College Bus,557407
+STU00314,Sangeetha Babu,Female,2006-01-22,D13,B.Sc Physics,B.Sc,4,7,2022-2023,ST,2022-01-29,Graduated,South,Tamil Nadu,Tiruppur,Hosteller,Hostel Resident,175455
+STU00315,Hari Sekar,Male,2006-08-22,D04,Mechanical Engineering,B.E,3,5,2024-2025,General,2022-12-29,Dropout,South,Karnataka,Bengaluru,Day Scholar,Walk,144632
+STU00316,Anitha Mani,Female,2003-06-20,D05,Civil Engineering,B.E,4,7,2024-2025,OBC,2023-02-01,Inactive,East,West Bengal,Kolkata,Day Scholar,College Bus,376482
+STU00317,Vijay Kumar,Male,2005-06-03,D18,M.Sc Computer Science,M.Sc,1,1,2022-2023,SC,2022-08-08,Active,West,Maharashtra,Pune,Hosteller,Hostel Resident,417545
+STU00318,Manoj Raman,Male,2003-11-02,D07,B.Com General,B.Com,1,2,2024-2025,EWS,2021-09-20,Dropout,East,West Bengal,Kolkata,Day Scholar,College Bus,689542
+STU00319,Senthil Murthy,Male,2003-03-20,D16,B.Sc Biotechnology,B.Sc,3,5,2022-2023,OBC,2021-12-22,Active,South,Telangana,Hyderabad,Hosteller,Hostel Resident,485795
+STU00320,Ramya Chandran,Female,2004-09-06,D10,MBA,MBA,2,3,2023-2024,ST,2022-05-12,Active,South,Tamil Nadu,Erode,Hosteller,Hostel Resident,544573
+STU00321,Nithya Kannan,Female,2005-01-12,D05,Civil Engineering,B.E,3,5,2023-2024,ST,2023-06-05,Dropout,South,Tamil Nadu,Salem,Day Scholar,College Bus,448616
+STU00322,Ashok Krishnan,Male,2002-07-28,D18,M.Sc Computer Science,M.Sc,2,3,2024-2025,General,2021-11-02,Active,South,Andhra Pradesh,Vijayawada,Hosteller,Hostel Resident,929628
+STU00323,Yogesh Raj,Male,2003-12-04,D18,M.Sc Computer Science,M.Sc,4,8,2023-2024,ST,2022-09-01,Dropout,South,Telangana,Hyderabad,Day Scholar,Own Vehicle,1054548
+STU00324,Sathish Rajan,Male,2006-08-19,D01,Computer Science Engineering,B.E,2,4,2024-2025,OBC,2023-12-01,Active,South,Tamil Nadu,Chennai,Hosteller,Hostel Resident,1093980
+STU00325,Meena Subramaniam,Female,2006-06-21,D08,B.Com Computer Applications,B.Com(CA),1,1,2023-2024,OBC,2021-08-27,Inactive,South,Tamil Nadu,Madurai,Day Scholar,Walk,1064978
+STU00326,Haritha Raj,Female,2001-06-13,D11,B.Sc Computer Science,B.Sc,1,1,2024-2025,SC,2024-08-29,Graduated,South,Telangana,Hyderabad,Hosteller,Hostel Resident,869912
+STU00327,Pooja Pandian,Female,2001-11-15,D17,MCA,MCA,3,5,2022-2023,EWS,2023-09-10,Active,South,Tamil Nadu,Erode,Day Scholar,Walk,93836
+STU00328,Praveen Nair,Male,2003-08-01,D03,Electrical Engineering,B.E,3,6,2022-2023,OBC,2022-04-19,Active,South,Telangana,Hyderabad,Hosteller,Hostel Resident,563071
+STU00329,Sindhu Shankar,Female,2002-04-10,D16,B.Sc Biotechnology,B.Sc,4,7,2022-2023,EWS,2022-04-27,Inactive,South,Kerala,Kochi,Hosteller,Hostel Resident,591013
+STU00330,Ramesh Pandian,Male,2002-10-22,D05,Civil Engineering,B.E,1,2,2022-2023,OBC,2022-11-11,Active,South,Andhra Pradesh,Vijayawada,Day Scholar,College Bus,674447
+STU00331,Dinesh Chandran,Male,2006-04-15,D16,B.Sc Biotechnology,B.Sc,2,4,2023-2024,EWS,2022-03-20,Dropout,South,Telangana,Hyderabad,Hosteller,Hostel Resident,1151235
+STU00332,Anitha Balan,Female,2004-11-04,D15,BA Economics,BA,1,2,2023-2024,ST,2022-02-26,Active,South,Tamil Nadu,Tiruppur,Hosteller,Hostel Resident,1176205
+STU00333,Janani Iyer,Female,2002-01-30,D06,Information Technology,B.Tech,4,8,2024-2025,EWS,2022-01-27,Active,South,Karnataka,Bengaluru,Hosteller,Hostel Resident,82517
+STU00334,Shalini Anand,Female,2005-02-26,D02,Electronics & Communication,B.E,4,8,2023-2024,ST,2023-05-19,Graduated,East,West Bengal,Kolkata,Hosteller,Hostel Resident,972315
+STU00335,Senthil Devan,Male,2003-08-11,D03,Electrical Engineering,B.E,3,5,2023-2024,OBC,2021-06-12,Inactive,North,Delhi,New Delhi,Hosteller,Hostel Resident,1175847
+STU00336,Selvam Kumar,Male,2005-03-17,D07,B.Com General,B.Com,3,5,2023-2024,General,2022-04-13,Active,West,Maharashtra,Pune,Day Scholar,Public Transport,968272
+STU00337,Bhavani Krishnan,Female,2005-06-16,D07,B.Com General,B.Com,4,7,2022-2023,SC,2024-07-20,Graduated,South,Karnataka,Bengaluru,Day Scholar,Public Transport,802167
+STU00338,Vaishnavi Iyer,Female,2002-05-03,D08,B.Com Computer Applications,B.Com(CA),4,8,2022-2023,OBC,2024-04-07,Active,East,West Bengal,Kolkata,Day Scholar,College Bus,417092
+STU00339,Sowmya Kumar,Female,2002-01-09,D05,Civil Engineering,B.E,4,7,2022-2023,General,2022-11-21,Active,South,Tamil Nadu,Erode,Hosteller,Hostel Resident,159178
+STU00340,Sneha Babu,Female,2006-11-05,D10,MBA,MBA,1,2,2024-2025,ST,2023-11-17,Active,South,Tamil Nadu,Madurai,Day Scholar,Own Vehicle,150483
+STU00341,Sanjay Nair,Male,2001-05-28,D12,B.Sc Mathematics,B.Sc,2,4,2022-2023,General,2022-12-18,Dropout,South,Kerala,Kochi,Day Scholar,Walk,930292
+STU00342,Selvam Kumar,Male,2001-10-09,D03,Electrical Engineering,B.E,3,5,2023-2024,SC,2022-09-07,Graduated,South,Tamil Nadu,Madurai,Day Scholar,Walk,89754
+STU00343,Anitha Anand,Female,2006-09-05,D04,Mechanical Engineering,B.E,1,1,2023-2024,General,2024-04-17,Active,South,Andhra Pradesh,Vijayawada,Day Scholar,Walk,870794
+STU00344,Madhumitha Subramaniam,Female,2004-10-23,D15,BA Economics,BA,4,8,2023-2024,General,2022-11-11,Active,South,Kerala,Kochi,Hosteller,Hostel Resident,562198
+STU00345,Sangeetha Rajan,Female,2006-10-17,D18,M.Sc Computer Science,M.Sc,1,1,2022-2023,SC,2021-12-08,Active,West,Maharashtra,Pune,Day Scholar,College Bus,454311
+STU00346,Swathi Rajan,Female,2003-06-15,D09,BBA,BBA,2,4,2023-2024,OBC,2022-09-24,Inactive,South,Tamil Nadu,Madurai,Day Scholar,Own Vehicle,560683
+STU00347,Ashok Subramaniam,Male,2004-12-29,D05,Civil Engineering,B.E,1,2,2022-2023,ST,2021-06-14,Dropout,South,Andhra Pradesh,Vijayawada,Hosteller,Hostel Resident,1091439
+STU00348,Bhavani Shankar,Female,2006-07-10,D09,BBA,BBA,4,8,2024-2025,SC,2023-08-24,Active,East,West Bengal,Kolkata,Hosteller,Hostel Resident,193556
+STU00349,Ramya Mani,Female,2001-05-14,D17,MCA,MCA,3,5,2024-2025,OBC,2023-12-24,Active,North,Delhi,New Delhi,Day Scholar,Public Transport,97655
+STU00350,Kishore Menon,Male,2005-04-04,D04,Mechanical Engineering,B.E,3,5,2024-2025,SC,2022-06-19,Graduated,South,Tamil Nadu,Salem,Hosteller,Hostel Resident,644990
+STU00351,Bhavani Shankar,Female,2005-02-07,D06,Information Technology,B.Tech,4,7,2022-2023,ST,2023-07-03,Active,South,Kerala,Kochi,Day Scholar,Walk,457255
+STU00352,Anand Thangaraj,Male,2003-07-26,D04,Mechanical Engineering,B.E,3,6,2024-2025,ST,2023-07-21,Active,South,Tamil Nadu,Chennai,Hosteller,Hostel Resident,1071925
+STU00353,Prakash Anand,Male,2006-08-09,D05,Civil Engineering,B.E,3,5,2023-2024,SC,2024-07-26,Dropout,South,Telangana,Hyderabad,Hosteller,Hostel Resident,915509
+STU00354,Aravind Nair,Male,2001-09-03,D07,B.Com General,B.Com,3,5,2024-2025,General,2023-12-09,Inactive,South,Tamil Nadu,Erode,Day Scholar,Public Transport,835617
+STU00355,Pooja Kumar,Female,2005-08-14,D04,Mechanical Engineering,B.E,3,6,2024-2025,EWS,2024-06-07,Active,East,West Bengal,Kolkata,Day Scholar,Public Transport,761763
+STU00356,Madhumitha Balan,Female,2006-01-05,D03,Electrical Engineering,B.E,4,7,2023-2024,OBC,2022-05-10,Inactive,East,West Bengal,Kolkata,Day Scholar,Walk,928869
+STU00357,Karthik Nair,Male,2004-11-08,D08,B.Com Computer Applications,B.Com(CA),3,5,2024-2025,SC,2022-11-30,Graduated,West,Maharashtra,Pune,Day Scholar,Public Transport,1013019
+STU00358,Vaishnavi Pandian,Female,2006-11-04,D15,BA Economics,BA,4,8,2022-2023,General,2022-02-12,Inactive,South,Tamil Nadu,Madurai,Day Scholar,College Bus,521600
+STU00359,Sathish Murthy,Male,2002-01-27,D03,Electrical Engineering,B.E,4,8,2022-2023,ST,2024-05-09,Dropout,South,Tamil Nadu,Coimbatore,Hosteller,Hostel Resident,630402
+STU00360,Karthik Selvan,Male,2005-05-16,D10,MBA,MBA,2,4,2024-2025,SC,2023-11-25,Inactive,South,Tamil Nadu,Chennai,Hosteller,Hostel Resident,1184658
+STU00361,Arun Raj,Male,2005-01-01,D11,B.Sc Computer Science,B.Sc,4,7,2024-2025,SC,2024-06-28,Active,South,Tamil Nadu,Chennai,Hosteller,Hostel Resident,1037440
+STU00362,Shalini Selvan,Female,2006-12-27,D10,MBA,MBA,3,5,2024-2025,OBC,2021-12-01,Active,South,Tamil Nadu,Salem,Day Scholar,Walk,624854
+STU00363,Bala Kumar,Male,2001-01-01,D17,MCA,MCA,2,3,2023-2024,ST,2024-05-31,Active,North,Delhi,New Delhi,Day Scholar,Walk,708328
+STU00364,Ganesh Anand,Male,2004-04-14,D08,B.Com Computer Applications,B.Com(CA),1,1,2022-2023,ST,2024-07-23,Active,South,Kerala,Kochi,Hosteller,Hostel Resident,422400
+STU00365,Janani Babu,Female,2003-06-23,D09,BBA,BBA,1,1,2024-2025,OBC,2024-04-24,Dropout,East,West Bengal,Kolkata,Day Scholar,Public Transport,1195567
+STU00366,Sangeetha Menon,Female,2001-10-08,D06,Information Technology,B.Tech,2,3,2022-2023,ST,2023-12-15,Active,North,Delhi,New Delhi,Day Scholar,Own Vehicle,752438
+STU00367,Ramesh Raj,Male,2001-04-01,D06,Information Technology,B.Tech,1,1,2023-2024,OBC,2023-11-15,Inactive,South,Tamil Nadu,Tiruppur,Hosteller,Hostel Resident,269156
+STU00368,Arun Devan,Male,2003-06-09,D11,B.Sc Computer Science,B.Sc,4,7,2023-2024,SC,2024-01-06,Inactive,East,West Bengal,Kolkata,Hosteller,Hostel Resident,772581
+STU00369,Ashok Ganesan,Male,2002-08-22,D02,Electronics & Communication,B.E,3,5,2022-2023,EWS,2024-01-19,Active,South,Tamil Nadu,Madurai,Day Scholar,Walk,106456
+STU00370,Ganesh Velan,Male,2003-10-17,D13,B.Sc Physics,B.Sc,4,8,2024-2025,General,2022-07-13,Active,North,Delhi,New Delhi,Hosteller,Hostel Resident,1172907
+STU00371,Rajesh Babu,Male,2004-07-02,D11,B.Sc Computer Science,B.Sc,2,4,2024-2025,EWS,2024-05-02,Active,South,Tamil Nadu,Salem,Day Scholar,Public Transport,496753
+STU00372,Haritha Raj,Female,2003-06-12,D04,Mechanical Engineering,B.E,2,3,2023-2024,General,2022-05-09,Dropout,South,Tamil Nadu,Salem,Hosteller,Hostel Resident,910070
+STU00373,Arun Raj,Male,2006-05-01,D05,Civil Engineering,B.E,3,6,2022-2023,OBC,2024-03-20,Active,West,Maharashtra,Pune,Day Scholar,College Bus,205357
+STU00374,Sowmya Iyer,Female,2002-03-16,D05,Civil Engineering,B.E,4,8,2023-2024,EWS,2023-05-13,Dropout,South,Karnataka,Bengaluru,Hosteller,Hostel Resident,124780
+STU00375,Pooja Balan,Female,2002-07-06,D09,BBA,BBA,1,1,2024-2025,ST,2024-07-19,Active,South,Andhra Pradesh,Vijayawada,Day Scholar,Own Vehicle,471384
+STU00376,Swathi Balan,Female,2006-04-03,D09,BBA,BBA,2,4,2024-2025,OBC,2023-12-08,Active,South,Tamil Nadu,Salem,Day Scholar,Walk,81509
+STU00377,Vaishnavi Nair,Female,2001-03-18,D12,B.Sc Mathematics,B.Sc,2,3,2024-2025,General,2024-06-08,Dropout,South,Kerala,Kochi,Hosteller,Hostel Resident,1179053
+STU00378,Madhumitha Mani,Female,2002-09-24,D10,MBA,MBA,3,5,2024-2025,SC,2022-01-13,Active,South,Andhra Pradesh,Vijayawada,Hosteller,Hostel Resident,171807
+STU00379,Prakash Muthu,Male,2001-05-09,D07,B.Com General,B.Com,1,1,2022-2023,General,2021-08-05,Graduated,West,Maharashtra,Pune,Day Scholar,Walk,1182727
+STU00380,Meena Rajan,Female,2003-06-24,D03,Electrical Engineering,B.E,1,2,2024-2025,ST,2021-11-11,Active,East,West Bengal,Kolkata,Hosteller,Hostel Resident,836916
+STU00381,Janani Rajan,Female,2001-08-27,D09,BBA,BBA,1,2,2023-2024,General,2022-08-17,Graduated,South,Tamil Nadu,Coimbatore,Hosteller,Hostel Resident,564479
+STU00382,Revathi Menon,Female,2006-11-26,D08,B.Com Computer Applications,B.Com(CA),2,3,2024-2025,General,2024-08-24,Active,West,Maharashtra,Pune,Day Scholar,Walk,298318
+STU00383,Mukesh Nair,Male,2005-07-03,D17,MCA,MCA,3,6,2024-2025,EWS,2023-11-25,Active,South,Tamil Nadu,Erode,Day Scholar,Public Transport,944746
+STU00384,Janani Balan,Female,2004-08-17,D08,B.Com Computer Applications,B.Com(CA),2,3,2024-2025,SC,2023-06-08,Active,South,Karnataka,Bengaluru,Day Scholar,College Bus,152693
+STU00385,Bhavani Kumar,Female,2006-10-22,D05,Civil Engineering,B.E,3,6,2023-2024,OBC,2022-08-14,Dropout,South,Tamil Nadu,Erode,Hosteller,Hostel Resident,658724
+STU00386,Suresh Raj,Male,2006-03-01,D12,B.Sc Mathematics,B.Sc,2,4,2023-2024,SC,2022-10-25,Active,South,Tamil Nadu,Salem,Day Scholar,College Bus,918437
+STU00387,Pradeep Prasad,Male,2004-08-22,D16,B.Sc Biotechnology,B.Sc,2,3,2024-2025,EWS,2021-12-13,Graduated,West,Maharashtra,Pune,Day Scholar,College Bus,880160
+STU00388,Ganesh Raj,Male,2004-10-01,D12,B.Sc Mathematics,B.Sc,4,7,2022-2023,OBC,2021-06-24,Inactive,East,West Bengal,Kolkata,Day Scholar,College Bus,719177
+STU00389,Gokul Mani,Male,2002-09-05,D11,B.Sc Computer Science,B.Sc,2,4,2022-2023,ST,2023-11-30,Dropout,South,Telangana,Hyderabad,Hosteller,Hostel Resident,545747
+STU00390,Divya Elango,Female,2005-06-04,D05,Civil Engineering,B.E,2,3,2022-2023,ST,2024-08-14,Inactive,South,Tamil Nadu,Tiruppur,Day Scholar,Public Transport,258423
+STU00391,Shalini Anand,Female,2002-06-19,D05,Civil Engineering,B.E,4,8,2023-2024,ST,2024-08-14,Active,South,Andhra Pradesh,Vijayawada,Hosteller,Hostel Resident,588171
+STU00392,Senthil Ganesan,Male,2005-10-28,D11,B.Sc Computer Science,B.Sc,1,2,2024-2025,ST,2023-10-16,Active,South,Tamil Nadu,Erode,Hosteller,Hostel Resident,752637
+STU00393,Bhavani Selvan,Female,2001-04-10,D10,MBA,MBA,2,3,2024-2025,ST,2022-03-26,Active,South,Tamil Nadu,Tiruppur,Hosteller,Hostel Resident,498770
+STU00394,Kavitha Ganesan,Female,2001-12-18,D04,Mechanical Engineering,B.E,1,2,2024-2025,OBC,2023-01-11,Active,South,Tamil Nadu,Erode,Hosteller,Hostel Resident,719878
+STU00395,Ramya Kumar,Female,2004-09-21,D07,B.Com General,B.Com,2,4,2024-2025,EWS,2022-11-12,Graduated,South,Karnataka,Bengaluru,Hosteller,Hostel Resident,118563
+STU00396,Gayathri Rangan,Female,2006-11-28,D02,Electronics & Communication,B.E,3,6,2022-2023,SC,2022-07-17,Dropout,North,Delhi,New Delhi,Day Scholar,College Bus,1055093
+STU00397,Karthik Babu,Male,2004-01-17,D12,B.Sc Mathematics,B.Sc,1,2,2023-2024,ST,2022-09-17,Active,South,Andhra Pradesh,Vijayawada,Hosteller,Hostel Resident,741559
+STU00398,Abitha Raman,Female,2006-12-18,D03,Electrical Engineering,B.E,2,4,2024-2025,ST,2024-07-23,Inactive,South,Tamil Nadu,Tiruppur,Hosteller,Hostel Resident,598818
+STU00399,Swathi Devan,Female,2005-05-31,D06,Information Technology,B.Tech,1,1,2024-2025,SC,2023-05-29,Inactive,South,Tamil Nadu,Salem,Hosteller,Hostel Resident,1131200
+STU00400,Sindhu Raj,Female,2003-11-22,D13,B.Sc Physics,B.Sc,1,1,2022-2023,OBC,2023-05-01,Active,West,Maharashtra,Pune,Hosteller,Hostel Resident,264119
+STU00401,Shalini Thangaraj,Female,2003-07-21,D14,BA English,BA,2,4,2023-2024,SC,2023-04-06,Active,South,Andhra Pradesh,Vijayawada,Hosteller,Hostel Resident,513601
+STU00402,Anand Mani,Male,2003-04-09,D05,Civil Engineering,B.E,3,6,2023-2024,OBC,2024-07-31,Active,South,Tamil Nadu,Erode,Hosteller,Hostel Resident,1197701
+STU00403,Prakash Shankar,Male,2002-08-20,D01,Computer Science Engineering,B.E,3,5,2023-2024,SC,2023-11-25,Inactive,West,Maharashtra,Pune,Day Scholar,Own Vehicle,474125
+STU00404,Ramesh Nair,Male,2001-04-18,D09,BBA,BBA,2,4,2022-2023,General,2023-06-06,Active,North,Delhi,New Delhi,Day Scholar,Own Vehicle,1133451
+STU00405,Preethi Selvan,Female,2005-03-12,D06,Information Technology,B.Tech,4,7,2023-2024,OBC,2022-05-02,Active,South,Tamil Nadu,Madurai,Hosteller,Hostel Resident,936873
+STU00406,Yogesh Krishnan,Male,2005-08-19,D08,B.Com Computer Applications,B.Com(CA),2,4,2022-2023,OBC,2023-11-17,Dropout,South,Telangana,Hyderabad,Day Scholar,Public Transport,1039541
+STU00407,Naveen Babu,Male,2001-06-21,D13,B.Sc Physics,B.Sc,3,5,2024-2025,EWS,2024-06-03,Graduated,West,Maharashtra,Pune,Hosteller,Hostel Resident,1171880
+STU00408,Praveen Chandran,Male,2001-06-23,D08,B.Com Computer Applications,B.Com(CA),4,8,2024-2025,ST,2024-04-23,Dropout,West,Maharashtra,Pune,Hosteller,Hostel Resident,478145
+STU00409,Vidya Babu,Female,2004-06-01,D10,MBA,MBA,4,8,2023-2024,SC,2021-09-20,Inactive,South,Andhra Pradesh,Vijayawada,Hosteller,Hostel Resident,1052195
+STU00410,Lakshmi Balan,Female,2006-08-13,D04,Mechanical Engineering,B.E,2,4,2023-2024,ST,2023-03-25,Active,South,Tamil Nadu,Tiruppur,Hosteller,Hostel Resident,1031437
+STU00411,Raghu Chandran,Male,2002-01-05,D09,BBA,BBA,3,6,2024-2025,General,2021-12-04,Active,North,Delhi,New Delhi,Day Scholar,Public Transport,258900
+STU00412,Vaishnavi Elango,Female,2006-09-27,D06,Information Technology,B.Tech,4,7,2022-2023,OBC,2023-04-18,Graduated,West,Maharashtra,Pune,Hosteller,Hostel Resident,419998
+STU00413,Prakash Ganesan,Male,2001-07-30,D14,BA English,BA,3,5,2024-2025,ST,2023-01-13,Inactive,South,Tamil Nadu,Chennai,Hosteller,Hostel Resident,355924
+STU00414,Arun Raman,Male,2003-11-03,D01,Computer Science Engineering,B.E,4,7,2023-2024,EWS,2021-06-12,Graduated,South,Karnataka,Bengaluru,Hosteller,Hostel Resident,534817
+STU00415,Vidya Anand,Female,2005-12-15,D03,Electrical Engineering,B.E,1,2,2024-2025,SC,2024-07-16,Dropout,South,Tamil Nadu,Madurai,Hosteller,Hostel Resident,467637
+STU00416,Vijay Selvan,Male,2004-11-30,D02,Electronics & Communication,B.E,2,4,2024-2025,EWS,2023-02-02,Active,South,Tamil Nadu,Coimbatore,Hosteller,Hostel Resident,308353
+STU00417,Anitha Nair,Female,2004-03-10,D18,M.Sc Computer Science,M.Sc,2,3,2024-2025,EWS,2023-06-08,Active,South,Tamil Nadu,Coimbatore,Day Scholar,Public Transport,852946
+STU00418,Janani Prasad,Female,2005-10-17,D18,M.Sc Computer Science,M.Sc,1,1,2023-2024,OBC,2022-02-05,Inactive,South,Tamil Nadu,Salem,Day Scholar,Walk,1180262
+STU00419,Aravind Menon,Male,2001-08-27,D04,Mechanical Engineering,B.E,1,1,2024-2025,EWS,2023-01-10,Active,South,Telangana,Hyderabad,Day Scholar,Public Transport,1181825
+STU00420,Sneha Iyer,Female,2006-07-27,D17,MCA,MCA,4,7,2022-2023,EWS,2022-09-20,Inactive,South,Tamil Nadu,Salem,Hosteller,Hostel Resident,83315
+STU00421,Arun Chandran,Male,2002-04-29,D07,B.Com General,B.Com,4,7,2022-2023,SC,2023-05-18,Graduated,East,West Bengal,Kolkata,Hosteller,Hostel Resident,103692
+STU00422,Aravind Narayanan,Male,2003-11-09,D03,Electrical Engineering,B.E,3,5,2024-2025,EWS,2023-03-26,Dropout,South,Tamil Nadu,Tiruppur,Hosteller,Hostel Resident,778944
+STU00423,Aishwarya Balan,Female,2001-04-30,D06,Information Technology,B.Tech,2,3,2023-2024,ST,2024-01-28,Dropout,South,Tamil Nadu,Tiruppur,Hosteller,Hostel Resident,1089769
+STU00424,Vignesh Chandran,Male,2004-10-04,D15,BA Economics,BA,4,8,2024-2025,SC,2024-08-01,Inactive,West,Maharashtra,Pune,Day Scholar,College Bus,516758
+STU00425,Sindhu Sekar,Female,2004-12-19,D03,Electrical Engineering,B.E,2,3,2022-2023,SC,2023-07-09,Inactive,South,Andhra Pradesh,Vijayawada,Hosteller,Hostel Resident,896979
+STU00426,Sanjay Murthy,Male,2004-06-16,D11,B.Sc Computer Science,B.Sc,1,1,2023-2024,General,2024-03-14,Active,South,Tamil Nadu,Erode,Day Scholar,Public Transport,533278
+STU00427,Anitha Murthy,Female,2005-03-13,D02,Electronics & Communication,B.E,2,4,2023-2024,EWS,2021-07-22,Dropout,South,Karnataka,Bengaluru,Hosteller,Hostel Resident,478902
+STU00428,Sneha Devan,Female,2006-11-15,D10,MBA,MBA,3,6,2022-2023,EWS,2022-02-27,Active,North,Delhi,New Delhi,Hosteller,Hostel Resident,1043365
+STU00429,Preethi Muthu,Female,2006-11-10,D04,Mechanical Engineering,B.E,1,1,2022-2023,EWS,2021-11-26,Active,South,Karnataka,Bengaluru,Hosteller,Hostel Resident,296222
+STU00430,Priya Pandian,Female,2004-07-02,D07,B.Com General,B.Com,3,6,2022-2023,SC,2022-12-19,Graduated,South,Tamil Nadu,Erode,Day Scholar,College Bus,651797
+STU00431,Prakash Krishnan,Male,2002-04-14,D01,Computer Science Engineering,B.E,1,2,2024-2025,SC,2024-06-30,Active,South,Tamil Nadu,Salem,Hosteller,Hostel Resident,674055
+STU00432,Prakash Prasad,Male,2004-06-29,D11,B.Sc Computer Science,B.Sc,4,8,2022-2023,General,2024-01-21,Inactive,South,Tamil Nadu,Tiruppur,Hosteller,Hostel Resident,884466
+STU00433,Karthik Anand,Male,2005-05-25,D06,Information Technology,B.Tech,4,7,2023-2024,SC,2022-07-11,Inactive,East,West Bengal,Kolkata,Hosteller,Hostel Resident,1056633
+STU00434,Karthik Kannan,Male,2006-04-03,D04,Mechanical Engineering,B.E,4,7,2024-2025,ST,2024-01-20,Active,South,Tamil Nadu,Madurai,Hosteller,Hostel Resident,621175
+STU00435,Aishwarya Nair,Female,2004-09-15,D11,B.Sc Computer Science,B.Sc,4,7,2022-2023,General,2024-01-30,Active,South,Tamil Nadu,Erode,Day Scholar,Walk,438196
+STU00436,Madhumitha Rajan,Female,2002-06-06,D17,MCA,MCA,1,1,2024-2025,General,2023-03-30,Graduated,West,Maharashtra,Pune,Hosteller,Hostel Resident,713587
+STU00437,Aishwarya Pandian,Female,2005-08-21,D08,B.Com Computer Applications,B.Com(CA),2,4,2023-2024,ST,2021-10-14,Active,South,Tamil Nadu,Madurai,Day Scholar,Walk,797647
+STU00438,Prakash Thangaraj,Male,2001-11-16,D16,B.Sc Biotechnology,B.Sc,1,1,2023-2024,EWS,2021-12-17,Dropout,South,Karnataka,Bengaluru,Hosteller,Hostel Resident,725997
+STU00439,Lakshmi Raman,Female,2002-03-22,D13,B.Sc Physics,B.Sc,3,5,2024-2025,General,2021-12-03,Active,South,Tamil Nadu,Chennai,Hosteller,Hostel Resident,387705
+STU00440,Praveen Mani,Male,2004-04-08,D13,B.Sc Physics,B.Sc,4,8,2022-2023,SC,2023-02-04,Graduated,East,West Bengal,Kolkata,Day Scholar,Walk,801975
+STU00441,Anand Kumar,Male,2006-09-22,D13,B.Sc Physics,B.Sc,2,3,2022-2023,SC,2024-06-29,Active,South,Tamil Nadu,Tiruppur,Day Scholar,College Bus,671835
+STU00442,Manoj Anand,Male,2005-06-03,D11,B.Sc Computer Science,B.Sc,4,7,2023-2024,ST,2024-06-21,Active,West,Maharashtra,Pune,Hosteller,Hostel Resident,1075877
+STU00443,Dinesh Mani,Male,2005-04-25,D12,B.Sc Mathematics,B.Sc,4,8,2023-2024,OBC,2022-03-03,Active,South,Tamil Nadu,Coimbatore,Hosteller,Hostel Resident,381981
+STU00444,Nisha Anand,Female,2002-07-11,D03,Electrical Engineering,B.E,2,3,2023-2024,EWS,2023-10-20,Graduated,South,Tamil Nadu,Chennai,Day Scholar,Walk,1023814
+STU00445,Pooja Subramaniam,Female,2003-02-01,D14,BA English,BA,1,1,2024-2025,OBC,2024-03-24,Active,South,Kerala,Kochi,Day Scholar,College Bus,159408
+STU00446,Preethi Rajan,Female,2002-04-09,D16,B.Sc Biotechnology,B.Sc,1,2,2024-2025,EWS,2022-12-25,Active,South,Andhra Pradesh,Vijayawada,Hosteller,Hostel Resident,1177558
+STU00447,Manoj Devan,Male,2001-11-16,D18,M.Sc Computer Science,M.Sc,3,6,2023-2024,EWS,2021-06-23,Active,South,Karnataka,Bengaluru,Day Scholar,Public Transport,962934
+STU00448,Sindhu Narayanan,Female,2004-03-30,D06,Information Technology,B.Tech,1,1,2024-2025,EWS,2022-11-16,Active,West,Maharashtra,Pune,Day Scholar,Own Vehicle,188254
+STU00449,Sindhu Balan,Female,2001-04-22,D10,MBA,MBA,4,8,2022-2023,EWS,2021-11-05,Dropout,East,West Bengal,Kolkata,Day Scholar,Public Transport,357953
+STU00450,Nithya Muthu,Female,2003-11-19,D01,Computer Science Engineering,B.E,1,2,2024-2025,OBC,2023-12-02,Active,East,West Bengal,Kolkata,Hosteller,Hostel Resident,627886
+STU00451,Rajesh Nair,Male,2006-12-01,D02,Electronics & Communication,B.E,3,6,2022-2023,EWS,2022-04-12,Dropout,South,Karnataka,Bengaluru,Day Scholar,Walk,579011
+STU00452,Vaishnavi Selvan,Female,2002-11-17,D07,B.Com General,B.Com,3,6,2024-2025,SC,2022-01-24,Active,South,Tamil Nadu,Chennai,Day Scholar,Walk,1078730
+STU00453,Ramya Balan,Female,2006-12-22,D08,B.Com Computer Applications,B.Com(CA),4,7,2023-2024,SC,2022-03-25,Graduated,South,Kerala,Kochi,Hosteller,Hostel Resident,685641
+STU00454,Aishwarya Thangaraj,Female,2004-07-17,D17,MCA,MCA,1,2,2024-2025,SC,2023-11-02,Graduated,West,Maharashtra,Pune,Day Scholar,Public Transport,646914
+STU00455,Sindhu Murthy,Female,2003-11-12,D13,B.Sc Physics,B.Sc,4,8,2024-2025,EWS,2022-07-05,Graduated,South,Tamil Nadu,Erode,Hosteller,Hostel Resident,736974
+STU00456,Kishore Kumar,Male,2001-10-06,D01,Computer Science Engineering,B.E,4,8,2024-2025,General,2023-12-01,Active,South,Tamil Nadu,Madurai,Day Scholar,Public Transport,484917
+STU00457,Arun Raman,Male,2002-01-12,D02,Electronics & Communication,B.E,2,4,2024-2025,General,2021-11-24,Dropout,South,Telangana,Hyderabad,Hosteller,Hostel Resident,868441
+STU00458,Raghu Murthy,Male,2003-01-25,D09,BBA,BBA,3,5,2024-2025,General,2023-12-16,Active,East,West Bengal,Kolkata,Day Scholar,Public Transport,619673
+STU00459,Ganesh Prasad,Male,2004-02-10,D02,Electronics & Communication,B.E,4,7,2023-2024,General,2022-11-11,Dropout,South,Tamil Nadu,Salem,Hosteller,Hostel Resident,1003952
+STU00460,Rajesh Sekar,Male,2003-04-02,D13,B.Sc Physics,B.Sc,2,3,2022-2023,OBC,2024-06-12,Dropout,South,Kerala,Kochi,Hosteller,Hostel Resident,302821
+STU00461,Preethi Krishnan,Female,2002-02-28,D02,Electronics & Communication,B.E,1,2,2024-2025,SC,2023-12-01,Active,South,Karnataka,Bengaluru,Hosteller,Hostel Resident,81819
+STU00462,Kishore Babu,Male,2003-12-28,D05,Civil Engineering,B.E,3,5,2024-2025,General,2024-04-21,Inactive,East,West Bengal,Kolkata,Day Scholar,Walk,994479
+STU00463,Abitha Balan,Female,2001-10-15,D18,M.Sc Computer Science,M.Sc,2,4,2023-2024,ST,2022-02-04,Graduated,South,Andhra Pradesh,Vijayawada,Day Scholar,Public Transport,715076
+STU00464,Meena Selvan,Female,2002-01-07,D12,B.Sc Mathematics,B.Sc,3,6,2023-2024,SC,2022-07-21,Active,South,Andhra Pradesh,Vijayawada,Hosteller,Hostel Resident,885649
+STU00465,Bala Velan,Male,2005-05-17,D04,Mechanical Engineering,B.E,3,5,2022-2023,ST,2022-06-24,Active,South,Tamil Nadu,Tiruppur,Hosteller,Hostel Resident,133193
+STU00466,Rajesh Babu,Male,2001-09-16,D18,M.Sc Computer Science,M.Sc,3,5,2024-2025,ST,2021-07-04,Active,South,Tamil Nadu,Erode,Hosteller,Hostel Resident,788247
+STU00467,Sathish Murthy,Male,2003-05-18,D17,MCA,MCA,4,8,2024-2025,EWS,2022-09-21,Active,South,Tamil Nadu,Tiruppur,Hosteller,Hostel Resident,1105286
+STU00468,Rajesh Sekar,Male,2001-07-07,D08,B.Com Computer Applications,B.Com(CA),2,4,2022-2023,General,2023-02-20,Dropout,East,West Bengal,Kolkata,Hosteller,Hostel Resident,1036688
+STU00469,Ashok Pandian,Male,2001-09-19,D04,Mechanical Engineering,B.E,1,1,2024-2025,EWS,2022-08-26,Active,East,West Bengal,Kolkata,Hosteller,Hostel Resident,973830
+STU00470,Sindhu Kannan,Female,2005-07-05,D11,B.Sc Computer Science,B.Sc,1,2,2023-2024,OBC,2021-09-02,Graduated,South,Tamil Nadu,Chennai,Day Scholar,College Bus,333221
+STU00471,Kavitha Ganesan,Female,2005-08-28,D06,Information Technology,B.Tech,3,6,2023-2024,OBC,2021-08-23,Active,South,Tamil Nadu,Coimbatore,Day Scholar,Own Vehicle,112779
+STU00472,Lakshmi Kumar,Female,2001-01-30,D06,Information Technology,B.Tech,1,1,2023-2024,ST,2022-02-15,Active,South,Tamil Nadu,Chennai,Day Scholar,Walk,944092
+STU00473,Prakash Raman,Male,2001-06-04,D06,Information Technology,B.Tech,4,8,2024-2025,SC,2023-05-14,Active,South,Tamil Nadu,Tiruppur,Hosteller,Hostel Resident,482449
+STU00474,Selvam Murthy,Male,2005-01-22,D18,M.Sc Computer Science,M.Sc,2,3,2024-2025,OBC,2022-12-19,Active,South,Tamil Nadu,Madurai,Hosteller,Hostel Resident,392931
+STU00475,Ramya Nair,Female,2002-10-17,D02,Electronics & Communication,B.E,1,1,2023-2024,OBC,2023-11-08,Active,South,Tamil Nadu,Erode,Day Scholar,College Bus,298986
+STU00476,Yogesh Mani,Male,2002-12-22,D06,Information Technology,B.Tech,1,1,2024-2025,General,2021-10-24,Active,North,Delhi,New Delhi,Day Scholar,Public Transport,958845
+STU00477,Pradeep Thangaraj,Male,2004-08-27,D08,B.Com Computer Applications,B.Com(CA),1,1,2022-2023,General,2022-09-29,Inactive,South,Kerala,Kochi,Hosteller,Hostel Resident,867548
+STU00478,Karthik Devan,Male,2006-06-08,D02,Electronics & Communication,B.E,4,8,2022-2023,EWS,2023-12-19,Active,South,Kerala,Kochi,Day Scholar,Own Vehicle,1039950
+STU00479,Vignesh Rajan,Male,2004-01-10,D07,B.Com General,B.Com,3,6,2022-2023,EWS,2021-10-01,Active,South,Tamil Nadu,Chennai,Hosteller,Hostel Resident,1056296
+STU00480,Sangeetha Nair,Female,2004-11-08,D08,B.Com Computer Applications,B.Com(CA),3,6,2024-2025,EWS,2022-05-15,Graduated,South,Andhra Pradesh,Vijayawada,Hosteller,Hostel Resident,261349
+STU00481,Abitha Gopal,Female,2006-06-27,D07,B.Com General,B.Com,4,7,2023-2024,General,2023-10-25,Inactive,South,Tamil Nadu,Madurai,Hosteller,Hostel Resident,766389
+STU00482,Gayathri Subramaniam,Female,2002-09-03,D01,Computer Science Engineering,B.E,4,8,2022-2023,ST,2024-03-29,Active,South,Kerala,Kochi,Day Scholar,Walk,285519
+STU00483,Ramya Subramaniam,Female,2001-12-07,D18,M.Sc Computer Science,M.Sc,1,1,2022-2023,OBC,2023-06-05,Active,South,Tamil Nadu,Madurai,Hosteller,Hostel Resident,113407
+STU00484,Nisha Narayanan,Female,2002-10-25,D15,BA Economics,BA,1,1,2023-2024,OBC,2023-09-09,Active,East,West Bengal,Kolkata,Day Scholar,Walk,82859
+STU00485,Sathish Rangan,Male,2004-09-25,D17,MCA,MCA,1,1,2023-2024,SC,2024-06-15,Graduated,East,West Bengal,Kolkata,Hosteller,Hostel Resident,249783
+STU00486,Vaishnavi Sekar,Female,2001-08-13,D17,MCA,MCA,3,6,2022-2023,ST,2023-06-19,Active,South,Telangana,Hyderabad,Hosteller,Hostel Resident,846658
+STU00487,Anitha Selvan,Female,2001-10-02,D18,M.Sc Computer Science,M.Sc,2,4,2023-2024,OBC,2024-06-10,Active,West,Maharashtra,Pune,Day Scholar,Own Vehicle,552776
+STU00488,Pooja Rangan,Female,2004-01-01,D17,MCA,MCA,4,7,2022-2023,General,2023-07-04,Active,South,Karnataka,Bengaluru,Day Scholar,College Bus,1066005
+STU00489,Vidya Raman,Female,2005-02-16,D03,Electrical Engineering,B.E,2,3,2022-2023,General,2023-08-10,Active,South,Tamil Nadu,Salem,Hosteller,Hostel Resident,309354
+STU00490,Senthil Murthy,Male,2002-08-30,D16,B.Sc Biotechnology,B.Sc,2,4,2024-2025,General,2023-01-22,Active,West,Maharashtra,Pune,Hosteller,Hostel Resident,1073850
+STU00491,Sangeetha Chandran,Female,2001-03-29,D10,MBA,MBA,2,4,2022-2023,OBC,2024-04-30,Inactive,South,Tamil Nadu,Erode,Day Scholar,Public Transport,764314
+STU00492,Gayathri Thangaraj,Female,2006-12-12,D18,M.Sc Computer Science,M.Sc,4,7,2023-2024,EWS,2022-02-26,Dropout,South,Tamil Nadu,Salem,Hosteller,Hostel Resident,625275
+STU00493,Rajesh Rajan,Male,2004-03-26,D02,Electronics & Communication,B.E,2,3,2023-2024,ST,2022-05-07,Graduated,South,Tamil Nadu,Chennai,Day Scholar,Own Vehicle,447755
+STU00494,Prakash Subramaniam,Male,2002-04-24,D02,Electronics & Communication,B.E,3,6,2023-2024,SC,2023-06-28,Active,South,Tamil Nadu,Madurai,Hosteller,Hostel Resident,744679
+STU00495,Kavitha Rajan,Female,2006-01-11,D18,M.Sc Computer Science,M.Sc,2,3,2022-2023,General,2023-09-07,Active,East,West Bengal,Kolkata,Hosteller,Hostel Resident,1040581
+STU00496,Kavitha Kumar,Female,2006-09-10,D11,B.Sc Computer Science,B.Sc,3,5,2023-2024,EWS,2022-03-29,Dropout,South,Telangana,Hyderabad,Day Scholar,Public Transport,315542
+STU00497,Haritha Raj,Female,2002-07-26,D18,M.Sc Computer Science,M.Sc,1,1,2022-2023,ST,2022-08-26,Active,South,Tamil Nadu,Erode,Hosteller,Hostel Resident,764440
+STU00498,Sanjay Selvan,Male,2003-03-11,D17,MCA,MCA,2,3,2022-2023,General,2021-11-19,Graduated,South,Karnataka,Bengaluru,Hosteller,Hostel Resident,1153296
+STU00499,Revathi Devan,Female,2004-07-25,D17,MCA,MCA,1,1,2023-2024,OBC,2023-10-24,Active,South,Kerala,Kochi,Day Scholar,College Bus,676955
+STU00500,Pooja Narayanan,Female,2005-12-31,D18,M.Sc Computer Science,M.Sc,1,2,2024-2025,ST,2023-09-30,Dropout,South,Karnataka,Bengaluru,Day Scholar,Own Vehicle,968840
+STU00501,Kavitha Kannan,Female,2001-12-19,D05,Civil Engineering,B.E,2,3,2023-2024,EWS,2023-04-18,Active,South,Telangana,Hyderabad,Day Scholar,College Bus,93880
+STU00502,Sowmya Sekar,Female,2004-01-25,D14,BA English,BA,2,3,2024-2025,EWS,2022-03-08,Active,South,Tamil Nadu,Chennai,Day Scholar,Public Transport,1108832
+STU00503,Ashok Kannan,Male,2004-05-21,D10,MBA,MBA,4,7,2022-2023,General,2021-06-06,Active,South,Tamil Nadu,Salem,Day Scholar,Walk,340417
+STU00504,Sangeetha Nair,Female,2006-07-08,D08,B.Com Computer Applications,B.Com(CA),1,2,2023-2024,ST,2021-10-15,Graduated,North,Delhi,New Delhi,Day Scholar,Walk,994501
+STU00505,Sowmya Thangaraj,Female,2006-05-04,D04,Mechanical Engineering,B.E,3,6,2023-2024,OBC,2021-09-28,Active,South,Tamil Nadu,Erode,Day Scholar,Own Vehicle,829491
+STU00506,Vijay Krishnan,Male,2005-01-19,D14,BA English,BA,3,6,2023-2024,SC,2024-05-20,Inactive,South,Tamil Nadu,Coimbatore,Hosteller,Hostel Resident,464297
+STU00507,Sanjay Ganesan,Male,2002-11-16,D18,M.Sc Computer Science,M.Sc,3,5,2024-2025,SC,2022-12-08,Inactive,North,Delhi,New Delhi,Day Scholar,College Bus,817420
+STU00508,Arun Iyer,Male,2006-10-24,D10,MBA,MBA,3,5,2023-2024,SC,2022-04-30,Active,South,Tamil Nadu,Madurai,Hosteller,Hostel Resident,1135670
+STU00509,Ashok Menon,Male,2006-11-24,D18,M.Sc Computer Science,M.Sc,1,1,2023-2024,General,2022-01-25,Dropout,South,Tamil Nadu,Chennai,Hosteller,Hostel Resident,1085622
+STU00510,Divya Velan,Female,2005-01-25,D05,Civil Engineering,B.E,4,7,2022-2023,SC,2021-07-29,Inactive,South,Tamil Nadu,Coimbatore,Hosteller,Hostel Resident,349933
+STU00511,Aravind Subramaniam,Male,2004-06-13,D05,Civil Engineering,B.E,2,4,2022-2023,ST,2022-01-15,Active,South,Tamil Nadu,Tiruppur,Day Scholar,Walk,169164
+STU00512,Suresh Raj,Male,2006-10-05,D02,Electronics & Communication,B.E,4,8,2023-2024,General,2021-10-14,Active,West,Maharashtra,Pune,Hosteller,Hostel Resident,282382
+STU00513,Yogesh Raman,Male,2003-04-22,D07,B.Com General,B.Com,2,3,2022-2023,General,2022-03-26,Dropout,North,Delhi,New Delhi,Day Scholar,Public Transport,818623
+STU00514,Deepak Gopal,Male,2003-09-18,D17,MCA,MCA,1,2,2024-2025,General,2024-05-19,Active,North,Delhi,New Delhi,Hosteller,Hostel Resident,671096
+STU00515,Raghu Ganesan,Male,2001-01-18,D04,Mechanical Engineering,B.E,2,3,2023-2024,EWS,2022-06-15,Active,West,Maharashtra,Pune,Hosteller,Hostel Resident,459266
+STU00516,Aishwarya Anand,Female,2003-05-28,D17,MCA,MCA,2,3,2022-2023,SC,2022-02-09,Active,South,Tamil Nadu,Coimbatore,Hosteller,Hostel Resident,1119801
+STU00517,Preethi Narayanan,Female,2001-06-16,D03,Electrical Engineering,B.E,3,5,2022-2023,ST,2023-01-02,Active,South,Telangana,Hyderabad,Day Scholar,Walk,553690
+STU00518,Divya Muthu,Female,2005-10-19,D07,B.Com General,B.Com,1,1,2024-2025,SC,2022-06-03,Active,West,Maharashtra,Pune,Day Scholar,College Bus,911247
+STU00519,Shalini Thangaraj,Female,2001-12-15,D04,Mechanical Engineering,B.E,2,3,2023-2024,EWS,2021-12-26,Inactive,South,Tamil Nadu,Chennai,Hosteller,Hostel Resident,842755
+STU00520,Gokul Menon,Male,2005-07-14,D04,Mechanical Engineering,B.E,2,3,2024-2025,ST,2022-12-23,Dropout,North,Delhi,New Delhi,Day Scholar,Walk,826790
+STU00521,Nisha Raman,Female,2005-07-15,D16,B.Sc Biotechnology,B.Sc,3,6,2023-2024,General,2022-02-06,Active,South,Karnataka,Bengaluru,Day Scholar,Own Vehicle,362294
+STU00522,Suresh Balan,Male,2001-08-05,D03,Electrical Engineering,B.E,4,8,2022-2023,ST,2023-04-01,Active,South,Tamil Nadu,Salem,Hosteller,Hostel Resident,240468
+STU00523,Sindhu Chandran,Female,2003-04-08,D10,MBA,MBA,4,7,2024-2025,SC,2024-06-15,Active,East,West Bengal,Kolkata,Hosteller,Hostel Resident,146266
+STU00524,Haritha Sekar,Female,2002-05-03,D13,B.Sc Physics,B.Sc,4,7,2023-2024,ST,2023-12-29,Active,South,Tamil Nadu,Tiruppur,Hosteller,Hostel Resident,715530
+STU00525,Rajesh Anand,Male,2002-07-05,D10,MBA,MBA,4,7,2022-2023,EWS,2024-03-01,Inactive,South,Andhra Pradesh,Vijayawada,Day Scholar,Walk,407807
+STU00526,Sathish Krishnan,Male,2006-07-20,D13,B.Sc Physics,B.Sc,3,5,2023-2024,General,2021-07-28,Graduated,South,Tamil Nadu,Tiruppur,Hosteller,Hostel Resident,848417
+STU00527,Sindhu Balan,Female,2001-04-21,D11,B.Sc Computer Science,B.Sc,4,8,2023-2024,SC,2023-06-02,Active,South,Tamil Nadu,Erode,Hosteller,Hostel Resident,592185
+STU00528,Manoj Selvan,Male,2004-07-02,D03,Electrical Engineering,B.E,1,1,2022-2023,SC,2022-05-14,Active,South,Andhra Pradesh,Vijayawada,Day Scholar,College Bus,1046597
+STU00529,Gayathri Gopal,Female,2005-09-22,D09,BBA,BBA,1,1,2024-2025,General,2023-03-11,Active,South,Telangana,Hyderabad,Day Scholar,Public Transport,284945
+STU00530,Deepa Velan,Female,2003-04-24,D11,B.Sc Computer Science,B.Sc,4,7,2022-2023,EWS,2023-02-04,Active,South,Kerala,Kochi,Hosteller,Hostel Resident,1122183
+STU00531,Ashok Muthu,Male,2003-05-27,D10,MBA,MBA,3,6,2023-2024,EWS,2023-09-02,Dropout,South,Tamil Nadu,Madurai,Hosteller,Hostel Resident,278670
+STU00532,Nithya Prasad,Female,2006-12-16,D16,B.Sc Biotechnology,B.Sc,4,8,2023-2024,General,2023-02-09,Graduated,East,West Bengal,Kolkata,Day Scholar,Walk,737148
+STU00533,Naveen Babu,Male,2003-10-27,D17,MCA,MCA,4,8,2022-2023,EWS,2022-06-18,Graduated,South,Karnataka,Bengaluru,Hosteller,Hostel Resident,1059989
+STU00534,Sneha Selvan,Female,2006-12-23,D14,BA English,BA,1,2,2023-2024,ST,2022-03-30,Active,South,Tamil Nadu,Chennai,Day Scholar,Walk,940378
+STU00535,Abitha Kannan,Female,2001-09-21,D07,B.Com General,B.Com,4,7,2023-2024,OBC,2022-11-08,Inactive,South,Telangana,Hyderabad,Hosteller,Hostel Resident,931162
+STU00536,Suresh Iyer,Male,2003-02-26,D01,Computer Science Engineering,B.E,2,3,2023-2024,ST,2024-07-21,Active,South,Kerala,Kochi,Hosteller,Hostel Resident,503604
+STU00537,Senthil Iyer,Male,2001-04-30,D09,BBA,BBA,3,6,2024-2025,General,2024-02-21,Dropout,South,Tamil Nadu,Tiruppur,Hosteller,Hostel Resident,256013
+STU00538,Bhavani Narayanan,Female,2001-09-18,D14,BA English,BA,3,6,2023-2024,OBC,2022-09-27,Active,South,Telangana,Hyderabad,Hosteller,Hostel Resident,1174624
+STU00539,Ramya Rangan,Female,2002-01-05,D08,B.Com Computer Applications,B.Com(CA),1,1,2023-2024,EWS,2023-08-08,Dropout,North,Delhi,New Delhi,Hosteller,Hostel Resident,966820
+STU00540,Ramesh Murthy,Male,2002-12-19,D07,B.Com General,B.Com,3,5,2023-2024,SC,2021-09-23,Active,South,Andhra Pradesh,Vijayawada,Day Scholar,College Bus,743727
+STU00541,Ramya Thangaraj,Female,2003-10-07,D09,BBA,BBA,2,3,2023-2024,SC,2023-02-22,Active,West,Maharashtra,Pune,Hosteller,Hostel Resident,194656
+STU00542,Senthil Mani,Male,2005-04-25,D10,MBA,MBA,3,6,2024-2025,OBC,2023-11-24,Active,South,Tamil Nadu,Tiruppur,Day Scholar,Public Transport,711008
+STU00543,Yogesh Kannan,Male,2003-08-23,D10,MBA,MBA,2,4,2023-2024,SC,2023-09-11,Dropout,South,Tamil Nadu,Tiruppur,Day Scholar,College Bus,1111152
+STU00544,Vaishnavi Anand,Female,2004-09-24,D14,BA English,BA,1,2,2024-2025,SC,2024-04-02,Active,South,Tamil Nadu,Erode,Day Scholar,Public Transport,1030558
+STU00545,Ganesh Raj,Male,2003-01-23,D15,BA Economics,BA,2,4,2023-2024,OBC,2023-02-16,Active,South,Telangana,Hyderabad,Hosteller,Hostel Resident,312423
+STU00546,Manoj Gopal,Male,2002-06-17,D14,BA English,BA,3,5,2023-2024,OBC,2022-11-16,Active,West,Maharashtra,Pune,Day Scholar,Public Transport,496628
+STU00547,Naveen Rajan,Male,2003-01-16,D13,B.Sc Physics,B.Sc,4,8,2022-2023,General,2024-07-18,Inactive,South,Telangana,Hyderabad,Hosteller,Hostel Resident,266597
+STU00548,Revathi Krishnan,Female,2002-11-23,D02,Electronics & Communication,B.E,4,7,2024-2025,SC,2022-04-02,Active,South,Tamil Nadu,Erode,Hosteller,Hostel Resident,326101
+STU00549,Aravind Gopal,Male,2005-11-18,D15,BA Economics,BA,4,8,2022-2023,OBC,2022-06-26,Dropout,East,West Bengal,Kolkata,Day Scholar,Public Transport,1116345
+STU00550,Kavitha Anand,Female,2003-04-27,D07,B.Com General,B.Com,3,6,2023-2024,OBC,2023-09-15,Dropout,South,Tamil Nadu,Chennai,Hosteller,Hostel Resident,688578
+STU00551,Saranya Raman,Female,2006-01-22,D08,B.Com Computer Applications,B.Com(CA),3,5,2022-2023,General,2024-01-17,Active,South,Tamil Nadu,Erode,Day Scholar,Own Vehicle,884248
+STU00552,Vaishnavi Raman,Female,2003-11-16,D03,Electrical Engineering,B.E,1,2,2022-2023,SC,2022-09-24,Active,South,Tamil Nadu,Erode,Hosteller,Hostel Resident,91242
+STU00553,Shalini Raman,Female,2005-04-10,D10,MBA,MBA,4,7,2022-2023,EWS,2021-08-24,Graduated,South,Tamil Nadu,Chennai,Day Scholar,Own Vehicle,1136433
+STU00554,Sneha Shankar,Female,2006-04-02,D05,Civil Engineering,B.E,1,1,2024-2025,EWS,2023-11-04,Active,South,Tamil Nadu,Salem,Hosteller,Hostel Resident,736973
+STU00555,Ramesh Devan,Male,2004-02-25,D12,B.Sc Mathematics,B.Sc,4,7,2023-2024,EWS,2022-11-23,Graduated,South,Tamil Nadu,Erode,Day Scholar,Own Vehicle,741741
+STU00556,Madhumitha Iyer,Female,2005-12-08,D02,Electronics & Communication,B.E,2,4,2022-2023,OBC,2022-06-11,Active,South,Karnataka,Bengaluru,Day Scholar,Own Vehicle,1059648
+STU00557,Deepa Rangan,Female,2006-07-21,D02,Electronics & Communication,B.E,4,7,2024-2025,EWS,2024-02-19,Active,South,Karnataka,Bengaluru,Hosteller,Hostel Resident,390491
+STU00558,Hari Prasad,Male,2003-04-15,D10,MBA,MBA,2,4,2024-2025,EWS,2022-12-11,Graduated,West,Maharashtra,Pune,Hosteller,Hostel Resident,88652
+STU00559,Naveen Sekar,Male,2001-11-11,D08,B.Com Computer Applications,B.Com(CA),4,8,2023-2024,General,2023-01-04,Inactive,West,Maharashtra,Pune,Hosteller,Hostel Resident,906633
+STU00560,Gayathri Sekar,Female,2002-03-11,D11,B.Sc Computer Science,B.Sc,2,4,2022-2023,ST,2024-02-08,Active,West,Maharashtra,Pune,Day Scholar,College Bus,770858
+STU00561,Vignesh Raman,Male,2006-01-30,D11,B.Sc Computer Science,B.Sc,2,4,2022-2023,SC,2023-03-24,Dropout,South,Tamil Nadu,Tiruppur,Hosteller,Hostel Resident,879834
+STU00562,Sathish Krishnan,Male,2002-12-31,D08,B.Com Computer Applications,B.Com(CA),4,8,2022-2023,OBC,2022-04-30,Active,East,West Bengal,Kolkata,Day Scholar,Public Transport,403243
+STU00563,Bala Devan,Male,2005-11-06,D10,MBA,MBA,2,3,2024-2025,General,2023-06-23,Graduated,South,Tamil Nadu,Madurai,Day Scholar,Walk,893882
+STU00564,Nithya Pandian,Female,2005-09-29,D03,Electrical Engineering,B.E,4,7,2024-2025,OBC,2023-11-07,Inactive,South,Kerala,Kochi,Hosteller,Hostel Resident,164804
+STU00565,Vidya Thangaraj,Female,2003-07-08,D05,Civil Engineering,B.E,4,8,2023-2024,ST,2023-11-13,Active,East,West Bengal,Kolkata,Day Scholar,Public Transport,391650
+STU00566,Kishore Rangan,Male,2004-05-15,D08,B.Com Computer Applications,B.Com(CA),4,7,2024-2025,General,2024-07-03,Active,South,Tamil Nadu,Tiruppur,Hosteller,Hostel Resident,1150913
+STU00567,Sangeetha Murthy,Female,2006-03-19,D09,BBA,BBA,3,5,2024-2025,General,2024-03-28,Active,South,Tamil Nadu,Coimbatore,Day Scholar,Own Vehicle,462118
+STU00568,Meena Prasad,Female,2005-09-01,D10,MBA,MBA,3,5,2024-2025,ST,2022-11-25,Active,East,West Bengal,Kolkata,Hosteller,Hostel Resident,522642
+STU00569,Karthik Balan,Male,2003-11-29,D04,Mechanical Engineering,B.E,4,8,2022-2023,ST,2022-01-25,Active,South,Tamil Nadu,Chennai,Day Scholar,Walk,929538
+STU00570,Divya Raman,Female,2005-01-17,D13,B.Sc Physics,B.Sc,3,6,2022-2023,OBC,2021-06-29,Active,South,Tamil Nadu,Coimbatore,Hosteller,Hostel Resident,474728
+STU00571,Dinesh Devan,Male,2002-08-18,D08,B.Com Computer Applications,B.Com(CA),4,8,2022-2023,SC,2024-01-06,Active,South,Karnataka,Bengaluru,Day Scholar,College Bus,324231
+STU00572,Raghu Iyer,Male,2005-12-29,D16,B.Sc Biotechnology,B.Sc,4,8,2023-2024,EWS,2022-10-10,Active,South,Tamil Nadu,Salem,Day Scholar,College Bus,780134
+STU00573,Suresh Selvan,Male,2005-11-04,D14,BA English,BA,4,7,2022-2023,ST,2023-08-28,Active,South,Andhra Pradesh,Vijayawada,Day Scholar,Own Vehicle,207306
+STU00574,Naveen Pandian,Male,2004-07-17,D18,M.Sc Computer Science,M.Sc,1,1,2024-2025,ST,2024-01-26,Active,South,Karnataka,Bengaluru,Day Scholar,Walk,994840
+STU00575,Prakash Narayanan,Male,2003-02-27,D16,B.Sc Biotechnology,B.Sc,3,5,2022-2023,EWS,2022-08-24,Graduated,West,Maharashtra,Pune,Day Scholar,Walk,355059
+STU00576,Vaishnavi Velan,Female,2005-05-18,D14,BA English,BA,3,5,2022-2023,EWS,2022-07-30,Active,North,Delhi,New Delhi,Hosteller,Hostel Resident,1092693
+STU00577,Prakash Menon,Male,2002-10-03,D16,B.Sc Biotechnology,B.Sc,1,1,2023-2024,SC,2022-09-24,Active,South,Andhra Pradesh,Vijayawada,Hosteller,Hostel Resident,118022
+STU00578,Haritha Krishnan,Female,2005-01-02,D06,Information Technology,B.Tech,2,4,2022-2023,SC,2023-10-30,Active,South,Telangana,Hyderabad,Hosteller,Hostel Resident,333101
+STU00579,Rajesh Krishnan,Male,2004-10-25,D12,B.Sc Mathematics,B.Sc,1,1,2022-2023,EWS,2021-12-31,Inactive,South,Tamil Nadu,Tiruppur,Day Scholar,Walk,312638
+STU00580,Mukesh Raman,Male,2002-02-22,D18,M.Sc Computer Science,M.Sc,1,2,2022-2023,General,2022-07-26,Active,South,Tamil Nadu,Chennai,Day Scholar,Walk,1140942
+STU00581,Vaishnavi Muthu,Female,2002-02-11,D05,Civil Engineering,B.E,3,5,2022-2023,General,2022-07-19,Active,South,Kerala,Kochi,Hosteller,Hostel Resident,594465
+STU00582,Swathi Narayanan,Female,2006-08-31,D06,Information Technology,B.Tech,1,1,2023-2024,ST,2023-06-09,Inactive,West,Maharashtra,Pune,Hosteller,Hostel Resident,397951
+STU00583,Sindhu Subramaniam,Female,2002-07-20,D14,BA English,BA,4,7,2023-2024,EWS,2023-06-11,Active,South,Karnataka,Bengaluru,Hosteller,Hostel Resident,100863
+STU00584,Karthik Shankar,Male,2004-07-13,D13,B.Sc Physics,B.Sc,2,3,2022-2023,ST,2021-08-15,Inactive,West,Maharashtra,Pune,Hosteller,Hostel Resident,201235
+STU00585,Sangeetha Babu,Female,2004-05-31,D11,B.Sc Computer Science,B.Sc,3,6,2023-2024,EWS,2022-03-28,Inactive,South,Kerala,Kochi,Day Scholar,Own Vehicle,1007242
+STU00586,Haritha Elango,Female,2005-07-15,D07,B.Com General,B.Com,3,6,2022-2023,EWS,2023-04-17,Active,North,Delhi,New Delhi,Hosteller,Hostel Resident,1171504
+STU00587,Revathi Prasad,Female,2006-09-27,D18,M.Sc Computer Science,M.Sc,3,5,2024-2025,OBC,2021-07-18,Active,East,West Bengal,Kolkata,Day Scholar,Own Vehicle,717412
+STU00588,Shalini Murthy,Female,2001-09-03,D12,B.Sc Mathematics,B.Sc,3,5,2022-2023,General,2022-02-11,Active,South,Tamil Nadu,Salem,Hosteller,Hostel Resident,1030318
+STU00589,Saranya Elango,Female,2006-12-25,D08,B.Com Computer Applications,B.Com(CA),3,5,2023-2024,EWS,2022-03-14,Inactive,South,Kerala,Kochi,Hosteller,Hostel Resident,300676
+STU00590,Shalini Pandian,Female,2003-02-28,D12,B.Sc Mathematics,B.Sc,4,8,2022-2023,ST,2023-09-22,Active,South,Tamil Nadu,Coimbatore,Hosteller,Hostel Resident,971052
+STU00591,Rajesh Menon,Male,2006-01-02,D03,Electrical Engineering,B.E,3,5,2024-2025,EWS,2024-04-28,Dropout,South,Kerala,Kochi,Day Scholar,Walk,967980
+STU00592,Preethi Sekar,Female,2006-06-29,D14,BA English,BA,2,4,2024-2025,OBC,2024-02-18,Inactive,South,Karnataka,Bengaluru,Hosteller,Hostel Resident,1156227
+STU00593,Aravind Menon,Male,2006-02-09,D16,B.Sc Biotechnology,B.Sc,1,2,2024-2025,SC,2022-01-30,Graduated,South,Kerala,Kochi,Hosteller,Hostel Resident,333475
+STU00594,Gayathri Narayanan,Female,2001-06-14,D17,MCA,MCA,2,4,2023-2024,SC,2023-07-07,Active,South,Tamil Nadu,Salem,Day Scholar,College Bus,379618
+STU00595,Mukesh Pandian,Male,2005-09-24,D02,Electronics & Communication,B.E,3,5,2022-2023,OBC,2024-02-27,Active,South,Tamil Nadu,Coimbatore,Day Scholar,College Bus,173705
+STU00596,Ramya Pandian,Female,2004-06-22,D15,BA Economics,BA,3,5,2023-2024,EWS,2022-02-27,Dropout,South,Tamil Nadu,Chennai,Day Scholar,Walk,1021777
+STU00597,Deepak Balan,Male,2004-08-25,D03,Electrical Engineering,B.E,4,7,2022-2023,ST,2023-04-26,Graduated,South,Tamil Nadu,Tiruppur,Day Scholar,Public Transport,265660
+STU00598,Aravind Kumar,Male,2004-06-19,D18,M.Sc Computer Science,M.Sc,1,2,2022-2023,EWS,2024-06-14,Graduated,East,West Bengal,Kolkata,Hosteller,Hostel Resident,1174197
+STU00599,Ganesh Devan,Male,2006-08-21,D01,Computer Science Engineering,B.E,1,2,2022-2023,SC,2022-07-27,Active,North,Delhi,New Delhi,Day Scholar,College Bus,1198922
+STU00600,Aishwarya Pandian,Female,2001-07-04,D16,B.Sc Biotechnology,B.Sc,1,1,2023-2024,OBC,2023-09-28,Active,South,Andhra Pradesh,Vijayawada,Day Scholar,Walk,619340

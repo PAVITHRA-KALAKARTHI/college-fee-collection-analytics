@@ -1,0 +1,19 @@
+Department_ID,Department,Faculty,Department_HOD
+D01,Computer Science Engineering,Engineering,Dr. Ramesh Kumar
+D02,Electronics & Communication,Engineering,Dr. Priya Sundaram
+D03,Electrical Engineering,Engineering,Dr. Vijay Anand
+D04,Mechanical Engineering,Engineering,Dr. Karthik Raja
+D05,Civil Engineering,Engineering,Dr. Meena Rani
+D06,Information Technology,Engineering,Dr. Suresh Babu
+D07,B.Com General,Commerce,Dr. Lakshmi Narayanan
+D08,B.Com Computer Applications,Commerce,Dr. Anitha Raj
+D09,BBA,Management,Dr. Senthil Kumar
+D10,MBA,Management,Dr. Deepa Krishnan
+D11,B.Sc Computer Science,Science,Dr. Mohan Das
+D12,B.Sc Mathematics,Science,Dr. Kavitha Subramaniam
+D13,B.Sc Physics,Science,Dr. Arun Prakash
+D14,BA English,Arts,Dr. Revathi Shankar
+D15,BA Economics,Arts,Dr. Gopinath Iyer
+D16,B.Sc Biotechnology,Science,Dr. Saranya Murthy
+D17,MCA,Computer Applications,Dr. Bala Subramanian
+D18,M.Sc Computer Science,Science,Dr. Nithya Ramesh
