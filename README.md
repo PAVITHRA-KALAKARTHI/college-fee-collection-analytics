@@ -76,7 +76,7 @@ Screenshots of the six dashboard pages are available in the `Dashboard_Screensho
 
 ## Live Power BI Dashboard
 
-[View Interactive Dashboard](ADD_POWER_BI_REPORT_LINK_HERE)
+https://tinyurl.com/Fees-analysis
 
 ## Project Structure
 
@@ -84,15 +84,6 @@ Screenshots of the six dashboard pages are available in the `Dashboard_Screensho
 - `Dashboard_Screenshots/` – Dashboard screenshots.
 - `Dataset/` – Dataset documentation.
 
-## Team Members
-
-This project was collaboratively developed by a team of four members.
-
-Each team member contributed to the development and analysis of the Power BI dashboard.
-
-## My Contribution
-
-[Add your actual individual responsibilities here.]
 
 ## Key Learnings
 
